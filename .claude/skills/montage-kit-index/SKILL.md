@@ -1,6 +1,6 @@
 ---
 name: montage-kit-index
-description: Start here for ANY new montage / reel / ad / AMV / religious video in Remotion in this repo. Routes to the pro-editing skills (style, beat sync, audio analysis, transitions, kinetic text, Arabic text, captions, mixing, religious HUD, AMV) and to the offline asset library in assets/ (SFX, Arabic fonts, overlays). Use before planning a video, and whenever you are about to say you cannot hear audio, cannot download a sound/font, or need a transition/SFX.
+description: Entry point of «مونتاجي» (Ayman's montage kit). Use when he says مونتاجي or asks for any مونتاج / ريل / إعلان / أنمي / كابشن / فيديو. Start here for ANY new montage / reel / ad / AMV / religious video in Remotion in this repo. Routes to the pro-editing skills (style, beat sync, audio analysis, transitions, kinetic text, Arabic text, captions, mixing, religious HUD, AMV) and to the offline asset library in assets/ (SFX, Arabic fonts, overlays). Use before planning a video, and whenever you are about to say you cannot hear audio, cannot download a sound/font, or need a transition/SFX.
 ---
 
 # Montage kit (offline) — index
@@ -38,6 +38,50 @@ no `npm install`, no Google Fonts download, no sound downloads. Everything you n
 | Put every SFX on its exact frame and mix a new MP4 + SFX track | `real-sfx` |
 | A real recorded sound that is not in `assets/sfx/` (free, licence-checked) | `openverse-sfx` |
 | Remotion API basics | `remotion-best-practices` (official) |
+
+## «مونتاجي»: pick the kit by the type of work
+Name the chosen skills to the user in one short Arabic line, then load only those (3-6), never the whole list.
+
+| He asks for | Load first | Add when needed |
+|---|---|---|
+| أنمي / AMV | `anime-amv-edit`, `audio-analysis`, `audio-beat-sync` | `remotion-transitions-pro`, `youtube-clips` (find official clips), `real-sfx` |
+| ريل بصوته أو بوجهه | `pro-editing-style`, `talking-head-captions`, `arabic-text-remotion` | `video-ad-editor` (cut silences), `my-voice` (missing line in his voice), `audio-mixing-remotion` |
+| ريل ديني | `religious-reel` | `arabic-text-remotion`, `audio-analysis` |
+| إعلان أو عمل لعميل | `launch-motion-style`, `kinetic-typography-remotion`, `remotion-transitions-pro` | `hyperframes-registry` (ready blocks), `real-sound`; NOT `onetake` (noncommercial licence) |
+| موشن قرافيك تجريبي، غير تجاري | `onetake`, `launch-motion-style` | `earshot` |
+| صورة ثابتة تتحرك | `image-to-video` | `offline-assets` (overlays) |
+| شخصية كرتون بالفرشاة | `clawd-animation` | `earshot` |
+| فكرة، هوك أو سكربت | `sam-content-os` or `ig-reel` | `ig-viral`, `ig-plan` |
+| كابشن المنشور | `arabic-caption-writer` | `ig-caption`, `ig-human` |
+| حساب Instagram | `ig-profile`, `ig-audit` | `ig-carousel`, `ig-story`, `ig-comment`, `ig-reply`, `ig-dm`, `ig-repurpose` |
+| عرض شرائح مباشر أو تصميم من Figma | `slideshow` / `figma` | `media-use` |
+| مراجعة الحركة قبل التسليم | `review-animations` | `earshot` (check the sound) |
+
+Engines: Remotion is the default (`remotion-best-practices` routes to the other `remotion-*` skills). Use HyperFrames
+(`hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`, `remotion-to-hyperframes`) only when he asks
+for it or a ready block saves real work. `openmontage/` is a last resort (read `openmontage/AGENT_GUIDE.md`).
+Helpers: `graphify` (find things in the repo), `freellmapi` (extra free text models), `video-editing-toolkit` (reference
+list of tools). `free-image-gen` needs Claude in Chrome on a computer; he works from a phone, so say so instead of trying.
+
+## Open-source sources already in this kit
+| Source | Skills | Licence note |
+|---|---|---|
+| github.com/remotion-dev/skills | `remotion-*` (official) | check Remotion's company licence before large paid work |
+| github.com/heygen-com/hyperframes | `hyperframes*`, `media-use`, `slideshow`, `figma`, `remotion-to-hyperframes` | see upstream |
+| github.com/feitangyuan/onetake | `onetake` | PolyForm Noncommercial: never for clients |
+| github.com/Leonxlnx/earshot | `earshot`, `real-sound` | MIT |
+| github.com/Clipwing/skills | `real-sfx` | scripts MIT, uisfx sounds CC0 |
+| github.com/Jakeschincariol/instagram-agent-skill | `ig-*` | MIT |
+| github.com/saoudphotos/sam-content-os | `sam-content-os` | no licence file: personal use only |
+| github.com/tashfeenahmed/freellmapi | `freellmapi` | MIT |
+| github.com/calesthio/OpenMontage | `openmontage/` | AGPLv3 |
+
+## Adding a new open-source tool (he sends a GitHub link)
+1. Read it first: what it does, licence, risky code, whether it runs in the cloud without a GPU.
+2. Compare with the tables above. If it duplicates a skill, say so and do not add it.
+3. Give a short opinion in Arabic and wait for his OK.
+4. Save it in `.claude/skills/<name>/`, add a row to both tables here, run one small test, then merge to `main`.
+   A skill left on a side branch is invisible to new sessions.
 
 ## Default specs
 - Reels/Shorts/TikTok: 1080x1920, 30 fps, H.264. Safe zone: keep text inside x 90–990, y 250–1500

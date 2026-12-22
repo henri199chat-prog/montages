@@ -26,6 +26,8 @@
 
 ## Pro montage kit (offline)
 
+- «مونتاجي» is the user's name for this whole kit. When he says it, or asks for any video, load `montage-kit-index` first,
+  pick the kit for that type of work, and give a short plan before rendering.
 - **For any religious / Islamic video (Quran, hadith, naseeha, Islamic tips): use the `religious-reel` skill and read `religious/README.md` first.** It is Ayman's confirmed style and overrides `religious-hud-reel`.
 - Start with skill `montage-kit-index` (`.claude/skills/montage-kit-index/SKILL.md`): it routes to
   `pro-editing-style`, `audio-analysis`, `audio-beat-sync`, `audio-mixing-remotion`,
