@@ -57,6 +57,12 @@
   (CC BY with credit and the user's OK). Never NC / ND / SA. Freesound and Wikimedia file downloads are blocked from
   the cloud container; the search still works.
 
+## VFX tool (added 2026-12-22)
+
+- `effectcraft` skill + `scripts/effectcraft` (https://github.com/storytold/effectcraft, MIT OR Apache-2.0, alpha): headless
+  After Effects-style effects (sparks, rain, shatter, light rays...) as transparent overlays for Remotion. The program
+  (~100 MB) downloads to `~/.effectcraft` on first use and is never committed.
+
 ## graphify
 
 This project has a knowledge graph at graphify-out/ with god nodes, community structure, and cross-file relationships.

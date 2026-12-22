@@ -1,0 +1,46 @@
+#!/usr/bin/env bash
+# EffectCraft (https://github.com/storytold/effectcraft, MIT OR Apache-2.0): headless motion graphics / VFX renderer.
+#   scripts/effectcraft <effectcraft-cli args>   first run downloads the pinned Linux build (~100 MB) and checks its SHA-256
+# It also converts assets/fonts/*.woff2 to TTF (EffectCraft cannot read woff2) and points EffectCraft at them.
+# Everything lands in ~/.effectcraft, never in the repo.
+set -euo pipefail
+VER=0.26.0
+SHA=d176035efd5abb0a8b55e387504aa9cf71d00b4fbd562d20f68fadf6fec73757   # x86_64, from the release's SHA256SUMS.txt
+ROOT="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
+HOME_EC="$HOME/.effectcraft"
+APP="$HOME_EC/effectcraft-$VER-linux-x86_64"
+FONTS="$HOME_EC/fonts"
+mkdir -p "$HOME_EC"
+exec 9>"$HOME_EC/.install.lock"; flock 9   # parallel renders: only one installs
+
+if [ ! -x "$APP/bin/effectcraft-cli" ]; then
+  [ "$(uname -sm)" = "Linux x86_64" ] || { echo "scripts/effectcraft supports Linux x86_64 only" >&2; exit 1; }
+  TMP="$(mktemp -d "$HOME_EC/dl.XXXX")"; trap 'rm -rf "$TMP"' EXIT
+  echo "downloading EffectCraft $VER (~100 MB)..." >&2
+  curl -fsSL --retry 3 -o "$TMP/ec.tar.gz" \
+    "https://github.com/storytold/effectcraft/releases/download/v$VER/effectcraft-$VER-linux-x86_64.tar.gz"
+  echo "$SHA  $TMP/ec.tar.gz" | sha256sum -c --quiet - >&2
+  tar -xzf "$TMP/ec.tar.gz" -C "$TMP"
+  rm -rf "$APP"; mv "$TMP/effectcraft-$VER-linux-x86_64" "$APP"
+  rm -rf "$TMP"; trap - EXIT
+fi
+
+if [ ! -f "$FONTS/.done" ] || [ -n "$(find "$ROOT/assets/fonts" -name '*.woff2' -newer "$FONTS/.done" -print -quit)" ]; then
+  echo "converting assets/fonts to TTF..." >&2
+  [ -x "$HOME_EC/venv/bin/python" ] || python3 -m venv "$HOME_EC/venv"
+  "$HOME_EC/venv/bin/pip" install -q --disable-pip-version-check fonttools brotli >&2
+  mkdir -p "$FONTS"
+  "$HOME_EC/venv/bin/python" - "$ROOT/assets/fonts" "$FONTS" >&2 <<'PY'
+import pathlib, sys
+from fontTools.ttLib import TTFont
+for src in pathlib.Path(sys.argv[1]).rglob("*.woff2"):
+    font = TTFont(src); font.flavor = None
+    font.save(pathlib.Path(sys.argv[2]) / (src.stem + ".ttf"))
+PY
+  touch "$FONTS/.done"
+fi
+exec 9>&-
+
+export EFFECTCRAFT_CONFIG_DIR="$HOME_EC/config"
+export EFFECTCRAFT_FONT_DIRS="$FONTS${EFFECTCRAFT_FONT_DIRS:+:$EFFECTCRAFT_FONT_DIRS}"
+exec "$APP/bin/effectcraft-cli" "$@"

@@ -1,0 +1,11 @@
+[
+{"command":"comp.new","params":{"name":"Main","width":1080,"height":1920,"frameRate":30,"duration":2}},
+{"command":"layer.newText","params":{"text":"مونتاجي","name":"Title","position":[540,960],"font":"Cairo","style":"Black","size":230,"fill":"#ffe9b0","justify":"center","direction":"rtl"}},
+{"command":"effect.apply","params":{"effect":"Light Rays"}},
+{"command":"prop.set","params":{"layer":"Title","path":"effects/#1/radius","value":120}},
+{"command":"prop.addKey","params":{"layer":"Title","path":"effects/#1/center","value":[0,960],"time":0}},
+{"command":"prop.addKey","params":{"layer":"Title","path":"effects/#1/center","value":[1080,960],"time":1.8}},
+{"command":"prop.addKey","params":{"layer":"Title","path":"transform/scale","value":[70,70],"time":0}},
+{"command":"prop.addKey","params":{"layer":"Title","path":"transform/scale","value":[100,100],"time":0.5}},
+{"command":"keys.setEase","params":{"layer":"Title","path":"transform/scale","time":0.5,"side":"in","speed":0,"influence":85}}
+]

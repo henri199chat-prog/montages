@@ -1,0 +1,8 @@
+[
+{"command":"comp.new","params":{"name":"Main","width":1080,"height":1920,"frameRate":30,"duration":3}},
+{"command":"layer.newSolid","params":{"name":"Rain","color":"#000000"}},
+{"command":"effect.apply","params":{"effect":"Rainfall"}},
+{"command":"prop.set","params":{"layer":"Rain","path":"effects/#1/compositeWithOriginal","value":false}},
+{"command":"prop.set","params":{"layer":"Rain","path":"effects/#1/opacity","value":60}},
+{"command":"prop.set","params":{"layer":"Rain","path":"effects/#1/wind","value":300}}
+]

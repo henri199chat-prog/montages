@@ -1,0 +1,12 @@
+[
+{"command":"comp.new","params":{"name":"Main","width":1080,"height":1920,"frameRate":30,"duration":1.5}},
+{"command":"layer.newSolid","params":{"name":"Sparks","color":"#ffffff"}},
+{"command":"effect.apply","params":{"effect":"Particle Emitter 3D"}},
+{"command":"prop.set","params":{"layer":"Sparks","path":"effects/#1/physics/velocity","value":1.6}},
+{"command":"prop.set","params":{"layer":"Sparks","path":"effects/#1/longevity","value":0.8}},
+{"command":"prop.set","params":{"layer":"Sparks","path":"effects/#1/particle/birthColor","value":[1,0.85,0.45,1]}},
+{"command":"prop.set","params":{"layer":"Sparks","path":"effects/#1/particle/deathColor","value":[1,0.25,0.05,1]}},
+{"command":"prop.addKey","params":{"layer":"Sparks","path":"effects/#1/birthRate","value":12,"time":0}},
+{"command":"prop.addKey","params":{"layer":"Sparks","path":"effects/#1/birthRate","value":0,"time":0.15}},
+{"command":"effect.apply","params":{"effect":"Glow","layers":["Sparks"]}}
+]

@@ -1,0 +1,11 @@
+[
+{"command":"comp.new","params":{"name":"Main","width":1080,"height":1920,"frameRate":30,"duration":2}},
+{"command":"layer.newText","params":{"text":"النهاية؟","name":"Title","position":[540,960],"font":"Cairo","style":"Black","size":240,"fill":"#ffffff","justify":"center","direction":"rtl"}},
+{"command":"effect.apply","params":{"effect":"Shatter"}},
+{"command":"prop.set","params":{"layer":"Title","path":"effects/#1/view","value":0}},
+{"command":"prop.set","params":{"layer":"Title","path":"effects/#1/shape/pattern","value":1}},
+{"command":"prop.set","params":{"layer":"Title","path":"effects/#1/shape/repetitions","value":40}},
+{"command":"prop.addKey","params":{"layer":"Title","path":"effects/#1/force1/force1Radius","value":0,"time":0}},
+{"command":"prop.addKey","params":{"layer":"Title","path":"effects/#1/force1/force1Radius","value":0,"time":0.7}},
+{"command":"prop.addKey","params":{"layer":"Title","path":"effects/#1/force1/force1Radius","value":0.6,"time":0.8}}
+]

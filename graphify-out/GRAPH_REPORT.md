@@ -1,25 +1,25 @@
-# Graph Report - montages  (2026-11-25)
+# Graph Report - montages  (2026-12-22)
 
 ## Corpus Check
-- 2110 files · ~2,420,201 words
+- 2136 files · ~2,436,250 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 103 file(s) not represented in the graph (top: .woff2 46, (none) 27, .ttf 18)
+- Unclassified: 101 file(s) not represented in the graph (top: .woff2 46, (none) 27, .ttf 18)
 
 ## Summary
-- 28532 nodes · 53917 edges · 1425 communities (1159 shown, 266 thin omitted)
-- Extraction: 93% EXTRACTED · 7% INFERRED · 0% AMBIGUOUS · INFERRED: 3720 edges (avg confidence: 0.92)
+- 28722 nodes · 53831 edges · 1473 communities (1207 shown, 266 thin omitted)
+- Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 3442 edges (avg confidence: 0.91)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `97798121`
+- Built from commit: `77923348`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - ToolStatus
-- test_phase3_contracts.py
+- GoogleTTS
 - forge/__init__.py
-- timeline
+- emit
 - test_forge_critic.py
 - bank.py
 - test_models_hub.py
@@ -27,78 +27,79 @@
 - from_cues.py
 - rng
 - fx.py
-- .execute
-- VideoAnalyzer
-- emit
-- test_semantics.py
-- Explainer.tsx
+- VideoCompose
+- test_phase1_contracts.py
+- codegen.py
+- vocab.py
+- ref_remotion
 - earshot/critique.py
-- ToolResult
+- test_provider_refresh.py
 - _tonal.py
-- ref_react
-- source_media_review.py
+- RecitationReelProps
+- validate_artifact
 - realness.py
 - sines.py
 - timeline.py
-- taste_test.py
-- compare.py
+- resound.py
+- AudioEnhance
 - auto.py
 - test_interfaces.py
-- TTSSelector
+- test_stock_source_adapters.py
 - modal.py
-- whoosh.py
+- types
 - AutoReframe
-- click.py
+- SearchFilters
 - mcp_server.py
 - BaoudaReel.tsx
 - re
 - ref_node_fs
 - ToolRegistry
-- make_handler
+- listen_page.py
 - audio.py
 - earshot/skills/real-sound/scripts/mix.py
-- test_forge_recipes_digital.py
-- math
-- test_phase0_contracts.py
+- keypress.py
+- subprocess
+- load_pipeline
 - scene.js
 - test_clip_cache.py
 - quality.py
 - sys
 - space.py
-- NiamReel.tsx
+- Candidate
 - knobs.py
-- common.py
+- load_json
 - verify-motion.mjs
 - HunyuanImage
 - write_checkpoint
-- remotion-composer/src/Root.tsx
+- cinematic/types.ts
 - fit
-- test_kling_official_core.py
-- ref_node_path
+- scripts/beats.py
+- tts.mjs
 - earshot/gallery.py
 - manimlib
+- test_asset_cache_output_references.py
 - gain_db
 - ComfyUIError
-- resolveAsset
+- spectral.py
 - manifest.mjs
 - WeightMatrix
 - Cloud Providers
 - KlingOfficialVideo
 - remotion-markup/REFERENCE.md
 - test_asset_cache.py
-- synth.py
+- The project's event list (typed cues)
 - TestContract
 - scoring.py
 - remotion-markup/SKILL.md
 - .claude/skills/real-sound/scripts/qa.py
 - unbake.py
-- KlingOfficialImage
+- Animation Standards Reference
 - VeoVideo
-- build_index.py
+- common.py
 - .claude/skills/real-sound/scripts/variant.py
-- ref_remotion
-- KlingLipSync
-- kit.py
+- ref_react
+- archive_org.py
+- json
 - Using audio in Remotion
 - audio.mjs
 - n_of
@@ -107,7 +108,7 @@
 - test_seedream_image.py
 - motion.js
 - sfx_palette.py
-- wave
+- backlot_watch_captures.py
 - stages
 - stages
 - stages
@@ -121,18 +122,18 @@
 - Three.js Textures
 - stages
 - VideoUnderstand
-- bank.py
-- test_forge_recipes_impact.py
+- test_bank.py
+- numpy
 - VideoStitch
 - .run_command
 - playbook_loader.py
-- spectral.py
-- layout
+- fit
+- lint, check, snapshot
 - ui_events.py
 - schema.py
-- .claude/skills/real-sound/scripts/mix.py
-- settle
-- AudioEnhance
+- scripts/critique.py
+- 3D Flyover — architecture reference
+- test_phase2_contracts.py
 - AzureSpeechToText
 - state.py
 - D3.js Colour Schemes and Palette Recommendations
@@ -142,8 +143,8 @@
 - AzureTTS
 - video/package.json
 - ImageSelector
-- test_corpus_builder_total_failure.py
-- remotion-best-practices/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx
+- scenes.py
+- centers
 - openmontage/README.md
 - python-client.py
 - Command Line Interface in ManimGL
@@ -151,7 +152,7 @@
 - .execute
 - test_3d_asset_generation.py
 - pytest
-- numpy
+- earshot/skills/real-sound/scripts/master.py
 - .claude/skills/remotion-best-practices/SKILL.md
 - Styling in ManimGL
 - Remotion API Reference
@@ -159,9 +160,9 @@
 - VideoSelector
 - HeyGen Avatars
 - Colors in ManimGL
-- config_model.py
+- test_phase0_contracts.py
 - HunyuanCloudVideo
-- scale
+- learn_style.py
 - understand_video.py
 - stages
 - stages
@@ -169,16 +170,16 @@
 - stages
 - stages
 - test_base_tool_cache.py
-- emit_event
-- test_forge_integration.py
-- Protocol
+- backlot_screenshot_stage.py
+- soundfile
+- shimmer.py
 - test_hyperframes_compose.py
 - HeyGen + Remotion Integration
 - typescript-client.ts
 - ElevenLabs API Reference
 - Quick Reference
 - HeyGen + Remotion Integration
-- u
+- 3d_visualization.py
 - graph_plotting.py
 - 3D in ManimGL
 - Creation Animations in ManimGL
@@ -186,7 +187,7 @@
 - documentary-montage.yaml
 - stages
 - earshot/README.md
-- test_character_animation_pipeline.py
+- ToolResult
 - remotion-interactivity/SKILL.md
 - HyperFramesCompose
 - server.py
@@ -210,7 +211,7 @@
 - Three.js Shaders
 - ComfyUIMusic
 - DinarStory.tsx
-- remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx
+- test_pixabay_per_page_clamp.py
 - impact.py
 - Captions
 - Photo Avatars (Talking Photos)
@@ -222,20 +223,20 @@
 - Three.js Loaders
 - OpenMontage Architecture Checks
 - Process — Standard Path (Corpus + CLIP Retrieval)
-- polish.py
+- test_05_video_compose.py
 - transcript-cut.mjs
 - test_motion.js
 - wave_amplitude_visualization.py
 - Camera and Frame in ManimGL
 - OpenMontage Architecture
-- Editable video timelines
+- backlot_visual_eval.py
 - Prompt Gallery
 - Data Visualization Strategy Skill
 - Video Generation Prompting — Universal Guide
 - Ink Theater
 - MapTiler maps in Remotion
 - Creating a Video
-- remotion-best-practices/remotion-markup/remotion-maps/techniques/maplibre/TECHNIQUE.md
+- MapTiler maps in Remotion
 - hookscore.py
 - board.js
 - Widget Embedding
@@ -243,7 +244,6 @@
 - equation_transforms.py
 - Transform Animations in ManimGL
 - test_fit_takes.py
-- analyze-audio
 - earshot: ears for an agent
 - skills/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx
 - Lambda rendering on AWS
@@ -258,7 +258,7 @@
 - bvh2clip.mjs
 - SubtitleGen
 - _FakeResponse
-- VideoCompose
+- Random
 - load_playbook
 - مونتاج إعلان الفيديو — بلا برنامج مونتاج
 - HeyGen Voices
@@ -282,10 +282,10 @@
 - JimengVideo
 - TestInputSafety
 - world-runtime.js
-- test_state.py
+- load_board_state
 - Resolve — command, flags, reuse, adopt, inventory
-- .execute
-- f
+- test_forge_recipes_cut_noise.py
+- harness.py
 - ACE-Step 1.5 Music Generation
 - Client Tools
 - Mermaid Syntax Reference
@@ -305,7 +305,7 @@
 - gesture.py
 - bgm.mjs
 - remotion-best-practices/remotion-maps/techniques/maptiler/scripts/prep-geo.mjs
-- onetake/scripts/render.py
+- argparse
 - test_server.py
 - Video Status and Polling
 - Video Agent Prompt Optimizer
@@ -349,9 +349,9 @@
 - Process
 - TestDashscopeImageMultiOutput
 - TestToolSpecific
-- MusicLibrary
+- test_comfyui_tools.py
 - test_audio_mixer_amix_normalize.py
-- _Assets
+- ink-theater/ink-theater.js
 - Animating Clawd
 - MiniMaxVideo
 - Process
@@ -363,7 +363,7 @@
 - Video Templates
 - Video Agent API
 - basic_animations.py
-- ParametricCurve
+- three_d_surfaces.py
 - StateTracker
 - probability_output.py
 - math_scene.py
@@ -373,7 +373,7 @@
 - ComfyUIClient
 - ._generate
 - EyeEnhance
-- Using calculateMetadata
+- remotion-best-practices/remotion-markup/compositions.md
 - test_gallery.py
 - Blocks
 - prefs-store.mjs
@@ -383,11 +383,11 @@
 - Visual Style Library — 20 Styles
 - Colors in Manim
 - StateTracker
-- manimgl-best-practices/SKILL.md
+- ManimGL Animations
 - openmontage/.claude/skills/remotion-best-practices/SKILL.md
 - TestContract
 - hear.py
-- tier-3-data-driven/remotion-src/package.json
+- Stargazed.tsx
 - dither.mjs
 - test_silence_speed_timeline.py
 - loadFont
@@ -401,20 +401,20 @@
 - test_video_compose_vertical.py
 - mlp_neurons_flow.py
 - SpringMassSystem
-- test_theme_text_contrast_contract.py
+- _fit_texture
 - Local Providers (Free, No API Key)
-- render_report
+- Process
 - Process
 - FakeResponse
 - captured_synthesize
 - web/lib.js
-- delivery_promise.py
+- DeliveryPromise
 - Per category
-- test_corpus_builder_path_traversal.py
+- test_process_candidate_rejects_traversing_clip_id
 - remotion-best-practices/remotion-maps/techniques/maplibre/TECHNIQUE.md
-- media_profiles.py
+- get_profile
 - earshot
-- scatterPoints
+- mallet.py
 - Framer Motion Animation Principles
 - Video Captions
 - Video Dimensions and Resolution
@@ -422,15 +422,15 @@
 - Video Captions
 - Manim CLI
 - Configuration
-- manimce-best-practices/SKILL.md
+- How to use
 - attention_arcs_animation.py
 - ComfyUI Provider Adapter for OpenMontage
 - FishAudioTTS
-- Transcriber
+- nasa.py
 - Color Grading for Video Production
 - Process
 - KlingClient
-- MiniMaxVideo
+- test_minimax_video.py
 - SoraVideo
 - _wan_engine.py
 - telemetry.mjs
@@ -447,26 +447,27 @@
 - probability_distribution.py
 - Text in ManimGL
 - maps.md
-- Client-Side Real-Time Streaming
+- speech-to-text/SKILL.md
 - ElevenLabs Speech-to-Text
-- Candidate
+- corpus_builder.py
 - properties
 - Asset Director - Avatar Spokesperson Pipeline
 - Process
 - Process
 - Process
 - ComfyUIVideo
-- humanize.py
+- build_ayah_data.py
 - DashscopeTTS
-- json
+- reset_default_asset_cache
+- check_edges
 - info, upgrade, compositions, timeline, docs, benchmark, telemetry, asset preprocessing
-- AnimeScene.tsx
+- ParticleOverlay.tsx
 - English
 - remotion-best-practices/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs
 - remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs
 - skills/remotion-markup/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs
-- music
-- manim
+- The process
+- manimce-best-practices/SKILL.md
 - Protocol
 - ElevenLabs Agents Platform
 - Asset Upload and Management
@@ -481,15 +482,16 @@
 - Image Generation Usage for OpenMontage
 - Gotchas and Best Practices
 - Talking Head Generation Usage for OpenMontage
-- edit
+- Pipeline Stage Director Skills
 - Process
 - remotion-create/REFERENCE.md
 - MapTiler maps in Remotion
 - from_hyperframes.py
+- GreenScreenComposite
 - test_remotion_staging_lifecycle.py
 - atlas_client.py
 - The construction route
-- KlingAvatar
+- The process
 - Coral — Frame (video / frame layer)
 - wait-bgm.mjs
 - remotion-saas/REFERENCE.md
@@ -512,30 +514,30 @@
 - test_openai_image_multi_output.py
 - RemotionCaptionBurn
 - Screen Recording Pipeline
-- CapRecorder
+- glob
 - Executive Producer — Cinematic Pipeline
 - Idea Director — Explainer Pipeline
 - Process
 - Process
 - typography
 - openmontage/tests/conftest.py
-- itertools
+- CubeProjection3D
 - .execute
-- test_09_hyperframes_compose.py
+- playbook_generator.py
 - SAM Content OS — Kuwaiti Content Director
-- RunwayVideo
-- KlingTTS
+- probe_output
+- DependencyError
 - DoubaoTTS
 - remotion-best-practices/remotion-markup/transitions.md
 - Commands
-- build
+- unsplash.py
 - .claude/skills/real-sound/scripts/audit.py
 - attention_scenes.py
 - remotion-best-practices/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx
 - remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx
 - skills/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx
 - skills/remotion-markup/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx
-- test_video_stitch_workspaces.py
+- _synth
 - Story
 - Standalone HyperFrames Slideshow Harness
 - PixabayMusic
@@ -560,7 +562,7 @@
 - Process
 - RealtimeAudioSession
 - test_fit_choice.py
-- test_openai_image_multi_output.py
+- test_google_imagen_gemini_backend.py
 - Text To Speech
 - Media operations: agent guidance
 - .claude/skills/real-sound/scripts/mux.mjs
@@ -571,7 +573,7 @@
 - Process
 - skills/remotion-markup/remotion-maps/techniques/mapbox/TECHNIQUE.md
 - skills/remotion-markup/remotion-maps/techniques/maplibre/TECHNIQUE.md
-- GoogleMusic
+- Lib
 - Lottie Animation Principles
 - [Video Title]
 - Animations in Manim
@@ -593,13 +595,13 @@
 - Process
 - Process
 - CogVideoVideo
-- Python and MCP
+- level
 - test_runtime_presentation_contract.py
 - earshot/skills/real-sound/scripts/mux.mjs
 - verify_scene_pacing.py
-- threshold
-- AtlasImage
-- Placeholder material
+- Scene Detection Usage for OpenMontage
+- .execute
+- transcribe.mjs
 - test_corpus_diversify_scale.py
 - tier-1-title-card/remotion-src/package.json
 - tier-2-multi-scene/remotion-src/package.json
@@ -633,10 +635,10 @@
 - Music Generation Usage for OpenMontage
 - Sound Design for Video Production
 - Storytelling & Narrative Structure for Explainer Videos
-- duration
+- Steps
 - Process
 - Executive Producer — Clip Factory Pipeline
-- Process
+- render_report
 - Process
 - Executive Producer — Hybrid Pipeline
 - Process
@@ -645,15 +647,16 @@
 - Executive Producer — Podcast Repurpose Pipeline
 - Process
 - remotion-best-practices/remotion-markup/remotion-maps/techniques/maplibre/TECHNIQUE.md
-- generate_wan
+- TestValidation
 - Sequencing translation: Sequence, Series, Composition root
-- test_new_video_model_support.py
+- Workflow
 - SFX index (`assets/sfx/`)
 - Carry — the three cuts of Pocket Weather Club
-- argparse
+- lint_source.py
 - ._process_candidate
 - Outbound Calls
 - flux-best-practices/SKILL.md
+- heygen/SKILL.md
 - manim-composer/SKILL.md
 - Coordinate Systems
 - Grouping Mobjects
@@ -661,13 +664,13 @@
 - basic_multihead.py
 - mlp_forward_pass.py
 - tokenization_demo.py
-- Scene Thinking Process (3b1b Style)
+- ParametricCurve
 - ManimGL LaTeX (Tex Class)
-- subtitles.md
+- Displaying captions in Remotion
 - rules/transitions.md
 - Server-Side Real-Time Streaming
 - React Best Practices
-- SilenceCutter
+- pexels.py
 - properties
 - Diagram Generation Usage for OpenMontage
 - HunyuanVideo 1.5 — Prompting Guide
@@ -686,7 +689,7 @@
 - test_fit_gesture.py
 - ScreenRecorder
 - الأسلوب الديني لأيمن — Ayman's religious reel style (aymen.1303)
-- ._check_response
+- earshot fit: translate a recording into code
 - compilerOptions
 - 07-custom-hook.tsx
 - Component quality bar
@@ -696,7 +699,7 @@
 - compilerOptions
 - compilerOptions
 - compilerOptions
-- Remotion → HyperFrames API Map
+- Launch-film sound: the playbook for coding agents
 - Avatar Video
 - Error Handling
 - Scene Examples
@@ -705,7 +708,7 @@
 - EigenvectorMatrixTransformation
 - ManimGL Frame (Camera) Control
 - ManimGL Interactive Development
-- ManimGL Mobjects
+- manimgl-best-practices/SKILL.md
 - Quick Reference
 - paper.design Connector
 - Extract from Video
@@ -723,7 +726,7 @@
 - Process
 - Process
 - Process
-- test_google_vertex_backends.py
+- .idempotency_key
 - Process
 - Idea Director - Hybrid Pipeline
 - Process
@@ -738,13 +741,13 @@
 - Critic lens: masking and density (can every sound be heard; is the effect layer dense or repetitive?)
 - ChangeHub
 - TestPhase1ToolContracts
-- .estimate_cost_cny
-- test_music_gen_force_instrumental.py
+- .dry_run
+- MusicGen
 - SunoMusic
-- GrokVideo
+- test_provider_oct23.py
 - Capsule — Frame (video / frame layer)
 - locate.mjs
-- ._build_upsampler
+- bandwidths
 - Files
 - skills/remotion-markup/compositions.md
 - Sound design rules: launch videos and code-made films
@@ -787,12 +790,13 @@
 - Process
 - Idea Director — Talking Head Pipeline
 - Process
-- ScreenCaptureSelector
+- Workflow
+- TestImageRoutes
 - test_stage_remotion_media.py
 - .claude/skills/real-sound/scripts/analyze.py
 - SemanticSimilarity
 - GrokImage
-- Lottie translation: @remotion/lottie → HF lottie adapter
+- TestDashscopeIdempotencyKeys
 - Sound design rules: launch videos and code-made films
 - Correct Arabic text in Remotion
 - Background Removal
@@ -802,7 +806,7 @@
 - Religious HUD reel (Remotion)
 - Parameter translation: Zod schemas, defaultProps, calculateMetadata
 - earshot/skills/real-sound/scripts/analyze.py
-- Timing translation: interpolate, spring, easing
+- earshot: ears for an agent
 - Eval: how to validate a translation end-to-end
 - Patterns that work with caveats
 - eigenvalue_equations.py
@@ -826,7 +830,7 @@
 - Process
 - Publish Director - Cinematic Pipeline
 - Process
-- Proposal Director — Explainer Pipeline
+- Design format: the JSON that mix.py renders
 - Compose Director - Hybrid Pipeline
 - Process
 - Publish Director - Hybrid Pipeline
@@ -838,12 +842,12 @@
 - motion
 - motion
 - motion
-- fibonacci_eigenvalues.py
+- The composition — one HTML file, every value a function of time
 - plan_segments
 - CostTracker
 - preview, play, render, publish
-- Contribute Templates
-- Workflow
+- Placeholder material
+- MapTiler maps in Remotion
 - 3D films — a product model, thousands of instances, a chain as f(t)
 - Using videos in Remotion
 - skills/remotion-maps/techniques/mapbox/TECHNIQUE.md
@@ -855,12 +859,12 @@
 - Quick Reference
 - Ready-to-Use Templates
 - Create Video
-- test_remotion_theme_playbook_keys.py
+- OpenMontage Provider Guide
 - Reference Files
 - Narrative Patterns for Math Explainers
-- renderAt
+- probe_duration
 - MLPNetworkIcon
-- backlot/__main__.py
+- Prompt Recipes
 - mlp_relu_visualization.py
 - Using audio in Remotion
 - Using videos in Remotion
@@ -883,7 +887,7 @@
 - test_agent_skill_pointers.py
 - TestSchemaValidation
 - ._build_payload
-- test_ui_bug_bash.py
+- bake-basemap.mjs
 - التعليق الصوتي لإعلان تطبيق «مِسْبَحة»
 - The look
 - Kinetic typography in Remotion
@@ -899,16 +903,16 @@
 - Using Animated images in Remotion
 - Map Explainer — architecture reference
 - api-map.md
-- HyperFrames registry
+- .claude/skills/real-sound/scripts/credits.py
 - Reference "House Style" Analysis: Ayman's religious edits
 - Import into HyperFrames
 - Transitions in Remotion (offline, no extra packages)
 - أدوات المونتاج الاحترافية — فهرس ودليل تثبيت
-- renderApprovalReview
+- 3D Flyover — architecture reference
 - bfl-api/SKILL.md
 - When to bow out: the runtime interop pattern
 - Audio Visualization in Remotion
-- TalkingHead
+- 3D Flyover — architecture reference
 - Using Animated images in Remotion
 - Using images in Remotion
 - Quick Reference
@@ -919,7 +923,7 @@
 - ManimCE Usage for OpenMontage
 - VEO 3.1 / VEO 3 — Prompting Guide
 - Creative Intake
-- Step 3: Design Concept Options
+- 3D Flyover — architecture reference
 - color_palette
 - color_palette
 - color_palette
@@ -953,7 +957,7 @@
 - remotion-best-practices/remotion-markup/light-leaks.md
 - interface
 - Map Explainer — basemap & geo prep
-- test_gate_scenarios.py
+- mlp_neuron_activation.py
 - interface
 - interface
 - interface
@@ -974,15 +978,15 @@
 - interface
 - interface
 - interface
-- chart-template.jsx
+- Animation Runtime Selector
 - interface
 - test_kling_official_e2e_script.py
-- openNarrModal
-- library.js
+- test_fish_audio_tts.py
+- FreesoundMusic
 - Azure AI Speech — Speech-to-Text
-- test_pipeline_catalog.py
+- ClipRecord
 - دليل المونتاج — @aymen.ai.lab
-- revcymbal.py
+- Changelog
 - 3D Surfaces - Reference Guide
 - Charts in Remotion
 - video-understand
@@ -999,18 +1003,18 @@
 - Quality Validation Plan — Phase 3.5 + G3.11
 - Adaptive Silence Detection
 - snap_frames
-- Ready-to-Use Templates
+- render
 - TestStoryboardVisualSelection
-- .execute
+- earshot/skills/real-sound/scripts/credits.py
 - ig-caption
 - pith-21s — the window grew out of the terminal
-- VisualQA
-- OpenMontageConfig
-- spectrogram_rgb
+- The process: how a real-recordings soundtrack gets built by agents who cannot hear
+- Decision Communication Contract
+- Client-Side Real-Time Streaming
 - ig-comment
 - Audio mixing in Remotion
 - ig-human
-- Frame Treatments
+- Output Format
 - Captions
 - ig-reel
 - Sound
@@ -1023,12 +1027,13 @@
 - Licences: what may go into a film, how to verify it, how to credit it
 - Critic lens: director (does the soundtrack tell the film's story?)
 - ig-reply
-- gallery
+- render_demo.py
+- The process: how a real-recordings soundtrack gets built by agents who cannot hear
 - AuthenticationTests
-- Displaying captions in Remotion
+- EffectCraft (headless VFX)
 - _doc
 - CesiumJS — 3D flyovers in Remotion
-- TestIdempotencyKeys
+- HyperFrames CLI
 - remotion-interactivity/REFERENCE.md
 - softmax_visualization.py
 - remotion-render/SKILL.md
@@ -1037,12 +1042,13 @@
 - DotProductVisualization
 - CRUD Operations
 - Get Avatar Details (v2 API)
-- Example Requests
+- Troubleshooting
 - Font Style Categories
 - Apple Silicon (MPS) Support
-- simple_test.py
-- Proposal Director — Animation Pipeline
-- interactive_scene.py
+- AudioMixer
+- MultiScene.tsx
+- platform_settings
+- Azure AI Speech — Text-to-Speech
 - Importing assets in Remotion
 - Using calculateMetadata
 - Extracting frames from videos
@@ -1052,10 +1058,11 @@
 - Connectors
 - Connectors
 - Connectors
-- Proposal Director — Cinematic Pipeline
+- HexagonCubeCorrespondence
 - BGM Montage Lite
 - Provider refresh — October 23, 2026
-- test_audio_mixer_loudnorm_target.py
+- Edit Director - Documentary Montage Pipeline
+- LipSync
 - shot_prompt_builder.py
 - AYMAN_NOTES — how to use sam-content-os for Ayman (read with SKILL.md)
 - Voice Performance Director
@@ -1071,11 +1078,11 @@
 - TestPhase2ToolContracts
 - TestRemotionScaffold
 - Measuring text in Remotion
-- KPIGrid.tsx
-- gateway
+- DarefulSource
+- JAXASource
 - Storyboard recipe — plan a video as stills the person approves
 - remotion-best-practices/remotion-markup/timing.md
-- GeminiOmniFalVideo
+- MixkitSource
 - Measuring text in Remotion
 - Licences: what may go into a film, how to verify it, how to credit it
 - ig-audit
@@ -1109,18 +1116,18 @@
 - Map element data sources
 - ig-story
 - Captions for talking-head / VO reels
-- KlingVideo
-- Alibaba DashScope — Qwen Image + TTS + ASR
-- MiniMaxFalVideo
+- NARASource
+- NOAASource
+- Validation
 - Map element data sources
-- Azure AI Speech — Text-to-Speech
+- Troubleshooting
 - Map element data sources
-- test_execute_full_flow_with_mocked_api
+- montages
 - Tier 2 — title-image-outro
 - lozenge_tiling.py
 - Common Visual Metaphors
 - rules/compositions.md
-- Getting audio duration with Mediabunny
+- Motion
 - Workflow
 - Sections
 - 1. Eliminating Waterfalls
@@ -1145,8 +1152,8 @@
 - identity
 - TestGuardBlocksOutbound
 - atlas_media_smoke.py
-- SeedanceVideo
-- The process: how a real-recordings soundtrack gets built by agents who cannot hear
+- Mixing in HyperFrames
+- Critic lens: sync (does every sound land on its cause?)
 - Brief: licence audit of every recording
 - Brief: music supervisor (choose the track, verify its grid, edit it to the picture)
 - Brief: source real recordings for {{CATEGORY}}
@@ -1160,20 +1167,21 @@
 - User memory — preferences and recipes
 - SOUND BRIEF: {{FILM}} soundtrack from professional recordings
 - openverse-sfx: free sounds from Openverse, licence-checked
-- HyperFrames
+- The blind "resound" test (`tests/resound.py`)
 - Flyover data sources
 - render
 - remotion-best-practices/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts
 - test_utf8_file_io.py
 - Editable video timelines
+- Critic lens: tonal (pleasant on phones and laptops: harshness, brightness, low end, width, key, limiter)
 - Flyover data sources
-- _as_feature_tensor
+- clip_embedder.py
 - remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts
 - Flyover data sources
-- linear_regression.py
+- SOUND BRIEF: {{FILM}} soundtrack from professional recordings
 - skills/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts
 - Arabic and right-to-left text
-- dsp.py
+- svf
 - Flyover data sources
 - Adding AI voiceover to a Remotion composition
 - skills/remotion-markup/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts
@@ -1182,21 +1190,21 @@
 - Core Principles
 - Scene 1: [Scene Name]
 - Scene 3: [Scene Name]
-- Doubao Speech — Mandarin TTS
-- PieChart.tsx
-- _FakeWSConn
+- Using Three.js and React Three Fiber in Remotion
+- Using Three.js and React Three Fiber in Remotion
+- _install_fake_websocket
 - Checking if a video can be decoded
 - Adaptive Silence Detection
 - Getting video dimensions with Mediabunny
 - Using Lottie Animations in Remotion
 - 4. Client-Side Data Fetching
 - Web Interface Guidelines
-- test_decision_log_approval_policy.py
-- TestPaidToolsCannotSpend
+- Tier 3 — stargazed-data-driven
+- attention_pattern_dots.py
 - operation_routes
 - Rendering Transparent Videos
 - Sponsors
-- TestPhase1ToolNames
+- attention_softmax_masking.py
 - Volcengine Jimeng — 即梦 AI Video Generation
 - asset_generation
 - weight_matrix
@@ -1209,7 +1217,7 @@
 - TestModelRequirements
 - hunyuan_env
 - Using Lottie Animations in Remotion
-- TestGoldenScenarioArtifacts
+- Using Three.js and React Three Fiber in Remotion
 - Arabic and right-to-left text
 - Using Lottie Animations in Remotion
 - ig-profile
@@ -1236,11 +1244,11 @@
 - Requirements & Caches
 - vendor/package.json
 - remotion-docs/SKILL.md
-- HyperFrames slideshow
-- renderDrawer
+- rules/sequencing.md
+- Google — TTS + Imagen + Music + Video (Shared Key)
 - Mathematical Content
-- _execute
-- RandomizeMatrixEntries
+- Executive Producer - Character Animation Pipeline
+- TestIdempotencyKeys
 - trimming.md
 - wan_disk_cleanup.sh
 - finish.sh
@@ -1251,8 +1259,9 @@
 - body
 - headings
 - test_agent_instruction_integrity.py
+- Integration: earshot inside a Cinetic film
 - rankings
-- TestDashscopeRegistryDiscovery
+- _clicks
 - Mocap provenance & licensing
 - LUT library (authoring)
 - ebb 15s
@@ -1261,7 +1270,7 @@
 - skill demo 15s
 - unbroken 15s
 - Ink Theater examples
-- BudgetExceededError
+- .__init__
 - assets/README.md
 - .claude/CLAUDE.md
 - conventions.md
@@ -1276,7 +1285,7 @@
 - smoke.sh
 - remotion-upgrade/SKILL.md
 - openmontage/AGENTS.md
-- curl-examples.sh
+- Critic lens: edges (clicks, cuts, truncations, splices)
 - architecture-avoid-boolean-props.md
 - architecture-compound-components.md
 - patterns-children-over-render-props.md
@@ -1355,34 +1364,78 @@
 - backlot.prompt.md
 - fonts.d.ts
 - render-demo.sh script
+- Critic lens: sync (does every sound land on its cause?)
 - master.sh
 - README.md
 - earshot
 - master_voice.sh
-- remotion-best-practices/rules/text-animations.md
-- Pipeline System
-- EntryStatus
+- text-animations-word-highlight.tsx
+- Critic lens: tonal (pleasant on phones and laptops: harshness, brightness, low end, width, key, limiter)
+- كاتب الكابشن العربي
 - SAM Content OS — مهارة صناعة ريلز انستقرام على Claude
 - Content log
 - On-screen captions (subtitles for the video)
 - Reel performance analysis
-- KlingProtocol
+- سكل الصور المجانية لـ Claude Code 🎨
 - _load_dotenv
-- test_t2v_builder_patches_frame_count_into_length_not_batch_size
-- test_hyperframes_render_existing_preserves_authored_entry
+- image-to-video: a still photo becomes a moving shot
+- Media in HyperFrames
 - fake_requests
+- my-voice: say anything in the creator's own voice
+- Handing the result to an editor
+- Sound already in the project: synthesis, stems, a synthesizer script
 - Detailed director-level package
 - Editor brief
+- Moving Map Render Stability
 - reels/content-log.md
 - religious/content-log.md
 - voice_chain.sh
 - clean_voice.sh
-- fish.audio — Expressive TTS + Voice Cloning
-- TestPhase2ToolNames
+- .estimate_cost
+- Moving Map Render Stability
+- Moving Map Render Stability
+- Moving Map Render Stability
+- youtube-clips: find the footage yourself
+- Examples
+- ContextAnimation
+- Tencent Hunyuan Cloud — Video Generation
+- freellmapi: many free AI tiers behind one local /v1 endpoint
 - مصادر العمل — @aymen.ai.lab
+- init, capture, skills
+- Cards over talking-head footage
+- tier-1-title-card/remotion-src/src/Root.tsx
+- Client Tools
+- MultiHeadedAttention
+- LowRankTransformation
+- 2. Technical Implementation
+- Real-Time Streaming
+- _DegradedComfyVideo
+- What earshot can and cannot judge
+- _with_bed
+- Launch-motion style (the creator's references)
+- What happens on screen → which sound
+- skills/remotion-markup/images.md
+- Framework Integration
+- Volcengine Ark — Direct Seedance 2.0 and 2.5 Video Generation
+- OpenAI — TTS + Image Generation
+- Kling Official — Direct API
+- xAI — Grok Image + Video
+- Third-party notices — Ink Theater
+- session-start.sh
+- TestLiveApiMarkerIsSkipped
+- forge v2: overnight iteration log (historical; forge v2 shipped in 0.2.0)
+- test_forge04_build_refuses_an_originality_measured_on_another_render
+- beats.md
+- remotion-studio/SKILL.md
+- rendering-animate-svg-wrapper.md
+- test_wan21_1_3b_does_not_claim_image_to_video
+- test_default_variant_covers_the_full_matrix
+- test_ti2v_is_the_only_32_aligned_line
+- azure_env
+- video/src/index.ts
 
 ## God Nodes (most connected - your core abstractions)
-1. `ToolResult` - 581 edges
+1. `ToolResult` - 584 edges
 2. `ToolStatus` - 363 edges
 3. `BaseTool` - 353 edges
 4. `ToolTier` - 302 edges
@@ -1394,225 +1447,227 @@
 10. `RetryPolicy` - 162 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `6.1 Animate SVG Wrapper Instead of SVG Element` --references--> `scale()`  [INFERRED]
-  openmontage/.claude/skills/vercel-react-best-practices/AGENTS.md → .claude/skills/ig-human/detect.py
 - `Common Rules (Both Modes)` --references--> `render_report()`  [INFERRED]
   openmontage/skills/pipelines/documentary-montage/compose-director.md → .claude/skills/ig-human/humanize.py
 - `When To Use` --references--> `render_report()`  [INFERRED]
   openmontage/skills/pipelines/documentary-montage/compose-director.md → .claude/skills/ig-human/humanize.py
-- `Aspect Ratio Mixing` --references--> `pad()`  [INFERRED]
-  openmontage/skills/creative/video-stitching.md → .claude/skills/media-use/scripts/lib/index-gen.mjs
 - `Duration` --references--> `spring()`  [INFERRED]
   openmontage/.claude/skills/remotion-best-practices/rules/timing.md → .claude/skills/onetake/lib/motion.js
+- `Animation library decision matrix` --references--> `spring()`  [INFERRED]
+  openmontage/skills/meta/animation-runtime-selector.md → .claude/skills/onetake/lib/motion.js
+- `When to use this skill` --references--> `spring()`  [INFERRED]
+  openmontage/skills/meta/animation-runtime-selector.md → .claude/skills/onetake/lib/motion.js
 
 ## Import Cycles
-- None detected.
+- 2-file cycle: `openmontage/remotion-composer/src/Explainer.tsx -> openmontage/remotion-composer/src/Root.tsx -> openmontage/remotion-composer/src/Explainer.tsx`
+- 2-file cycle: `tools/earshot/earshot/forge/bank.py -> tools/earshot/earshot/forge/knobs.py -> tools/earshot/earshot/forge/bank.py`
+- 2-file cycle: `tools/earshot/earshot/forge/bank.py -> tools/earshot/earshot/forge/sfx.py -> tools/earshot/earshot/forge/bank.py`
+- 2-file cycle: `tools/earshot/earshot/forge/recipes/drip.py -> tools/earshot/earshot/forge/sfx.py -> tools/earshot/earshot/forge/recipes/drip.py`
+- 2-file cycle: `tools/earshot/earshot/forge/fit/__init__.py -> tools/earshot/earshot/forge/fit/auto.py -> tools/earshot/earshot/forge/fit/__init__.py`
+- 2-file cycle: `tools/earshot/earshot/forge/fit/__init__.py -> tools/earshot/earshot/forge/fit/codegen.py -> tools/earshot/earshot/forge/fit/__init__.py`
+- 3-file cycle: `tools/earshot/earshot/forge/fit/__init__.py -> tools/earshot/earshot/forge/fit/codegen.py -> tools/earshot/earshot/forge/fit/auto.py -> tools/earshot/earshot/forge/fit/__init__.py`
 
-## Communities (1425 total, 266 thin omitted)
+## Communities (1473 total, 266 thin omitted)
 
 ### Community 0 - "ToolStatus"
 Cohesion: 0.03
-Nodes (70): TestContract, AudioProbe, FrameSampler, TranscriptFetcher, FreesoundMusic, InworldTTS, LipSync, BaseTool (+62 more)
+Nodes (44): TestContract, AudioEnergy, AudioProbe, VisualQA, CartesiaTTS, InworldTTS, BaseTool, Determinism (+36 more)
 
-### Community 1 - "test_phase3_contracts.py"
-Cohesion: 0.07
-Nodes (12): TestGoogleCredentials, TestGoogleTTS, test_tts_key_uses_header_and_is_redacted_from_errors(), test_tts_only_key_does_not_enable_shared_google_providers(), TestCostAndIdempotency, TestLocaleDerivation, GoogleTTS, get_access_token() (+4 more)
+### Community 1 - "GoogleTTS"
+Cohesion: 0.04
+Nodes (24): TestGoogleCredentials, TestGoogleImagen, TestGoogleTTS, _FakeResponse, imagen_tool(), _post(), test_all_requested_images_are_written(), test_artifacts_match_billed_image_count() (+16 more)
 
 ### Community 2 - "forge/__init__.py"
 Cohesion: 0.02
-Nodes (170): Multilingual (Kokoro voice prefix → language), overlay, 0.2.0 - 2026-10-16, Added, Changed, Known limits, 1. What was built, 2. How to try it (+162 more)
+Nodes (170): func(), 0.2.0 - 2026-10-16, Added, Changed, Known limits, 1. What was built, 2. How to try it, 3. Before / after on the held-out benchmark (+162 more)
 
-### Community 3 - "timeline"
-Cohesion: 0.04
-Nodes (57): Commands by job, Edit the timeline, HyperFrames CLI, Project history, References, Render where, The loop, When a command fails (+49 more)
+### Community 3 - "emit"
+Cohesion: 0.03
+Nodes (79): Added, 7. Frequency space, Add your own fit, Cost, Fit entries (from public-domain recordings), Kits, Knobs: dur, apex, pitch, level, Limits (+71 more)
 
 ### Community 4 - "test_forge_critic.py"
-Cohesion: 0.04
-Nodes (55): total_v2(), contact(), excite(), eq_bands(), eq_match(), match_curve(), _target_profile(), PolishRef (+47 more)
+Cohesion: 0.05
+Nodes (42): total_v2(), _anchors(), bandgram(), _bank(), env_dist(), cost(), EnvRef, label() (+34 more)
 
 ### Community 5 - "bank.py"
-Cohesion: 0.06
-Nodes (35): add_fit(), add_partial(), BankError, build(), build_forge04(), build_pluck(), check(), check_sr() (+27 more)
+Cohesion: 0.08
+Nodes (29): add_fit(), add_partial(), BankError, build(), build_forge04(), build_pluck(), check_sr(), compare_fp() (+21 more)
 
 ### Community 6 - "test_models_hub.py"
 Cohesion: 0.03
-Nodes (70): _default_home(), ensure_dirs(), offline(), threads(), add_cli(), bank_info(), check(), fetch() (+62 more)
+Nodes (67): _default_home(), ensure_dirs(), offline(), threads(), bank_info(), check(), fetch(), _load() (+59 more)
 
 ### Community 7 - "render"
-Cohesion: 0.03
-Nodes (83): study_measures(), normalize(), extra_for(), measure(), pro_penalty(), measure(), measure(), _decode() (+75 more)
+Cohesion: 0.05
+Nodes (56): _env_db(), extra_for(), measure(), pro_penalty(), extra_for(), measure(), pro_penalty(), measure() (+48 more)
 
 ### Community 8 - "from_cues.py"
-Cohesion: 0.02
-Nodes (100): analyse_sound(), arrival_landmarks(), arrive_offset(), channel_count(), clean_hits(), decode_sound(), effective_dur(), family_key() (+92 more)
+Cohesion: 0.03
+Nodes (88): candidates(), main(), pieces(), scan(), tags_of(), usable(), clean_hits(), effective_dur() (+80 more)
 
 ### Community 9 - "rng"
 Cohesion: 0.04
-Nodes (61): _is_source_adapter_class(), _source_classes(), rng(), critic_words(), load_recipe(), recipes(), _attack_ms(), _centroid() (+53 more)
+Nodes (60): rng(), load_recipe(), takes(), _differ(), families(), renders(), test_downlifters_push_first_fall_and_fade(), test_families_render_clean_and_deterministic() (+52 more)
 
 ### Community 10 - "fx.py"
-Cohesion: 0.03
-Nodes (80): Cards over talking-head footage, Pitfalls, Timing, Where the video sits, `data-fx-chain`: effects, Common Request Parameters, FLUX.2 [flex] Specific, Image-to-Image (I2I) (+72 more)
-
-### Community 11 - ".execute"
-Cohesion: 0.06
-Nodes (6): Remotion scene types available in `remotion-composer/`, test_no_timeout_flag_when_not_requested(), test_remotion_timeout_ms_is_passed_through(), test_render_failure_surfaces_remotion_stderr_tail(), fake_run_command(), test_timeout_expired_gives_actionable_message()
-
-### Community 12 - "VideoAnalyzer"
-Cohesion: 0.05
-Nodes (5): SceneDetectEscapingTests, AudioEnergy, SceneDetect, VideoAnalyzer, VideoDownloader
-
-### Community 13 - "emit"
-Cohesion: 0.06
-Nodes (37): fit_pair(), save(), _is_scalar(), _lit(), literal(), load_recipe(), _scalar(), _space_lines() (+29 more)
-
-### Community 14 - "test_semantics.py"
 Cohesion: 0.02
-Nodes (103): 1. Turn The Shape Into A Beat Count, Knobs: dur, apex, pitch, level, add_cli(), _ast(), _ast_text(), _ast_top(), describe(), distinct_windows() (+95 more)
+Nodes (93): 0. The difference between a "real" sound and a motion-design sound, 11. Typing, 12. Logo sting / reveal, 13. Levels and mixing in launch videos, 14. The cheap-SFX checklist (all categories), 15. What this means for earshot forge recipes, 1. Whoosh / swish / swipe, 2. Riser (uplifter, build) (+85 more)
 
-### Community 15 - "Explainer.tsx"
-Cohesion: 0.05
-Nodes (76): Shared Components, Adding a new scene type, Cut types (`cut.type`), Existing synthetic-UI components, Overlay types (`overlay.type`), Remotion Composer — Scene & Overlay Cheat Sheet, CameraMotion, CalloutBox() (+68 more)
+### Community 11 - "VideoCompose"
+Cohesion: 0.03
+Nodes (28): TestVideoComposeOperations, test_cinematic_cut_adapter_builds_a_sequential_timeline(), test_cinematic_cut_adapter_preserves_playback_speed(), test_remotion_media_staging_decodes_file_uris(), test_remotion_render_adapts_cuts_and_stages_local_video(), test_remotion_render_preserves_direct_cinematic_scenes(), test_remotion_timeout_scales_with_scene_count(), test_documentary_renderer_family_maps_to_remotion() (+20 more)
+
+### Community 12 - "test_phase1_contracts.py"
+Cohesion: 0.03
+Nodes (18): Tool Class Naming Convention, TestPhase1ErrorHandling, TestPhase1ToolNames, TestPhase1ToolStatus, _Info, test_transcriber_falls_back_when_cuda_fails_during_iteration(), transcribe(), test_transcriber_uses_ctranslate2_cuda_without_torch() (+10 more)
+
+### Community 13 - "codegen.py"
+Cohesion: 0.13
+Nodes (11): identity(), knobs_of(), _category_of(), _is_scalar(), _lit(), literal(), _scalar(), _space_lines() (+3 more)
+
+### Community 14 - "vocab.py"
+Cohesion: 0.02
+Nodes (125): ab(), active_lufs(), add_cli(), _closer(), compare(), _compare_text(), differences(), feats() (+117 more)
+
+### Community 15 - "ref_remotion"
+Cohesion: 0.02
+Nodes (155): Adding a new scene type, Cut types (`cut.type`), Existing synthetic-UI components, Overlay types (`overlay.type`), Remotion Composer — Scene & Overlay Cheat Sheet, calculateCinematicMetadata(), CinematicRenderer(), { fontFamily } (+147 more)
 
 ### Community 16 - "earshot/critique.py"
-Cohesion: 0.04
-Nodes (57): _fn(), __getattr__(), main(), _parser(), _register(), _actions(), add_cli(), _cmd() (+49 more)
+Cohesion: 0.05
+Nodes (52): main(), _parser(), _register(), _actions(), add_cli(), _cmd(), critique(), critique_text() (+44 more)
 
-### Community 17 - "ToolResult"
+### Community 17 - "test_provider_refresh.py"
 Cohesion: 0.02
-Nodes (96): BaseTool Contract, Tool Contract, When Building New Tools, response(), test_bfl_resume_cannot_send_key_to_other_host(), test_bfl_resume_does_not_resubmit(), test_bfl_string_reference_and_dimension_pair(), test_bria_fal_url_edit_maps_instruction() (+88 more)
+Nodes (57): test_bria_fal_url_edit_maps_instruction(), test_nano_host_specific_routing(), test_new_fal_routes_validate_exact_contracts(), test_atlas_nano_aspect_ratio_and_local_mask(), test_avatar_audio_is_exclusive(), test_avatar_v_eligibility_before_paid_post(), test_cartesia_version_and_inworld_auth(), test_fal_image_edits_preserve_mask_and_references() (+49 more)
 
 ### Community 18 - "_tonal.py"
 Cohesion: 0.04
-Nodes (23): _hit(), render(), _damper(), _len(), _note(), _pluck(), render(), run_freqs() (+15 more)
+Nodes (22): allows(), _bubble(), check(), render(), _hit(), render(), _alias(), env() (+14 more)
 
-### Community 19 - "ref_react"
-Cohesion: 0.08
-Nodes (47): AR_DIGITS, E, Ease, Num, hexA(), lineSplit(), mixRGBA(), pageAt() (+39 more)
-
-### Community 20 - "source_media_review.py"
-Cohesion: 0.07
-Nodes (20): detect_media_type(), has_user_media(), _infer_audio_usability(), _infer_video_usability(), _parse_fps(), _probe_audio(), _probe_image(), _probe_video() (+12 more)
+### Community 20 - "validate_artifact"
+Cohesion: 0.05
+Nodes (28): detect_media_type(), has_user_media(), _infer_audio_usability(), _infer_video_usability(), _parse_fps(), _probe_audio(), _probe_image(), _probe_video() (+20 more)
 
 ### Community 21 - "realness.py"
-Cohesion: 0.03
-Nodes (68): Files, manifests, tools, Licences: what is allowed, Picture map (film seconds; cue ids from `{{CUES}}`), Quality bar, SOUND BRIEF: {{FILM}} soundtrack from professional recordings, Sound concept, db(), list_media() (+60 more)
+Cohesion: 0.04
+Nodes (59): Critic, _fv(), _holdout_dir(), _holdout_get(), holdout_key(), _holdout_put(), _mono(), resolve_mode() (+51 more)
 
 ### Community 22 - "sines.py"
 Cohesion: 0.04
-Nodes (46): _analyze(), _band_centers(), _band_env(), _db(), describe(), _env_bias(), fit(), _fit_window() (+38 more)
+Nodes (52): _analyze(), _band_centers(), _band_env(), _db(), describe(), _env_bias(), fade_in_s(), fit() (+44 more)
 
 ### Community 23 - "timeline.py"
-Cohesion: 0.03
-Nodes (70): Level 2: what gets installed and from where, Frame Object, Frame Path Convention, Null Fields, Output Format, Result JSON, Top-Level Fields, Transcript Segment (+62 more)
+Cohesion: 0.02
+Nodes (90): Level 2: what gets installed and from where, to_mono(), callable_module(), active_length(), fmt_t(), _logspec(), _place_labels(), sheet() (+82 more)
 
-### Community 24 - "taste_test.py"
-Cohesion: 0.09
-Nodes (27): Archive size and `.hyperframesignore`, candidates(), main(), pieces(), scan(), tags_of(), usable(), load_steady() (+19 more)
+### Community 24 - "resound.py"
+Cohesion: 0.07
+Nodes (33): combine(), compare(), edits(), groups(), level_in(), main(), momentary(), agreement() (+25 more)
 
-### Community 25 - "compare.py"
-Cohesion: 0.09
-Nodes (23): callable_module(), ab(), active_length(), active_lufs(), add_cli(), _closer(), compare(), _compare_text() (+15 more)
+### Community 25 - "AudioEnhance"
+Cohesion: 0.07
+Nodes (14): comparison_outputs(), _get_duration(), _get_file_size_mb(), _has_ffmpeg(), TestPhase2Comparison, TestPresets, _audio(), _probe() (+6 more)
 
 ### Community 26 - "auto.py"
-Cohesion: 0.05
-Nodes (50): gesture(), _add_space(), _anchor_times(), _anchors(), mk(), _assign(), _cand_fit(), channels_of() (+42 more)
+Cohesion: 0.04
+Nodes (58): gesture(), How it works, _add_space(), _anchor_times(), _anchors(), mk(), apply_post(), _assign() (+50 more)
 
 ### Community 27 - "test_interfaces.py"
-Cohesion: 0.04
-Nodes (64): build_prompt(), _check(), critique(), Gemini, _json(), LLMError, _msg(), normalize() (+56 more)
+Cohesion: 0.03
+Nodes (68): build_prompt(), _check(), critique(), encode(), Gemini, _json(), LLMError, _msg() (+60 more)
 
-### Community 28 - "TTSSelector"
-Cohesion: 0.10
-Nodes (12): _response(), test_contract_models_and_cost(), test_error_redacts_fal_key(), test_execute_submits_once_and_downloads_audio(), test_invalid_model_does_not_submit(), test_tts_selector_routes_to_fal_provider(), test_mai_selector_normalizes_controls(), test_fal_v4_native_fields_and_resume() (+4 more)
+### Community 28 - "test_stock_source_adapters.py"
+Cohesion: 0.08
+Nodes (20): _adapter_names(), _EmptyOkResponse, _install_fake_transport(), test_search_propagates_transport_errors(), boom(), test_search_returns_empty_when_the_source_has_no_results(), test_stock_source_autodiscovery_includes_new_sources(), test_wikimedia_cascade_falls_back_on_multi_word() (+12 more)
 
 ### Community 29 - "modal.py"
-Cohesion: 0.03
-Nodes (63): _attack_modes(), _band_candidates(), band_centres(), band_masks(), _cancelling(), check(), _dedupe(), env_corr() (+55 more)
+Cohesion: 0.04
+Nodes (58): _attack_modes(), _band_candidates(), band_centres(), band_masks(), _cancelling(), check(), _dedupe(), env_corr() (+50 more)
 
-### Community 30 - "whoosh.py"
-Cohesion: 0.05
-Nodes (29): _comb(), preset(), recipe(), render(), local_space(), recipe(), render(), local_space() (+21 more)
+### Community 30 - "types"
+Cohesion: 0.04
+Nodes (39): _comb(), preset(), recipe(), render(), _box(), _buffer(), _grid(), recipe_for() (+31 more)
 
-### Community 32 - "click.py"
-Cohesion: 0.06
-Nodes (38): onset(), pan_to_stereo(), place(), stack(), sub_drop(), xfade(), limit(), burst() (+30 more)
+### Community 32 - "SearchFilters"
+Cohesion: 0.10
+Nodes (3): filters_for(), SearchFilters, ESASource
 
 ### Community 33 - "mcp_server.py"
-Cohesion: 0.06
-Nodes (47): _adapt(), add_cli(), _api(), build(), _call(), compact(), _cues(), _detail() (+39 more)
+Cohesion: 0.07
+Nodes (40): _api(), _call(), compact(), _cues(), _detail(), _dumps(), _file(), _format() (+32 more)
 
 ### Community 34 - "BaoudaReel.tsx"
-Cohesion: 0.06
-Nodes (71): find(), Scene(), Tasbih(), w(), hash(), rad(), Callout(), D (+63 more)
+Cohesion: 0.04
+Nodes (184): 6. Build in Remotion (`video/src/religious/`), ADHKAR_TOTAL, AdhkarReel(), D, find(), Hook(), i0(), Label() (+176 more)
 
 ### Community 35 - "re"
 Cohesion: 0.03
-Nodes (64): analyse(), main(), pretty(), render(), split_beats(), tc(), words(), chunks() (+56 more)
+Nodes (84): bar(), check_burstiness(), check_fingerprint(), check_slop(), check_specificity(), check_voice(), clamp(), main() (+76 more)
 
 ### Community 36 - "ref_node_fs"
-Cohesion: 0.05
-Nodes (37): CENTER, COUNTRIES, framesDir, MARGIN, N, isMainModule(), CLI_MEDIA_USE, SKILLS (+29 more)
+Cohesion: 0.06
+Nodes (33): isMainModule(), CLI_MEDIA_USE, SKILLS, skillScripts(), invocation(), manifests, pluginVersion(), root (+25 more)
 
 ### Community 37 - "ToolRegistry"
-Cohesion: 0.02
-Nodes (63): Tool Class Naming Convention, Tool Registry, isolated_tool_registry(), test_registry_discovers_atlas_tools(), TestComfyUISetupOffer, TestRegistryDiscovery, TestRegistryDiscovery, test_registry_discovers_kling_avatar() (+55 more)
+Cohesion: 0.03
+Nodes (41): Tool Registry, Prerequisites, Prerequisites, test_registry_discovers_atlas_tools(), TestComfyUISetupOffer, TestDashscopeRegistryDiscovery, TestRegistryDiscovery, TestRegistryDiscovery (+33 more)
 
-### Community 38 - "make_handler"
-Cohesion: 0.53
-Nodes (5): make_handler(), do_GET(), do_HEAD(), do_POST(), _send()
+### Community 38 - "listen_page.py"
+Cohesion: 0.11
+Nodes (19): build(), cut_moment(), duration_of(), extract_audio(), kind_of(), lan_ip(), main(), make_handler() (+11 more)
 
 ### Community 39 - "audio.py"
 Cohesion: 0.03
-Nodes (90): sha(), array_id(), AudioError, check_paths(), _decode(), _ffmpeg_reason(), file_id(), _key() (+82 more)
+Nodes (64): inspect(), test_actual_video_rendering_inputs_change_cached_artifact(), array_id(), AudioError, check_paths(), _decode(), duration(), _ffmpeg_reason() (+56 more)
 
 ### Community 40 - "earshot/skills/real-sound/scripts/mix.py"
-Cohesion: 0.11
-Nodes (24): apply_fades(), auto_curve(), biquad(), check_files(), db2a(), decode(), dump(), env_index() (+16 more)
+Cohesion: 0.17
+Nodes (17): apply_fades(), biquad(), check_files(), decode(), dump(), env_index(), eq(), h01() (+9 more)
 
-### Community 41 - "test_forge_recipes_digital.py"
-Cohesion: 0.04
-Nodes (52): peq(), crush(), glitch(), _box(), _buffer(), _grid(), recipe_for(), render() (+44 more)
+### Community 41 - "keypress.py"
+Cohesion: 0.03
+Nodes (72): 10. Glitch / stutter / digital, The bank, peq(), crush(), _fade_edges(), glitch(), stutter(), _box() (+64 more)
 
-### Community 42 - "math"
-Cohesion: 0.04
-Nodes (45): beat_grid(), check_grid(), decode(), detect(), detrend(), kick_peaks(), kick_phase_shift(), kick_stats() (+37 more)
+### Community 42 - "subprocess"
+Cohesion: 0.03
+Nodes (86): energy(), energy_map(), flow(), main(), sheets(), stats(), audio_stats(), film_fps() (+78 more)
 
-### Community 43 - "test_phase0_contracts.py"
+### Community 43 - "load_pipeline"
 Cohesion: 0.04
-Nodes (29): check_extension_permitted(), _condition_is_active(), ExtensionNotPermitted, get_permitted_extensions(), get_reference_input_config(), get_required_tools(), get_stage_order(), get_stage_review_focus() (+21 more)
+Nodes (28): check_extension_permitted(), _condition_is_active(), ExtensionNotPermitted, get_permitted_extensions(), get_reference_input_config(), get_required_tools(), get_stage_order(), get_stage_review_focus() (+20 more)
 
 ### Community 44 - "scene.js"
 Cohesion: 0.02
-Nodes (80): AR, archC, archC2, archFill, beamTop, bigHalo, braidB, braidB2 (+72 more)
+Nodes (82): AR, archC, archC2, archFill, beamTop, bigHalo, braidB, braidB2 (+74 more)
 
 ### Community 45 - "test_clip_cache.py"
 Cohesion: 0.07
-Nodes (38): _default_metadata(), _fake_clip(), test_cache_entry_from_dict_tolerates_missing_fields(), test_cache_entry_round_trip_through_dict(), test_cache_hit_is_a_hard_link_not_a_copy_when_possible(), test_default_cache_dir_falls_back_to_home(), test_default_cache_dir_uses_env_override(), test_default_max_total_bytes_ignores_garbage_override() (+30 more)
+Nodes (37): _default_metadata(), _fake_clip(), test_cache_entry_from_dict_tolerates_missing_fields(), test_cache_entry_round_trip_through_dict(), test_cache_hit_is_a_hard_link_not_a_copy_when_possible(), test_default_cache_dir_falls_back_to_home(), test_default_cache_dir_uses_env_override(), test_default_max_total_bytes_ignores_garbage_override() (+29 more)
 
 ### Community 46 - "quality.py"
-Cohesion: 0.07
-Nodes (35): Commands, earshot fit: translate a recording into code, Licence, Limits (honest), Measured quality, Morph examples, Quality metrics (`fit/quality.py`), The mini blind test (+27 more)
+Cohesion: 0.10
+Nodes (25): Quality metrics (`fit/quality.py`), _align(), attack(), bandgram(), clap_cos(), clap_embed(), _db(), describe_pair() (+17 more)
 
 ### Community 47 - "sys"
-Cohesion: 0.04
-Nodes (56): build_film(), put_stem(), cmd_build(), cmd_ladder(), db(), duck_stem(), excerpt(), ff() (+48 more)
+Cohesion: 0.05
+Nodes (38): build_film(), put_stem(), cmd_build(), cmd_ladder(), db(), duck_stem(), excerpt(), ff() (+30 more)
 
 ### Community 48 - "space.py"
-Cohesion: 0.04
-Nodes (51): band_masks(), fade_in_s(), finish(), _limited(), _lit(), render(), synth_noise(), to_code() (+43 more)
+Cohesion: 0.05
+Nodes (44): _align2(), stereo(), band_masks(), finish(), active_span(), band_powers(), corr(), _db() (+36 more)
 
-### Community 49 - "NiamReel.tsx"
-Cohesion: 0.13
-Nodes (53): 6. Build in Remotion (`video/src/religious/`), 13. خريطة الملفات — File map, 16. الأسلوب ٢ — Style v2 (2026-10-29): hand-inked, acted, finished, AdhkarReel(), D, Hook(), i0(), Label() (+45 more)
+### Community 49 - "Candidate"
+Cohesion: 0.09
+Nodes (5): Candidate, CoverrSource, LibraryOfCongressSource, Pond5PublicDomainSource, VidevoSource
 
 ### Community 50 - "knobs.py"
 Cohesion: 0.07
-Nodes (36): Fixed (review before release), estimate_pitch(), _aim_tonal(), meas(), upd(), apply(), _cat(), describe() (+28 more)
+Nodes (38): estimate_pitch(), _aim_tonal(), first_step(), meas(), step(), upd(), apply(), _cat() (+30 more)
 
-### Community 51 - "common.py"
-Cohesion: 0.03
-Nodes (60): decode_mono(), _decode_text(), events_track(), _fold(), fold_cues(), fold_report(), gesture_times(), load_json() (+52 more)
+### Community 51 - "load_json"
+Cohesion: 0.07
+Nodes (28): _decode_text(), load_json(), read_stdin_text(), read_text_any(), ff(), main(), render(), apply_batch() (+20 more)
 
 ### Community 52 - "verify-motion.mjs"
 Cohesion: 0.12
@@ -1620,119 +1675,123 @@ Nodes (11): crop, dims, dir, interval, min, minMotion, refDur, reference (+3 mor
 
 ### Community 53 - "HunyuanImage"
 Cohesion: 0.06
-Nodes (32): test_api_key_filters_comment_like_values(), test_api_key_strips_whitespace(), test_auth_headers(), test_build_payload_all_params(), test_build_payload_logo_param_skips_empty(), test_build_payload_minimal(), test_build_payload_omits_none_seed(), test_build_payload_with_logo_param() (+24 more)
+Nodes (35): test_api_key_filters_comment_like_values(), test_api_key_strips_whitespace(), test_auth_headers(), test_build_payload_all_params(), test_build_payload_logo_param_skips_empty(), test_build_payload_minimal(), test_build_payload_omits_none_seed(), test_build_payload_with_logo_param() (+27 more)
 
 ### Community 54 - "write_checkpoint"
-Cohesion: 0.05
-Nodes (48): Checkpoint System, _archive_superseded_checkpoint(), _checkpoint_path(), CheckpointValidationError, _decision_log_path(), _enforce_stage_prerequisites(), get_completed_stages(), get_latest_checkpoint() (+40 more)
+Cohesion: 0.04
+Nodes (60): Checkpoint System, _archive_superseded_checkpoint(), _checkpoint_path(), CheckpointValidationError, _decision_log_path(), _enforce_stage_prerequisites(), get_completed_stages(), get_latest_checkpoint() (+52 more)
 
-### Community 55 - "remotion-composer/src/Root.tsx"
-Cohesion: 0.06
-Nodes (46): Announce Before Execution, Ask Before Major Changes, Composition Authoring Mode — Templated vs Atelier, Decision Communication Contract, Escalate Blockers Explicitly, No Unilateral Substitutions, Present Both Composition Runtimes (HARD RULE), Re-log Changed Decisions (Binding) (+38 more)
+### Community 55 - "cinematic/types.ts"
+Cohesion: 0.21
+Nodes (10): signalFromTomorrowWithMusicFixture, CinematicBaseScene, CinematicCaptionConfig, CinematicRendererProps, CinematicScene, CinematicSoundtrack, CinematicTitleScene, CinematicTone (+2 more)
 
 ### Community 56 - "fit"
 Cohesion: 0.04
-Nodes (55): Request Parameters, How it works, apply_post(), bed_noise(), bed_of(), character(), _env_frames(), _env_gain() (+47 more)
+Nodes (64): bed_noise(), finished(), fit(), scored(), _gate_map(), _gated(), _mix_post(), morph() (+56 more)
 
-### Community 57 - "test_kling_official_core.py"
-Cohesion: 0.06
-Nodes (26): HelperFakeClient, HelperFakeResponse, HelperFakeSession, read(), test_account_usage_cache_is_scoped_by_api_identity(), test_account_usage_helper_uses_endpoint_cache_and_throttle(), test_account_usage_helper_uses_kling_auth_header(), test_ai_video_skill_metadata_and_new_skill_link() (+18 more)
+### Community 57 - "scripts/beats.py"
+Cohesion: 0.09
+Nodes (17): beat_grid(), check_grid(), decode(), detect(), detrend(), kick_peaks(), kick_phase_shift(), kick_stats() (+9 more)
 
-### Community 58 - "ref_node_path"
+### Community 58 - "tts.mjs"
 Cohesion: 0.05
-Nodes (55): argv, dur, output, positional, list(), geminiAuth(), geminiConfigured(), GEMINI_TTS_MODEL (+47 more)
+Nodes (56): Cloned voices — `scripts/heygen-voice.mjs`, argv, dur, output, positional, clone(), list(), main() (+48 more)
 
 ### Community 59 - "earshot/gallery.py"
-Cohesion: 0.14
-Nodes (22): _bench_block(), bench_of(), bench_stale(), bench_summary(), _card(), critic_of(), _e(), _f() (+14 more)
+Cohesion: 0.04
+Nodes (53): held_out(), align_variants(), _Assets, audition_ok(), _band_mean(), _bench_block(), _bench_index(), bench_of() (+45 more)
 
 ### Community 60 - "manimlib"
 Cohesion: 0.04
-Nodes (12): AttentionPatternDots, softmax(), AttentionSoftmaxMasking, softmax(), CostFunction, EmbeddingMatrixScene, HexagonCubeCorrespondence, ClassicNeuronDiagram (+4 more)
+Nodes (10): CostFunction, EmbeddingMatrixScene, FibonacciEigenvalues, FibonacciVisualization, LinearRegression, QueryKeyDotProducts, QueryKeySpaceMapping, Simple3D (+2 more)
+
+### Community 61 - "test_asset_cache_output_references.py"
+Cohesion: 0.08
+Nodes (7): test_nonmatching_or_multiple_output_entries_are_preserved(), test_single_output_aliases_rebind_without_rewriting_provenance(), _cache_execute(), wrapper(), _fingerprint_value(), _is_cacheable(), _result_from_cache()
 
 ### Community 62 - "gain_db"
-Cohesion: 0.05
-Nodes (47): 5. Build, 10. buses and master, 11. What mix.py writes, 12. qa_ok: acknowledging a deliberate exception, 13. Worked examples from a shipped film, 2. The cue file, 3. samples, 4. slices (+39 more)
+Cohesion: 0.11
+Nodes (21): 10. buses and master, 11. What mix.py writes, 12. qa_ok: acknowledging a deliberate exception, 13. Worked examples from a shipped film, 1. Top level and includes, 2. The cue file, 3. samples, 4. slices (+13 more)
 
 ### Community 63 - "ComfyUIError"
 Cohesion: 0.10
 Nodes (8): `comfyui_image` -- Image Generation, `comfyui_music` -- Music Generation (shipped, with a native-node bundled workflow), `comfyui_video` -- Video Generation, Open Questions, Tool Specifications, fake_generate(), fake_generate(), ComfyUIError
 
-### Community 64 - "resolveAsset"
-Cohesion: 0.07
-Nodes (36): CardFlash(), CollageBurst(), CollageBurstProps, CollageCard(), CollageClip, CollageTransition, { fontFamily: playfairFamily }, { fontFamily: playfairItalic } (+28 more)
+### Community 64 - "spectral.py"
+Cohesion: 0.14
+Nodes (20): _attack_ms(), compare(), _db(), _env_db(), _find_ridges(), _hann(), _interp_rows(), _keyframes() (+12 more)
 
 ### Community 65 - "manifest.mjs"
 Cohesion: 0.09
-Nodes (49): Aspect-Ratio Behavior, formatDims(), formatDur(), generateIndexContent(), pad(), regenerateIndex(), allocateId(), appendRecord() (+41 more)
+Nodes (48): formatDims(), formatDur(), generateIndexContent(), pad(), regenerateIndex(), allocateId(), appendRecord(), currentRecords() (+40 more)
 
 ### Community 66 - "WeightMatrix"
 Cohesion: 0.22
 Nodes (3): NumericEmbedding, value_to_color(), WeightMatrix
 
 ### Community 67 - "Cloud Providers"
-Cohesion: 0.03
-Nodes (65): API and billing notes, API Notes, API Notes, Atlas Cloud — Image and Video Gateway, Azure AI Speech — Speech-to-Text, Cloud Providers, ElevenLabs — Voice, Music, Sound Effects, fal.ai — Multi-Model Gateway (+57 more)
+Cohesion: 0.04
+Nodes (52): Alibaba DashScope — Qwen Image + TTS + ASR, API notes, API Notes, API Notes, API Notes, Atlas Cloud — Image and Video Gateway, Azure AI Speech — Speech-to-Text, Azure AI Speech — Text-to-Speech (+44 more)
 
 ### Community 68 - "KlingOfficialVideo"
-Cohesion: 0.11
-Nodes (14): test_classic_image_to_video_uses_reference_image_path(), test_classic_text_to_video_payload(), test_execute_downloads_video_and_returns_artifact(), test_omni_reference_payload(), test_turbo_payloads(), test_video_account_resource_error_includes_diagnostic(), create_classic_task(), test_video_callback_payloads_and_validation() (+6 more)
+Cohesion: 0.09
+Nodes (17): test_classic_image_to_video_uses_reference_image_path(), test_classic_text_to_video_payload(), test_execute_downloads_all_omni_video_outputs_and_records_metadata(), test_execute_downloads_video_and_returns_artifact(), test_omni_reference_payload(), test_turbo_payloads(), test_video_account_resource_error_includes_diagnostic(), create_classic_task() (+9 more)
 
 ### Community 69 - "remotion-markup/REFERENCE.md"
 Cohesion: 0.04
-Nodes (48): FFmpeg in Remotion, Trimming videos, Dynamic image paths, Getting image dimensions, Sizing and positioning, Measuring DOM nodes in Remotion, Measuring element dimensions, `<HtmlInCanvasMotionBlur>` (+40 more)
+Nodes (46): Dynamic image paths, Getting image dimensions, Sizing and positioning, Measuring DOM nodes in Remotion, Measuring element dimensions, `<HtmlInCanvasMotionBlur>`, Motion blur, Color picker (+38 more)
 
 ### Community 70 - "test_asset_cache.py"
 Cohesion: 0.09
 Nodes (27): asset_cache_enabled(), AssetCache, AssetCacheEntry, _copy_file(), default_asset_cache_dir(), default_max_total_bytes(), _fake_asset(), test_copy_file_makes_independent_copy() (+19 more)
 
-### Community 71 - "synth.py"
-Cohesion: 0.08
-Nodes (55): bell(), bleep(), boom(), conv(), downl(), drone(), fade(), fft_filt() (+47 more)
+### Community 71 - "The project's event list (typed cues)"
+Cohesion: 0.20
+Nodes (9): A design-time list, a render fitted to the voice: the time map, Checking "is this the right render", Format, How to give a new project such a list, Kinds and what they become, No project list: write it from the frames, The event time and the synthesized sound, The project's event list (typed cues) (+1 more)
 
 ### Community 73 - "scoring.py"
 Cohesion: 0.08
 Nodes (17): _compute_continuity(), _compute_control(), _compute_cost_efficiency(), _compute_task_fit(), _expand_synonyms(), format_ranking(), _is_stock_like_provider(), _keyword_overlap() (+9 more)
 
 ### Community 74 - "remotion-markup/SKILL.md"
-Cohesion: 0.03
-Nodes (49): Cropping, Dynamic image paths, Getting image dimensions, Sizing and positioning, Measuring DOM nodes in Remotion, Measuring element dimensions, `<HtmlInCanvasMotionBlur>`, Motion blur (+41 more)
+Cohesion: 0.04
+Nodes (46): Cropping, Measuring DOM nodes in Remotion, Measuring element dimensions, `<HtmlInCanvasMotionBlur>`, Motion blur, Color picker, Choose the timing boundary, 3D content (+38 more)
 
 ### Community 75 - ".claude/skills/real-sound/scripts/qa.py"
-Cohesion: 0.07
-Nodes (35): bands(), centroid(), check_audibility(), check_clicks(), check_coverage(), check_density(), check_edges(), check_harshness() (+27 more)
+Cohesion: 0.04
+Nodes (59): apply_fades(), auto_curve(), biquad(), check_files(), db2a(), decode(), dump(), env_index() (+51 more)
 
 ### Community 76 - "unbake.py"
 Cohesion: 0.10
 Nodes (26): _best_lag(), classify(), coarse_lag(), _corr(), _decode(), _decode_sum(), _dot(), _duration() (+18 more)
 
-### Community 77 - "KlingOfficialImage"
-Cohesion: 0.11
-Nodes (12): test_edit_payload_converts_image_path_to_base64(), test_execute_downloads_all_image_results(), test_execute_image_omni_series_records_references_callback_and_artifacts(), test_generation_payload(), test_image_cost_estimate_is_not_zero(), test_image_model_must_match_api_family(), test_image_omni_element_list_and_callback_payload(), test_image_schema_and_skill() (+4 more)
+### Community 77 - "Animation Standards Reference"
+Cohesion: 0.07
+Nodes (26): Aggressive Escalation Triggers, Guidelines, Initial Response, Operating Posture, Part 1 — Findings table (REQUIRED), Part 2 — Verdict (REQUIRED), Remedial Preference Hierarchy, Required Output Format (+18 more)
 
 ### Community 78 - "VeoVideo"
-Cohesion: 0.12
-Nodes (3): TestVeoVideo, test_veo_explicit_vertex_mode_supports_adc(), VeoVideo
+Cohesion: 0.06
+Nodes (12): TestGoogleMusic, TestVeoVideo, _Models, test_blank_google_location_uses_documented_default(), test_google_music_requests_the_global_vertex_location(), test_veo_accepts_vertex_and_requires_inline_bytes(), _VertexClient, _VideoAsset (+4 more)
 
-### Community 79 - "build_index.py"
-Cohesion: 0.10
-Nodes (22): _catalog_key(), describe(), load_catalog(), main(), _num(), pack_record(), _read_catalog(), scan() (+14 more)
+### Community 79 - "common.py"
+Cohesion: 0.03
+Nodes (67): _catalog_key(), describe(), load_catalog(), main(), _num(), pack_record(), _read_catalog(), scan() (+59 more)
 
 ### Community 80 - ".claude/skills/real-sound/scripts/variant.py"
-Cohesion: 0.09
-Nodes (18): apply_ops(), change(), dump1(), edits_for(), find(), ident(), insert(), scan() (+10 more)
+Cohesion: 0.08
+Nodes (24): apply_ops(), change(), dump1(), edits_for(), find(), ident(), insert(), main() (+16 more)
 
-### Community 81 - "ref_remotion"
-Cohesion: 0.04
-Nodes (42): RemotionRoot(), TitleCard(), ImageScene(), MultiScene(), OutroScene(), TitleScene(), RemotionRoot(), Composition shape (+34 more)
+### Community 81 - "ref_react"
+Cohesion: 0.03
+Nodes (54): CountryLabel(), clamp01(), Country, countryPolygons, DRAW, EMPTY, END, lerp() (+46 more)
 
-### Community 82 - "KlingLipSync"
-Cohesion: 0.09
-Nodes (15): test_advanced_lip_sync_accepts_official_nested_face_choose(), test_advanced_lip_sync_execute_downloads_video(), test_advanced_lip_sync_payload_uses_face_and_audio_path(), test_advanced_lip_sync_rejects_conflicting_top_level_and_nested_values(), test_auto_select_face_area_avoids_position_inflation(), test_avatar_payload_uses_image_and_audio_paths(), test_avatar_schema_and_local_tool_are_distinct(), test_full_lip_sync_auto_selects_largest_face_and_downloads() (+7 more)
+### Community 82 - "archive_org.py"
+Cohesion: 0.11
+Nodes (7): ArchiveOrgSource, _license_from_collection(), _looks_like_year(), _parse_length(), _pick_video_file(), _safe_int(), _to_text()
 
-### Community 83 - "kit.py"
-Cohesion: 0.04
-Nodes (63): add_cli(), run(), audition(), bed_level(), check(), corr(), _digest(), _edit_problems() (+55 more)
+### Community 83 - "json"
+Cohesion: 0.03
+Nodes (93): authenticate(), test_schema_snapshot_contains_phase1_contract_fields(), cinetic uses earshot, How to read the numbers (and how far to trust them), Python and MCP, _fn(), __getattr__(), add_warning() (+85 more)
 
 ### Community 84 - "Using audio in Remotion"
 Cohesion: 0.08
@@ -1744,7 +1803,7 @@ Nodes (32): anomalies, argv, audioMeta, bgmFields, bgmModeOverride, HERE, hyperf
 
 ### Community 86 - "n_of"
 Cohesion: 0.02
-Nodes (125): bell(), butter(), env_curve(), env_exp(), fade(), fm(), n_of(), stereo() (+117 more)
+Nodes (160): The universal design chain (per sound), air(), align(), bell(), butter(), contact(), env_curve(), env_exp() (+152 more)
 
 ### Community 87 - "remotion-composer/package.json"
 Cohesion: 0.06
@@ -1759,16 +1818,16 @@ Cohesion: 0.08
 Nodes (14): _build_image_content(), _build_result_response(), _build_status_response(), _build_submit_response(), _FakeResponse, mock_requests(), seedream_tool(), _setup_mock_execution() (+6 more)
 
 ### Community 90 - "motion.js"
-Cohesion: 0.04
-Nodes (73): 6. Transitions always, Painting, What the film added to the skill, carouselLoop(), cursor(), flyThrough(), follow(), gather() (+65 more)
+Cohesion: 0.07
+Nodes (48): camera(), carouselLoop(), cursor(), flyThrough(), follow(), gather(), hop(), impact() (+40 more)
 
 ### Community 91 - "sfx_palette.py"
-Cohesion: 0.06
-Nodes (36): air(), bp(), bubble(), demo(), glass(), hp(), impulse(), lp() (+28 more)
+Cohesion: 0.14
+Nodes (16): air(), bp(), bubble(), demo(), glass(), hp(), impulse(), lp() (+8 more)
 
-### Community 92 - "wave"
-Cohesion: 0.08
-Nodes (28): save_loop(), check(), click_stem(), click_track(), ff(), fixture_library(), main(), beeps() (+20 more)
+### Community 92 - "backlot_watch_captures.py"
+Cohesion: 0.15
+Nodes (10): active_stage(), capture_project(), capture_slug(), capture_url(), fetch_json(), main(), state_fingerprint(), watch() (+2 more)
 
 ### Community 93 - "stages"
 Cohesion: 0.04
@@ -1787,20 +1846,20 @@ Cohesion: 0.18
 Nodes (14): args_after_separator(), build(), build_terrain(), clear_scene(), import_asset_collection(), look_at(), main(), make_ribbon() (+6 more)
 
 ### Community 98 - "earshot/skills/real-sound/scripts/qa.py"
-Cohesion: 0.06
-Nodes (36): at(), bands(), centroid(), check_audibility(), check_clicks(), check_coverage(), check_density(), check_edges() (+28 more)
+Cohesion: 0.12
+Nodes (20): bands(), centroid(), check_audibility(), check_coverage(), check_density(), check_harshness(), check_loudness(), check_sync() (+12 more)
 
 ### Community 99 - "character-animation.yaml"
 Cohesion: 0.04
 Nodes (45): category, compatible_playbooks, also_works, custom_allowed, recommended, default_checkpoint_policy, description, extensions (+37 more)
 
 ### Community 100 - "WanVideo"
-Cohesion: 0.13
+Cohesion: 0.14
 Nodes (4): TestContract, TestPlan, TestRuntimeEstimate, WanVideo
 
 ### Community 101 - "plugin-installation.md"
-Cohesion: 0.12
-Nodes (12): Access, Commands, Figma → HyperFrames, Motion (connector), Shaders, Storyboards: frames are KEYFRAMES, not slides, Running from an installed plugin, Looks on real footage (+4 more)
+Cohesion: 0.10
+Nodes (16): Access, Commands, Figma → HyperFrames, Motion (connector), Shaders, Storyboards: frames are KEYFRAMES, not slides, Running from an installed plugin, Contributing (+8 more)
 
 ### Community 102 - "HeyGen Avatars"
 Cohesion: 0.04
@@ -1818,53 +1877,61 @@ Nodes (44): category, compatible_playbooks, also_works, custom_allowed, recommen
 Cohesion: 0.07
 Nodes (9): fake_ffmpeg(), FakePIL, _seek_positions(), test_duration_probe_rejects_unusable_values(), test_duration_probe_survives_a_missing_ffprobe(), test_explicit_frame_indices_still_use_the_select_filter(), test_falls_back_when_duration_is_unknown(), test_samples_span_the_whole_clip() (+1 more)
 
-### Community 106 - "bank.py"
-Cohesion: 0.05
-Nodes (40): add_warning(), _block(), category_info(), get(), __getattr__(), ids(), list_sounds(), _load() (+32 more)
-
-### Community 107 - "test_forge_recipes_impact.py"
+### Community 106 - "test_bank.py"
 Cohesion: 0.06
-Nodes (29): measure(), subdrop(), _band_db(), _corr(), _decay_rough(), _env_db(), _members(), _onset6k_db() (+21 more)
+Nodes (37): _block(), category_info(), check(), get(), __getattr__(), ids(), list_sounds(), _load() (+29 more)
+
+### Community 107 - "numpy"
+Cohesion: 0.03
+Nodes (104): bell(), bleep(), boom(), conv(), downl(), drone(), fade(), fft_filt() (+96 more)
+
+### Community 108 - "VideoStitch"
+Cohesion: 0.08
+Nodes (6): prepare_job(), stub_probe(), test_failed_encoding_removes_partial_intermediates(), test_overlapping_jobs_keep_their_own_intermediates(), run_command(), VideoStitch
+
+### Community 109 - ".run_command"
+Cohesion: 0.06
+Nodes (8): test_actual_chromakey_cache_hit_reports_restored_video(), test_chromakey_filter_scales_background_to_frame(), test_chromakey_preserves_frame_size_and_keys(), test_same_second_native_detection_has_private_samples(), test_same_second_native_scene_calls_have_independent_workspaces(), _hash_file(), ToolCommandError, GreenScreenProcessor
 
 ### Community 110 - "playbook_loader.py"
-Cohesion: 0.05
-Nodes (29): _create_minimal_playbook(), generate_playbook(), list_playbooks(), load_existing_playbook(), _load_playbook_schema(), save_playbook(), check_color_blind_safety(), _composite_alpha() (+21 more)
+Cohesion: 0.06
+Nodes (28): check_color_blind_safety(), _composite_alpha(), compute_type_scale(), generate_harmony(), _has_alpha(), _hex_to_hsl(), _hex_to_rgb(), _hsl_to_hex() (+20 more)
 
-### Community 111 - "spectral.py"
-Cohesion: 0.03
-Nodes (95): render(), analyse(), _attack_ms(), _avg_stats(), _band_nfft(), bandwidths(), bend(), centers() (+87 more)
+### Community 111 - "fit"
+Cohesion: 0.11
+Nodes (24): fit(), fit_report(), _load(), _lowrank(), render(), save(), _take_gain(), _wander() (+16 more)
 
-### Community 112 - "layout"
-Cohesion: 0.05
-Nodes (35): check, Deprecated: validate, inspect, layout, Discipline (motion-heavy work), Keep verification clean and inspect the actual pixels, lint, lint, check, snapshot, Motion verification (`*.motion.json` sidecar), snapshot (+27 more)
+### Community 112 - "lint, check, snapshot"
+Cohesion: 0.20
+Nodes (9): check, Deprecated: validate, inspect, layout, Discipline (motion-heavy work), Keep verification clean and inspect the actual pixels, lint, lint, check, snapshot, Motion verification (`*.motion.json` sidecar), snapshot (+1 more)
 
 ### Community 113 - "ui_events.py"
-Cohesion: 0.07
-Nodes (21): analyse(), checkpoints_picture(), draw_timeline(), drop_periodic(), grid_results(), _in_range(), main(), native_windows() (+13 more)
+Cohesion: 0.05
+Nodes (29): 1. Find the regions, 2. Regions and their kinds, 3. What the script cleans up itself and what to check, 4. Next, 5. What the script cannot see, 6. Screen recording metrics, Screen recordings: events by region, voice_share() (+21 more)
 
 ### Community 114 - "schema.py"
-Cohesion: 0.07
-Nodes (33): capture, init, init, capture, skills, skills, block(), check_final(), one(), compare() (+25 more)
+Cohesion: 0.08
+Nodes (29): block(), check_final(), one(), compare(), _defaults_for(), fill(), legacy_block(), level() (+21 more)
 
-### Community 115 - ".claude/skills/real-sound/scripts/mix.py"
-Cohesion: 0.11
-Nodes (24): apply_fades(), auto_curve(), biquad(), check_files(), db2a(), decode(), dump(), env_index() (+16 more)
+### Community 115 - "scripts/critique.py"
+Cohesion: 0.12
+Nodes (14): clamp(), collapse_runs(), cut_listen(), fmt(), is_key_cue(), lead_level(), listen_list(), place() (+6 more)
 
-### Community 116 - "settle"
-Cohesion: 0.06
-Nodes (37): settle(), 1. Provider initialization, 2. The camera path — structure & generation, 3. Camera animation per frame (position, heading, pitch, bank), 3D Flyover — architecture reference, 4. The feel — proven water-wars values, 5. The complete component, 6. Render (+29 more)
+### Community 116 - "3D Flyover — architecture reference"
+Cohesion: 0.20
+Nodes (9): 1. Provider initialization, 2. The camera path — structure & generation, 3. Camera animation per frame (position, heading, pitch, bank), 3D Flyover — architecture reference, 4. The feel — proven water-wars values, 5. The complete component, 6. Render, City (+1 more)
 
-### Community 117 - "AudioEnhance"
-Cohesion: 0.05
-Nodes (13): comparison_outputs(), _get_duration(), _get_file_size_mb(), _has_ffmpeg(), TestPhase2Comparison, TestCodeSnippetUnit, TestDiagramGenUnit, TestPhase2ErrorHandling (+5 more)
+### Community 117 - "test_phase2_contracts.py"
+Cohesion: 0.04
+Nodes (13): TestCodeSnippetUnit, TestDiagramGenUnit, TestPhase2ErrorHandling, TestPhase2ToolNames, ff(), test_scene_analysis_cache_tracks_requested_minimum_length(), SceneDetectEscapingTests, SceneDetect (+5 more)
 
 ### Community 118 - "AzureSpeechToText"
-Cohesion: 0.07
-Nodes (13): azure_env(), _FakeResponse, TestContract, TestExecute, fake_post(), TestStatus, _response(), test_contract_and_rounded_cost() (+5 more)
+Cohesion: 0.14
+Nodes (6): _FakeResponse, TestContract, TestExecute, fake_post(), TestStatus, AzureSpeechToText
 
 ### Community 119 - "state.py"
 Cohesion: 0.10
-Nodes (18): _asset_entry(), _build_stage_rail(), _build_storyboard(), _collect_artifacts(), _collect_checkpoints(), _collect_history(), _find_poster(), _find_scene_snapshot() (+10 more)
+Nodes (15): _asset_entry(), _build_stage_rail(), _build_storyboard(), _collect_artifacts(), _collect_checkpoints(), _collect_history(), _find_poster(), _find_scene_snapshot() (+7 more)
 
 ### Community 120 - "D3.js Colour Schemes and Palette Recommendations"
 Cohesion: 0.05
@@ -1879,60 +1946,60 @@ Cohesion: 0.05
 Nodes (37): At compose stage:, At compose stage (when composition_mode == "atelier"):, At edit stage:, At edit stage:, At proposal stage:, At publish stage (when composition_mode == "atelier"):, At scene_plan / edit stage (when composition_mode == "atelier"):, At scene_plan stage: (+29 more)
 
 ### Community 123 - "test_mps_device.py"
-Cohesion: 0.07
-Nodes (16): _make_pipeline_mocks(), mock_torch(), test_face_restore_uses_signature_guard(), test_get_torch_device_cpu_when_mps_backend_missing(), test_get_torch_device_cpu_when_mps_not_built(), test_get_torch_device_returns_cpu_as_fallback(), test_get_torch_device_returns_cpu_when_torch_not_installed(), test_get_torch_device_returns_cuda_when_available() (+8 more)
+Cohesion: 0.05
+Nodes (19): _make_pipeline_mocks(), mock_torch(), test_face_restore_uses_signature_guard(), test_get_torch_device_cpu_when_mps_backend_missing(), test_get_torch_device_cpu_when_mps_not_built(), test_get_torch_device_returns_cpu_as_fallback(), test_get_torch_device_returns_cpu_when_torch_not_installed(), test_get_torch_device_returns_cuda_when_available() (+11 more)
 
 ### Community 124 - "AzureTTS"
-Cohesion: 0.10
-Nodes (9): _FakeResponse, TestContract, TestExecute, fake_post(), fake_post(), fake_post(), TestSSML, TestStatus (+1 more)
+Cohesion: 0.05
+Nodes (22): azure_env(), _FakeResponse, TestContract, TestExecute, fake_post(), fake_post(), fake_post(), TestSSML (+14 more)
 
 ### Community 125 - "video/package.json"
 Cohesion: 0.06
 Nodes (38): eslint, prettier, @remotion/eslint-config-flat, @types/web, allowScripts, esbuild, dependencies, react@19.2.3 (+30 more)
 
 ### Community 126 - "ImageSelector"
-Cohesion: 0.12
-Nodes (8): _DegradedComfyImage, TestCustomWorkflowSelectorEligibility, test_image_selector_maps_model_name_to_google_model(), test_image_selector_maps_shared_reference_input(), fake_execute(), test_image_selector_can_route_to_minimax(), test_exact_image_tool_selects_same_host_sibling(), ImageSelector
+Cohesion: 0.15
+Nodes (4): test_exact_atlas_model_pins_image_selector_candidate(), test_image_selector_maps_model_name_to_google_model(), test_exact_image_tool_selects_same_host_sibling(), ImageSelector
 
-### Community 127 - "test_corpus_builder_total_failure.py"
-Cohesion: 0.16
-Nodes (9): _Candidate, run_builder(), run(), _Source, test_all_candidate_failures_fail_closed_with_diagnostics(), broken_clip_stack(), test_no_candidates_is_a_valid_empty_search(), test_skip_only_run_stays_successful() (+1 more)
+### Community 127 - "scenes.py"
+Cohesion: 0.11
+Nodes (7): AttentionMatrixVisualization, AttentionPatterns, PositionalEncoding, QueryKeyValueExplanation, ScaledDotProductAttention, SelfAttentionDemo, WhatIsAttention
 
-### Community 128 - "remotion-best-practices/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx"
-Cohesion: 0.09
-Nodes (22): CountryLabel(), clamp01(), Country, countryPolygons, DRAW, EMPTY, END, lerp() (+14 more)
+### Community 128 - "centers"
+Cohesion: 0.11
+Nodes (14): centers(), _centroid_oct(), check(), _env_dense(), _group_env(), _group_of(), load(), _ridge_sig() (+6 more)
 
 ### Community 129 - "openmontage/README.md"
 Cohesion: 0.05
 Nodes (38): Backlot — the living storyboard, How it stays live, Add API Keys (optional — more keys = more tools), Adding a New Pipeline, Adding a New Tool, Agent Compatibility, Architecture, Budget Controls (+30 more)
 
 ### Community 130 - "python-client.py"
-Cohesion: 0.08
-Nodes (8): AuthenticationError, BFLClient, BFLError, GenerationError, GenerationResult, InsufficientCreditsError, RateLimitError, ValidationError
+Cohesion: 0.07
+Nodes (9): AuthenticationError, BFLClient, BFLError, GenerationError, GenerationResult, InsufficientCreditsError, RateLimitError, ValidationError (+1 more)
 
 ### Community 131 - "Command Line Interface in ManimGL"
 Cohesion: 0.05
 Nodes (39): Advanced Flags, All Major Flags, Auto-Select Scene, Basic Usage, Batch Rendering, Best Practices, Combining Flags, Command Line Interface in ManimGL (+31 more)
 
 ### Community 132 - "test_remotion_media_staging.py"
-Cohesion: 0.12
-Nodes (8): test_file_uri_to_raw_path(), test_mirror_is_read_only_toward_source(), test_mirror_missing_source_is_noop(), test_mirror_never_clobbers_staged_media(), test_mirror_public_dir_exposes_prestaged_assets(), test_stage_resolves_bare_concat_file_uri(), test_unc_authority_still_treated_as_network_path(), visit()
+Cohesion: 0.14
+Nodes (7): test_file_uri_to_raw_path(), test_mirror_is_read_only_toward_source(), test_mirror_missing_source_is_noop(), test_mirror_never_clobbers_staged_media(), test_mirror_public_dir_exposes_prestaged_assets(), test_unc_authority_still_treated_as_network_path(), visit()
 
 ### Community 133 - ".execute"
-Cohesion: 0.15
-Nodes (3): aspect_ratio_from_size(), get_api_key(), _is_remote()
+Cohesion: 0.14
+Nodes (3): TestPaidToolsCannotSpend, get_api_key(), _is_remote()
 
 ### Community 134 - "test_3d_asset_generation.py"
-Cohesion: 0.08
+Cohesion: 0.09
 Nodes (19): _Response, test_atlas_cost_matrix_and_missing_key(), test_atlas_success_downloads_glb_and_provenance(), fake_get(), test_blender_doctor_explains_missing_optional_runtime(), test_blender_doctor_reports_detected_runtime(), test_blender_resume_finds_first_missing_contiguous_frame(), test_fal_cost_matrix_and_input_validation() (+11 more)
 
 ### Community 135 - "pytest"
-Cohesion: 0.08
-Nodes (32): FakeResponse, gemini_env(), _install_fake_requests(), test_gemini_omni_accepted_response_without_video_preserves_usage_cost(), test_gemini_omni_canonical_rest_steps_video_is_downloaded(), test_gemini_omni_cost_estimate_includes_available_media_inputs(), test_gemini_omni_cost_estimate_includes_prior_video_for_edit(), test_gemini_omni_cost_estimate_uses_max_output_not_duration_hint() (+24 more)
+Cohesion: 0.09
+Nodes (32): test_optional_live_doc_snapshot_check(), FakeResponse, gemini_env(), _install_fake_requests(), test_gemini_omni_accepted_response_without_video_preserves_usage_cost(), test_gemini_omni_canonical_rest_steps_video_is_downloaded(), test_gemini_omni_cost_estimate_includes_available_media_inputs(), test_gemini_omni_cost_estimate_includes_prior_video_for_edit() (+24 more)
 
-### Community 136 - "numpy"
-Cohesion: 0.02
-Nodes (105): blocks(), bus_comp(), edge_fades(), finish(), gate(), glue(), integrated(), _kw() (+97 more)
+### Community 136 - "earshot/skills/real-sound/scripts/master.py"
+Cohesion: 0.11
+Nodes (19): blocks(), bus_comp(), edge_fades(), finish(), gate(), glue(), integrated(), _kw() (+11 more)
 
 ### Community 137 - ".claude/skills/remotion-best-practices/SKILL.md"
 Cohesion: 0.06
@@ -1944,15 +2011,15 @@ Nodes (38): Adding Gloss to 3D Objects, Adding Shadows, Animating Styles, Backst
 
 ### Community 139 - "Remotion API Reference"
 Cohesion: 0.05
-Nodes (30): AbsoluteFill, Async Handling, calculateMetadata, Components, Composition, Core Hooks, Easing, Environment Detection (+22 more)
+Nodes (31): AbsoluteFill, Async Handling, calculateMetadata, Components, Composition, Core Hooks, Easing, Environment Detection (+23 more)
 
 ### Community 140 - "mocap-figure/ink-theater.js"
-Cohesion: 0.10
-Nodes (32): balloon(), el(), fabrik(), inkPath(), inkRibbon(), lerpTo(), mascot(), poseArm() (+24 more)
+Cohesion: 0.20
+Nodes (16): balloon(), el(), fabrik(), inkPath(), inkRibbon(), lerpTo(), mascot(), poseArm() (+8 more)
 
 ### Community 141 - "VideoSelector"
 Cohesion: 0.05
-Nodes (20): _DegradedComfyVideo, TestVideoOperationReadiness, test_video_selector_routes_reference_image_to_minimax_h3(), _ScoreStub, _StubTool, test_ark_local_reference_routes_without_fal_upload(), test_estimate_cost_uses_selected_provider(), test_estimate_cost_zero_when_no_providers() (+12 more)
+Nodes (21): test_exact_atlas_model_pins_video_selector_candidate(), TestCustomWorkflowSelectorEligibility, TestVideoOperationReadiness, test_gemini_omni_is_routed_by_video_selector(), _ScoreStub, _StubTool, test_ark_local_reference_routes_without_fal_upload(), test_estimate_cost_uses_selected_provider() (+13 more)
 
 ### Community 142 - "HeyGen Avatars"
 Cohesion: 0.05
@@ -1962,21 +2029,21 @@ Nodes (38): Avatar Categories, Avatar Groups, Avatar Styles, Avatar Types, Basic
 Cohesion: 0.05
 Nodes (37): 3Blue1Brown Color Scheme, Adding Gloss (for 3D), Advanced Color Techniques, Animated Color Changes, Basic Color Setting, Basic Colors, Best Practices, Color Constants (+29 more)
 
-### Community 144 - "config_model.py"
-Cohesion: 0.20
-Nodes (8): BudgetConfig, BudgetMode, CheckpointConfig, CheckpointPolicy, LLMConfig, OutputConfig, PathsConfig, CostTrackerGovernanceTests
+### Community 144 - "test_phase0_contracts.py"
+Cohesion: 0.11
+Nodes (9): BudgetConfig, CheckpointConfig, CheckpointPolicy, LLMConfig, OpenMontageConfig, OutputConfig, PathsConfig, TestAgentContextFiles (+1 more)
 
 ### Community 145 - "HunyuanCloudVideo"
-Cohesion: 0.10
-Nodes (4): TestContract, TestSchemaValidation, TestSupports, HunyuanCloudVideo
+Cohesion: 0.08
+Nodes (5): TestContract, TestIdempotencyKeys, TestSchemaValidation, TestSupports, HunyuanCloudVideo
 
-### Community 146 - "scale"
-Cohesion: 0.03
-Nodes (78): Common faults, Motion, Motion craft, Seeing motion, The right mechanism, Transitions with a cause, bar(), check_burstiness() (+70 more)
+### Community 146 - "learn_style.py"
+Cohesion: 0.07
+Nodes (35): character_from_power(), gesture_times(), norm_path(), run(), audio_level(), detect(), diff_series(), main() (+27 more)
 
 ### Community 147 - "understand_video.py"
-Cohesion: 0.08
-Nodes (19): assign_timestamps(), build_parser(), _check_and_offer_install(), extract_audio(), extract_frames_interval(), extract_frames_keyframe(), extract_frames_scene(), _format_timestamp() (+11 more)
+Cohesion: 0.10
+Nodes (18): assign_timestamps(), build_parser(), _check_and_offer_install(), extract_audio(), extract_frames_interval(), extract_frames_keyframe(), extract_frames_scene(), _format_timestamp() (+10 more)
 
 ### Community 148 - "stages"
 Cohesion: 0.05
@@ -1999,24 +2066,24 @@ Cohesion: 0.05
 Nodes (36): category, compatible_playbooks, also_works, custom_allowed, recommended, default_checkpoint_policy, description, extensions (+28 more)
 
 ### Community 153 - "test_base_tool_cache.py"
+Cohesion: 0.10
+Nodes (25): _DetGen, _DetGenV2, _FailingGen, _GenBase, _InputFileGen, _MultiArtGen, _NoPathGen, _OtherGen (+17 more)
+
+### Community 154 - "backlot_screenshot_stage.py"
 Cohesion: 0.09
-Nodes (26): cache_on(), _DetGen, _DetGenV2, _FailingGen, _GenBase, _InputFileGen, _MultiArtGen, _NoPathGen (+18 more)
+Nodes (14): emit_event(), infer_project_dir(), read_events(), build_stage(), cinematic_frame(), decision_log(), scene_plan_artifact(), script_artifact() (+6 more)
 
-### Community 154 - "emit_event"
-Cohesion: 0.08
-Nodes (15): emit_event(), infer_project_dir(), read_events(), cinematic_frame(), decision_log(), scene_plan_artifact(), script_artifact(), stage_project() (+7 more)
+### Community 155 - "soundfile"
+Cohesion: 0.05
+Nodes (38): ir(), dip_end(), Targets for synthesis recipes, The films: music first, effects placed, The reference sets this produced (local only), What professional motion-design SFX are made of, What the pro sounds have in common, _cat() (+30 more)
 
-### Community 155 - "test_forge_integration.py"
-Cohesion: 0.09
-Nodes (22): _category_of(), _cat(), categories(), check_split(), load(), note(), refset(), RefsetsMissing (+14 more)
-
-### Community 156 - "Protocol"
-Cohesion: 0.18
-Nodes (10): Anti-Patterns, Onboarding — Meta Skill, Protocol, Step 1: Run Preflight Discovery, Step 2: Determine the User's Setup Tier, Step 3: Greet and Orient, Step 4: Offer Starter Prompts, Step 5: Explain the Workflow (Briefly) (+2 more)
+### Community 156 - "shimmer.py"
+Cohesion: 0.16
+Nodes (15): _outside(), _bed(), _chimes(), envelope(), extra_for(), family_space(), _note(), _pan_gains() (+7 more)
 
 ### Community 157 - "test_hyperframes_compose.py"
-Cohesion: 0.06
-Nodes (18): _first(), _font(), _motion_easing(), _render_design_md(), style_bridge(), test_agent_guide_references_provider_menu_summary(), test_animation_proposal_director_has_no_hardcoded_costs_or_keys(), test_composition_validator_hyperframes_asset_root() (+10 more)
+Cohesion: 0.04
+Nodes (29): _first(), _font(), _motion_easing(), _render_design_md(), style_bridge(), test_video_compose_ffmpeg_engine_reflects_path_availability(), test_video_compose_surfaces_all_three_runtimes(), test_agent_guide_references_provider_menu_summary() (+21 more)
 
 ### Community 158 - "HeyGen + Remotion Integration"
 Cohesion: 0.06
@@ -2038,9 +2105,9 @@ Nodes (35): Add Fade In/Out, Audio out of sync after speed change, Batch Convert
 Cohesion: 0.06
 Nodes (35): 1. Use Green Screen for Flexibility, 2. Match Frame Rates, 3. URL vs Download: When to Use Each, 4. Handle Avatar Positioning, Audio Sync Issues, Basic Usage, Best Practices, Choosing the Right Output Format (+27 more)
 
-### Community 163 - "u"
-Cohesion: 0.08
-Nodes (12): AnimatedSurface, Basic3DScene, CameraMovement3D, Function3DPlot, Line3DExample, MultipleObjects3D, ParametricSurfaceExample, SphereVisualization (+4 more)
+### Community 163 - "3d_visualization.py"
+Cohesion: 0.07
+Nodes (11): AnimatedSurface, Basic3DScene, CameraMovement3D, Function3DPlot, Line3DExample, MultipleObjects3D, ParametricSurfaceExample, SphereVisualization (+3 more)
 
 ### Community 164 - "graph_plotting.py"
 Cohesion: 0.07
@@ -2066,25 +2133,21 @@ Nodes (35): category, compatible_playbooks, custom_allowed, default_checkpoint_p
 Cohesion: 0.06
 Nodes (35): category, compatible_playbooks, also_works, custom_allowed, recommended, default_checkpoint_policy, description, extensions (+27 more)
 
-### Community 170 - "earshot/README.md"
-Cohesion: 0.07
-Nodes (26): vary(), Credits: the fitted sounds, forge v2: overnight iteration log (historical; forge v2 shipped in 0.2.0), How progress is measured (so the overnight work cannot fool itself), 1. What Cinetic produces that the soundtrack needs, 2. The bridge, step by step (Cinetic untouched), 3. Where earshot slots into Cinetic's self-critique loop, 4. A minimal change list for a future Cinetic (+18 more)
-
-### Community 171 - "test_character_animation_pipeline.py"
-Cohesion: 0.14
-Nodes (16): test_character_animation_smoke_flow(), test_character_renderer_can_handoff_to_video_compose(), fake_hyperframes_execute(), test_character_reviewer_success_false_when_qa_finds_issues(), test_character_style_is_normalized_for_schema(), ActionTimelineCompiler, _character_color(), CharacterAnimationReviewer (+8 more)
+### Community 171 - "ToolResult"
+Cohesion: 0.03
+Nodes (39): BaseTool Contract, Tool Contract, When Building New Tools, TestBaseToolInstrumentation, execute(), execute(), test_character_animation_smoke_flow(), test_character_renderer_can_handoff_to_video_compose() (+31 more)
 
 ### Community 172 - "remotion-interactivity/SKILL.md"
-Cohesion: 0.06
-Nodes (32): Adding media, Attributes you'll use most, Composition format, Fonts, Layout audit opt-outs, Linked clips, Lint errors you'll meet first, Shape of a project (+24 more)
+Cohesion: 0.10
+Nodes (18): Effects should be inline too, Animate using `interpolate()`, Choose schema fields, Effects should be inline too, Give interactive elements a descriptive name, Keep all CSS styles inline, Keep composition metadata inline, Keep SVG paths editable with `Interactive.Path` (+10 more)
 
 ### Community 173 - "HyperFramesCompose"
-Cohesion: 0.09
-Nodes (14): test_hyperframes_get_info_reports_runtime(), test_hyperframes_lint_requires_workspace(), test_hyperframes_render_requires_workspace(), test_hyperframes_render_resolves_relative_output_path_once(), test_hyperframes_root_composition_has_data_start_and_duration(), test_hyperframes_tool_identity(), test_hyperframes_unknown_operation_returns_error(), test_install_instructions_reference_correct_npm_package_name() (+6 more)
+Cohesion: 0.05
+Nodes (15): _make_fixture_asset(), _minimal_scenario(), _runtime_ready(), test_hyperframes_full_render(), test_hyperframes_scaffold_lint_validate(), test_hyperframes_get_info_reports_runtime(), test_hyperframes_render_resolves_relative_output_path_once(), test_hyperframes_root_composition_has_data_start_and_duration() (+7 more)
 
 ### Community 174 - "server.py"
-Cohesion: 0.09
-Nodes (21): _cached_summaries(), create_app(), board_page(), board_page_path(), library_events(), stream(), library_page(), media() (+13 more)
+Cohesion: 0.10
+Nodes (16): _cached_summaries(), create_app(), board_page(), board_page_path(), library_page(), media(), project_state(), projects() (+8 more)
 
 ### Community 175 - "D3.js Visualisation"
 Cohesion: 0.06
@@ -2111,8 +2174,8 @@ Cohesion: 0.06
 Nodes (34): 三层知识架构, 为什么选择 OpenMontage？, 从参考视频开始, 从您已经喜欢的视频开始, 免费的真实素材纪录片路径, 决策审计跟踪, 制作治理, 加入社区 (+26 more)
 
 ### Community 181 - "AtlasVideo"
-Cohesion: 0.10
-Nodes (5): test_exact_atlas_model_pins_video_selector_candidate(), TestVideoRoutes, TestReferenceToVideo, AtlasVideo, _is_remote()
+Cohesion: 0.13
+Nodes (4): TestVideoRoutes, TestErrorHandling, AtlasVideo, _is_remote()
 
 ### Community 182 - "MathAnimate"
 Cohesion: 0.12
@@ -2120,11 +2183,11 @@ Nodes (14): test_allow_unsafe_code_bypasses_scan(), test_blocks_aliased_dangerou
 
 ### Community 183 - "MiniMaxImage"
 Cohesion: 0.13
-Nodes (11): clear_minimax_env(), FakeResponse, test_base64_response_writes_inline_images(), test_base_response_error_is_returned(), test_cost_estimate_and_result_report_paid_images(), test_region_routes_to_official_endpoint(), test_url_response_downloads_all_images(), fake_get() (+3 more)
+Nodes (13): clear_minimax_env(), FakeResponse, test_base64_response_writes_inline_images(), test_base_response_error_is_returned(), test_cost_estimate_and_result_report_paid_images(), test_image_selector_can_route_to_minimax(), test_region_routes_to_official_endpoint(), test_status_requires_api_key() (+5 more)
 
 ### Community 184 - "carve.mjs"
-Cohesion: 0.14
-Nodes (23): Cloned voices — `scripts/heygen-voice.mjs`, attrOf(), carveSources(), decode(), DEFAULT_STRENGTH, detectTracks(), escapeAttr(), fail() (+15 more)
+Cohesion: 0.20
+Nodes (16): attrOf(), carveSources(), decode(), DEFAULT_STRENGTH, detectTracks(), escapeAttr(), fail(), groupSourceRefusal() (+8 more)
 
 ### Community 185 - "sfx.mjs"
 Cohesion: 0.12
@@ -2139,16 +2202,16 @@ Cohesion: 0.08
 Nodes (26): Available Pipelines, Capability Discovery, Communication Protocol, First Interaction — Onboarding, Hand-drawn "doodle" animation → Ink Theater / Ink Puppet, Human Checkpoint Protocol, Important distinction, Layer 3 skills, by category (+18 more)
 
 ### Community 188 - "Video Generation"
-Cohesion: 0.07
-Nodes (28): Adding Pauses to Scripts, Avatar, Basic Video Generation, Best Practices, Complete Workflow Example, curl, curl, Custom Audio (+20 more)
+Cohesion: 0.06
+Nodes (35): Adding Pauses to Scripts, Avatar, Basic Video Generation, Best Practices, Complete Workflow Example, curl, curl, Custom Audio (+27 more)
 
 ### Community 189 - "Continuous scales"
 Cohesion: 0.06
 Nodes (33): Adaptive scale based on data range, Band scale, Clamping, Colour scale with explicit categories, Colour spaces and interpolation, Common patterns, Continuous scales, Copy scales (+25 more)
 
 ### Community 190 - "Video Generation"
-Cohesion: 0.07
-Nodes (28): Adding Pauses to Scripts, Avatar, Basic Video Generation, Best Practices, Complete Workflow Example, curl, curl, Custom Audio (+20 more)
+Cohesion: 0.06
+Nodes (35): Adding Pauses to Scripts, Avatar, Basic Video Generation, Best Practices, Complete Workflow Example, curl, curl, Custom Audio (+27 more)
 
 ### Community 191 - "Animation Groups in ManimGL"
 Cohesion: 0.06
@@ -2158,25 +2221,21 @@ Nodes (33): Animation Groups in ManimGL, AnimationGroup, Basic LaggedStart, Basi
 Cohesion: 0.06
 Nodes (33): Common Injection Points, Common Material Properties, Common Shader Patterns, Debugging Shaders, Dissolve Effect, Extending Built-in Materials, External Shader Files, Fresnel Effect (+25 more)
 
-### Community 193 - "ComfyUIMusic"
-Cohesion: 0.12
-Nodes (3): TestComfyUIMusic, fake_generate(), ComfyUIMusic
-
 ### Community 194 - "DinarStory.tsx"
-Cohesion: 0.10
-Nodes (44): @remotion/fonts, clamp(), kf(), lerp(), Mosquito(), BG_WORD, c(), Cam (+36 more)
+Cohesion: 0.08
+Nodes (51): @remotion/fonts, clamp(), kf(), lerp(), hexA(), mixRGBA(), Mosquito(), col() (+43 more)
 
-### Community 195 - "remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx"
-Cohesion: 0.09
-Nodes (22): CountryLabel(), clamp01(), Country, countryPolygons, DRAW, EMPTY, END, lerp() (+14 more)
+### Community 195 - "test_pixabay_per_page_clamp.py"
+Cohesion: 0.13
+Nodes (9): _capture_get(), fake_get(), _FakeResponse, _patch_requests_get(), test_pixabay_image_tool_clamps_per_page(), test_pixabay_stock_source_clamps_per_page(), test_pixabay_video_tool_clamps_per_page(), _pick_rendition() (+1 more)
 
 ### Community 196 - "impact.py"
-Cohesion: 0.06
-Nodes (41): rate(), _air3(), _blast3(), _body(), _body3(), _boom(), _crack(), _crack3() (+33 more)
+Cohesion: 0.04
+Nodes (49): _air3(), _blast3(), _body(), _body3(), _boom(), _crack(), _crack3(), _echoes() (+41 more)
 
 ### Community 197 - "Captions"
 Cohesion: 0.06
-Nodes (29): Caption Exit Guarantee, Captions, Constraints, Further References, Per-Word Styling, Positioning, Pre-Built Caption Components, Script-to-Style Mapping (+21 more)
+Nodes (30): Caption Exit Guarantee, Captions, Constraints, Further References, Per-Word Styling, Positioning, Pre-Built Caption Components, Script-to-Style Mapping (+22 more)
 
 ### Community 198 - "Photo Avatars (Talking Photos)"
 Cohesion: 0.06
@@ -2210,9 +2269,9 @@ Nodes (32): Agent-First Architecture, Canonical Artifacts and Schemas, Checkpoin
 Cohesion: 0.06
 Nodes (32): 10. Quality Gate, 1. Resolve The Corpus Directory, 2. Fan Out The Queries Into `corpus_builder`, 3. Sanity-Check The Corpus Before Retrieval, 4. Rank Candidates Per Slot, 5. Pick With Judgement, Not By Score, 6. Grow The Corpus When Retrieval Is Weak, 7. Diversify Adjacent Picks (+24 more)
 
-### Community 207 - "polish.py"
-Cohesion: 0.07
-Nodes (30): The audit: `sfx check`, _kpower(), aliasing(), attack(), body(), _cepstrum_peak(), _chans(), clicks() (+22 more)
+### Community 207 - "test_05_video_compose.py"
+Cohesion: 0.11
+Nodes (5): get_env(), load_env(), require_env(), test_env_example_does_not_turn_comments_into_credentials(), ensure_subtitle()
 
 ### Community 208 - "transcript-cut.mjs"
 Cohesion: 0.13
@@ -2220,7 +2279,7 @@ Nodes (29): bareToken(), clampRanges(), cleanRange(), compileCutList(), duration
 
 ### Community 209 - "test_motion.js"
 Cohesion: 0.06
-Nodes (23): [ax, ay], badEnds, [bx, by], c2, card, curves, g1, ir (+15 more)
+Nodes (25): [ax, ay], badEnds, [bx, by], c2, card, curves, g1, ir (+17 more)
 
 ### Community 210 - "wave_amplitude_visualization.py"
 Cohesion: 0.08
@@ -2231,12 +2290,12 @@ Cohesion: 0.06
 Nodes (31): 2D Camera Movement, 360-degree showcase, 3D Camera Orientation, Accessing and Moving Light, Accessing the Camera Frame, Advanced Camera Patterns, Animating Camera, Basic Movement (+23 more)
 
 ### Community 212 - "OpenMontage Architecture"
-Cohesion: 0.07
-Nodes (27): 1. Agent-First Orchestration, 2. No LLM API Key in Runtime, 3. Dual-Provider Support, 3-Layer Knowledge Architecture, Budget Governance, Budget Modes, Composition Runtimes, config.yaml (+19 more)
+Cohesion: 0.06
+Nodes (31): 1. Agent-First Orchestration, 2. No LLM API Key in Runtime, 3. Dual-Provider Support, 3-Layer Knowledge Architecture, Available Pipelines, Budget Governance, Budget Modes, Composition Runtimes (+23 more)
 
-### Community 213 - "Editable video timelines"
-Cohesion: 0.33
-Nodes (6): Choose the cut behavior, Editable video timelines, Keep synchronized layers on one clock, Place overlays at the scope they span, Preserve the edit when restructuring, Put music segments on a shared track
+### Community 213 - "backlot_visual_eval.py"
+Cohesion: 0.19
+Nodes (11): capture_screenshot(), capture_shots(), compare_images(), compare_or_bless(), main(), run_interactions(), run_stage(), start_server() (+3 more)
 
 ### Community 214 - "Prompt Gallery"
 Cohesion: 0.06
@@ -2251,8 +2310,8 @@ Cohesion: 0.06
 Nodes (31): Animation Styles, Art Movements, Audio Descriptions, Camera Angle (relative to subject), Camera Height (relative to ground), Camera Movements, Camera Shot Types, Cinematic Styles (+23 more)
 
 ### Community 217 - "Ink Theater"
-Cohesion: 0.10
-Nodes (20): Clawd, Dances, Hooks: props and accessories, Options, Parts, Views and turns, walk(), Demos (+12 more)
+Cohesion: 0.20
+Nodes (9): Demos, Determinism (HyperFrames render contract), Ink Puppet — real mocap on a hand-drawn figure (recommended for characters), Ink Theater, Speech balloons — `InkTheater.balloon(tl, opts)`, The five capabilities (`ink-theater.js`, global `InkTheater`), ⚠ The font gotcha (the REAL root cause), Usage in a HyperFrames project (+1 more)
 
 ### Community 218 - "MapTiler maps in Remotion"
 Cohesion: 0.06
@@ -2260,23 +2319,23 @@ Nodes (27): [CesiumJS](techniques/cesium/TECHNIQUE.md), [Mapbox](techniques/mapb
 
 ### Community 219 - "Creating a Video"
 Cohesion: 0.07
-Nodes (27): 4a. Background Music, 4c. Scene Images, 4d. Video Clips — B-Roll & Animated Backgrounds (optional), 4e. Image Editing (optional), 4e. Talking Head Narrator (optional), 4f. Upscaling (optional), Composition Patterns, Cost Estimates (Modal) (+19 more)
+Nodes (28): 4a. Background Music, 4b. Voiceover (per-scene), 4c. Scene Images, 4d. Video Clips — B-Roll & Animated Backgrounds (optional), 4e. Image Editing (optional), 4e. Talking Head Narrator (optional), 4f. Upscaling (optional), Composition Patterns (+20 more)
 
-### Community 220 - "remotion-best-practices/remotion-markup/remotion-maps/techniques/maplibre/TECHNIQUE.md"
+### Community 220 - "MapTiler maps in Remotion"
 Cohesion: 0.06
 Nodes (27): [CesiumJS](techniques/cesium/TECHNIQUE.md), [Mapbox](techniques/mapbox/TECHNIQUE.md), [MapLibre](techniques/maplibre/TECHNIQUE.md), [MapTiler](techniques/maptiler/TECHNIQUE.md), Remotion Maps, [Static map](techniques/static-map/TECHNIQUE.md), Build the flight, Camera behavior (+19 more)
 
 ### Community 221 - "hookscore.py"
-Cohesion: 0.13
-Nodes (19): bar(), check_address(), check_frontload(), check_length(), check_specificity(), check_stakes(), clamp(), main() (+11 more)
+Cohesion: 0.22
+Nodes (12): bar(), check_address(), check_frontload(), check_length(), check_specificity(), check_stakes(), clamp(), main() (+4 more)
 
 ### Community 222 - "board.js"
-Cohesion: 0.13
-Nodes (30): app, applyTheme(), encodedProjectId, modal, normalize(), player, projectId, refresh() (+22 more)
+Cohesion: 0.07
+Nodes (57): app, applyTheme(), artifactNamesForStage(), artifactReviewContent(), artifactReviewTitle(), closeModal(), encodedProjectId, genericArtifactSummary() (+49 more)
 
 ### Community 223 - "Widget Embedding"
-Cohesion: 0.06
-Nodes (31): Appearance, Audio Issues, Authentication, Basic Embed, Behavior, CORS Errors, CSS Customization, Custom Avatar (+23 more)
+Cohesion: 0.10
+Nodes (21): Appearance, Audio Issues, Authentication, Basic Embed, Behavior, CORS Errors, CSS Customization, Custom Trigger Button (+13 more)
 
 ### Community 224 - "Multi-Reference Image Editing"
 Cohesion: 0.06
@@ -2291,32 +2350,24 @@ Cohesion: 0.06
 Nodes (30): apply_complex_function, apply_function, ApplyMethod, Basic Transform, Best Practices, Common Patterns, Complex Transformations, Derivation Transformation (+22 more)
 
 ### Community 227 - "test_fit_takes.py"
-Cohesion: 0.08
-Nodes (20): Takes: a fit rendered for use (0.3), vary_field(), _above_20k_db(), _gesture(), _lossy_tone(), _stopped_strike(), strike_model(), _tail_db() (+12 more)
-
-### Community 228 - "analyze-audio"
-Cohesion: 0.08
-Nodes (16): Best Practices, Rate Functions, 10. Real recordings, not synthesis, 1. Music leads the edit, 2. Loudness and peaks for web delivery, 3. The arc: open strong, hold the body, land the ending, 4. Picture and sound: what the references actually sync, 5. UI foley (clicks, typing, notifications) (+8 more)
+Cohesion: 0.09
+Nodes (18): hf_rolloff(), _above_20k_db(), _gesture(), _lossy_tone(), _stopped_strike(), strike_model(), _tail_db(), test_coherent_modal_vary_keeps_the_fit_structure() (+10 more)
 
 ### Community 229 - "earshot: ears for an agent"
-Cohesion: 0.07
-Nodes (27): earshot: ears for an agent, Limits (say these plainly when they matter), Loop 1: choose an asset, Loop 2: review a mix or a film, Loop 3: A/B a change, Loop 4: make a sound in code (earshot forge), Loop 5: make a film's sound kit (earshot sfx / earshot kit), Optional: a second opinion in words (audio LLM) (+19 more)
+Cohesion: 0.17
+Nodes (11): earshot: ears for an agent, Limits (say these plainly when they matter), Loop 1: choose an asset, Loop 2: review a mix or a film, Loop 3: A/B a change, Loop 4: make a sound in code (earshot forge), Loop 5: make a film's sound kit (earshot sfx / earshot kit), Optional: a second opinion in words (audio LLM) (+3 more)
 
 ### Community 230 - "skills/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx"
 Cohesion: 0.10
 Nodes (22): CountryLabel(), clamp01(), Country, countryPolygons, DRAW, EMPTY, END, lerp() (+14 more)
 
 ### Community 231 - "Lambda rendering on AWS"
-Cohesion: 0.07
-Nodes (26): Authentication, cloud — HeyGen-hosted rendering (zero-infra), Fire-and-forget and webhooks, Managing renders, Render options, Safe retries, Templates and variables, The render pipeline (+18 more)
+Cohesion: 0.05
+Nodes (37): Archive size and `.hyperframesignore`, Authentication, cloud — HeyGen-hosted rendering (zero-infra), Fire-and-forget and webhooks, Managing renders, Render options, Safe retries, Templates and variables (+29 more)
 
 ### Community 232 - "onetake/scripts/look.py"
 Cohesion: 0.12
 Nodes (26): build_faces(), check(), cmd_apply(), cmd_check(), cmd_from_shot(), chroma(), hls(), cmd_list() (+18 more)
-
-### Community 233 - "DashscopeImage"
-Cohesion: 0.15
-Nodes (3): TestDashscopeIdempotencyKeys, TestDashscopeImageSpecific, DashscopeImage
 
 ### Community 234 - "skills/remotion-markup/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx"
 Cohesion: 0.10
@@ -2351,16 +2402,16 @@ Cohesion: 0.10
 Nodes (7): TestSubtitleGenUnit, TestParsePayload, test_all_outputs_are_well_formed(), test_carry_propagates_across_minute_and_hour_boundaries(), test_millisecond_carry_does_not_overflow(), test_normal_values_unchanged(), SubtitleGen
 
 ### Community 242 - "_FakeResponse"
-Cohesion: 0.10
+Cohesion: 0.08
 Nodes (15): _FakeResponse, fake_get(), fake_post(), fake_post(), fake_get(), fake_post(), fake_get(), fake_post() (+7 more)
 
-### Community 243 - "VideoCompose"
-Cohesion: 0.03
-Nodes (38): TestVideoComposeOperations, test_cinematic_cut_adapter_builds_a_sequential_timeline(), test_cinematic_cut_adapter_preserves_playback_speed(), test_remotion_media_staging_decodes_file_uris(), test_remotion_render_adapts_cuts_and_stages_local_video(), fake_run_command(), test_remotion_render_preserves_direct_cinematic_scenes(), test_remotion_timeout_scales_with_scene_count() (+30 more)
+### Community 243 - "Random"
+Cohesion: 0.12
+Nodes (12): test_transcript_comparison_catches_literal_punctuation_leak(), test_transcript_comparison_graceful_when_inputs_missing(), test_transcript_comparison_passes_clean_audio(), _old_compose_tokenize(), _random_ascii(), test_compose_tokenize_ascii_unchanged(), test_compose_tokenize_hebrew_punctuation(), test_compose_tokenize_keeps_hebrew() (+4 more)
 
 ### Community 244 - "load_playbook"
-Cohesion: 0.11
-Nodes (7): list_playbooks(), load_playbook(), TestSkillsExist, TestStylePlaybooks, test_listed_playbook_is_accepted_by_init_project(), test_listed_playbook_loads_and_validates(), test_schema_allows_every_renderer_overlay_type()
+Cohesion: 0.06
+Nodes (18): list_playbooks(), load_playbook(), TestSkillsExist, TestStylePlaybooks, _raw(), test_derived_theme_only_reads_documented_palette_keys(), test_heading_font_comes_from_the_playbook(), test_identity_pace_drives_the_motion_feel() (+10 more)
 
 ### Community 245 - "مونتاج إعلان الفيديو — بلا برنامج مونتاج"
 Cohesion: 0.07
@@ -2379,8 +2430,8 @@ Cohesion: 0.07
 Nodes (28): Bloom (Glow), Chromatic Aberration, Color Correction, Combining Multiple Effects, Common Effects, Custom ShaderPass, Depth of Field (DOF), EffectComposer Setup (+20 more)
 
 ### Community 249 - "listen.py"
-Cohesion: 0.20
-Nodes (14): venv_python(), words(), compare(), describe(), have_runtime(), install(), main(), reexec_in_venv() (+6 more)
+Cohesion: 0.24
+Nodes (12): words(), compare(), describe(), have_runtime(), install(), main(), reexec_in_venv(), status() (+4 more)
 
 ### Community 250 - "Typography for Video Production"
 Cohesion: 0.07
@@ -2391,28 +2442,28 @@ Cohesion: 0.07
 Nodes (28): After ASSETS stage:, After COMPOSE stage:, After EDIT stage:, After IDEA stage:, After SCENE_PLAN stage:, After SCRIPT stage:, Common Pitfalls, Cumulative State (+20 more)
 
 ### Community 252 - "ThreeJSWorld"
-Cohesion: 0.16
-Nodes (15): test_blockout_tier_is_labeled_as_nonproduction(), test_production_tier_rejects_primitive_only_spec(), test_threejs_world_build_is_deterministic_and_editable(), test_threejs_world_rejects_incomplete_camera_path(), test_threejs_world_validate_emits_worldclaw_diagnostics(), test_video_compose_routes_empty_cut_atelier_to_existing_workspace(), fake_hyperframes_execute(), _world_spec() (+7 more)
+Cohesion: 0.19
+Nodes (13): test_blockout_tier_is_labeled_as_nonproduction(), test_production_tier_rejects_primitive_only_spec(), test_threejs_world_build_is_deterministic_and_editable(), test_threejs_world_rejects_incomplete_camera_path(), test_threejs_world_validate_emits_worldclaw_diagnostics(), _world_spec(), _clamp(), _color() (+5 more)
 
 ### Community 253 - "TasbihAd.tsx"
-Cohesion: 0.09
-Nodes (33): ADHKAR_TOTAL, BAOUDA_TOTAL, DINAR_TOTAL, IMRAN_TOTAL, JUMUAH_TOTAL, LAW_TOTAL, NIAM_TOTAL, RemotionRoot() (+25 more)
+Cohesion: 0.14
+Nodes (24): Background(), clamp, COUNTER, DONE_FRAME, Heading(), Intro(), Outro(), Phone() (+16 more)
 
 ### Community 254 - "Core API (already built; use it)"
-Cohesion: 0.07
-Nodes (15): 4b. Voiceover (per-scene), Step 5: Validate Against Playbook, Core API (already built; use it), earshot: design notes, Environment, Evaluation data (not redistributed), Layout and ownership (one owner per file during the build), Principles (+7 more)
+Cohesion: 0.13
+Nodes (11): Core API (already built; use it), earshot: design notes, Environment, Evaluation data (not redistributed), Layout and ownership (one owner per file during the build), Principles, Public functions (the contract other modules and the MCP server rely on), warm() (+3 more)
 
 ### Community 255 - "Text-to-Image (T2I) Prompting"
 Cohesion: 0.07
 Nodes (27): Angles, Animals, Architectural, Architecture, Atmospheric, Basic Formula, Camera and Lens Simulation, Camera Bodies (+19 more)
 
 ### Community 256 - "helpers.py"
-Cohesion: 0.04
-Nodes (19): AttentionPattern, ContextAnimation, get_paragraph(), NeuralNetwork, NumericEmbedding, random_bright_color(), RandomizeMatrixEntries, show_attention_flow() (+11 more)
+Cohesion: 0.07
+Nodes (9): AttentionPattern, get_paragraph(), NeuralNetwork, NumericEmbedding, RandomizeMatrixEntries, show_attention_flow(), softmax(), value_to_color() (+1 more)
 
 ### Community 257 - "StateTracker"
 Cohesion: 0.11
-Nodes (4): ElasticCollisionVectors, update_blocks(), MomentumConservation, StateTracker
+Nodes (3): ElasticCollisionVectors, MomentumConservation, StateTracker
 
 ### Community 258 - "transit_animation.py"
 Cohesion: 0.07
@@ -2435,40 +2486,36 @@ Cohesion: 0.07
 Nodes (27): After ASSETS stage:, After COMPOSE stage:, After EDIT stage:, After PROPOSAL stage:, After RESEARCH stage:, After SCENE_PLAN stage:, After SCRIPT stage:, Common Pitfalls (+19 more)
 
 ### Community 263 - "test_freesound_music.py"
-Cohesion: 0.10
+Cohesion: 0.14
 Nodes (9): _FakeResponse, _run(), _sound(), test_author_is_surfaced_even_without_a_license(), test_falls_back_to_generic_when_license_is_absent(), test_result_carries_the_sound_license(), test_search_requests_the_license_field(), fake_urlopen() (+1 more)
-
-### Community 264 - "JimengVideo"
-Cohesion: 0.13
-Nodes (3): TestContract, TestIdempotencyKeys, JimengVideo
 
 ### Community 266 - "world-runtime.js"
 Cohesion: 0.07
-Nodes (23): altitude, camera, canvas, catalogModels, color, colors, environmentGroup, height (+15 more)
+Nodes (42): addMesh(), altitude, buildLandmark(), camera, cameraAt(), canvas, catalogModels, clamp() (+34 more)
 
-### Community 267 - "test_state.py"
-Cohesion: 0.16
-Nodes (7): list_projects(), _make_project(), projects_root(), TestBoardState, TestFindingsFixes, TestLibrary, _write()
+### Community 267 - "load_board_state"
+Cohesion: 0.14
+Nodes (10): list_projects(), load_board_state(), _load_pipeline_meta(), summarize_project(), _make_project(), projects_root(), TestBoardState, TestFindingsFixes (+2 more)
 
 ### Community 268 - "Resolve — command, flags, reuse, adopt, inventory"
-Cohesion: 0.07
-Nodes (28): bed(), voice(), Adopt existing projects, Cross-project reuse, Examples, Flags, How it works, Reading the inventory (+20 more)
+Cohesion: 0.18
+Nodes (10): Adopt existing projects, Cross-project reuse, Examples, Flags, How it works, Reading the inventory, Resolve — command, flags, reuse, adopt, inventory, Reuse before you resolve (+2 more)
 
-### Community 269 - ".execute"
+### Community 269 - "test_forge_recipes_cut_noise.py"
+Cohesion: 0.21
+Nodes (14): _attack_ms(), _centroid(), _corr(), _env_db(), _low_share(), members(), _mono(), test_bank_knobs_aim_the_members() (+6 more)
+
+### Community 270 - "harness.py"
 Cohesion: 0.12
-Nodes (8): _FakeResponse, imagen_tool(), _post(), test_all_requested_images_are_written(), test_artifacts_match_billed_image_count(), test_multi_output_paths_are_suffixed_and_unique(), test_single_image_keeps_exact_output_path(), _dims_to_aspect_ratio()
-
-### Community 270 - "f"
-Cohesion: 0.08
-Nodes (13): test_flux2_workflow_has_templated_nodes(), test_i2v_workflow_has_templated_nodes(), test_t2v_workflow_has_templated_nodes(), test_t2v_workflow_latent_is_temporal_not_an_image_batch(), test_t2v_workflow_uses_14b_compatible_vae(), test_workflow_exists_and_valid_json(), default_comparator(), EvalMode (+5 more)
+Nodes (5): default_comparator(), EvalMode, EvalResult, GoldenScenario, ReplayHarness
 
 ### Community 271 - "ACE-Step 1.5 Music Generation"
 Cohesion: 0.07
 Nodes (26): 1. Instrumental background track (simplest), 2. Song with vocals and lyrics, 3. Using a preset for video background, ACE-Step 1.5 Music Generation, Brand Consistency, Caption Writing — Layer Dimensions, Combining with Voiceover, complete (future, requires base model) (+18 more)
 
 ### Community 272 - "Client Tools"
-Cohesion: 0.07
-Nodes (26): Basic Webhook, Best Practices, Client Tool Options, Client Tool Return Values, Client Tools, Client Tools, Complete Example, Defining Client Tools (+18 more)
+Cohesion: 0.09
+Nodes (21): Basic Webhook, Best Practices, Client Tools, Complete Example, end_call, Error Handling, Parameter Descriptions, Server Implementation (Node.js) (+13 more)
 
 ### Community 273 - "Mermaid Syntax Reference"
 Cohesion: 0.07
@@ -2483,8 +2530,8 @@ Cohesion: 0.07
 Nodes (26): 1. Always Pair with Description, 2. Associate with Specific Objects, 3. Limit Color Palette, Analogous (Adjacent colors), Best Practices, Brand Colors, Color Bleeding, Color Harmony Patterns (+18 more)
 
 ### Community 276 - "maskmodel.py"
-Cohesion: 0.14
-Nodes (16): analyse(), ath_power(), band_power(), bark(), decode(), judged(), klass(), main() (+8 more)
+Cohesion: 0.13
+Nodes (17): analyse(), ath_power(), band_power(), bark(), decode(), judged(), klass(), main() (+9 more)
 
 ### Community 277 - "manimce-best-practices/examples/lorenz_attractor.py"
 Cohesion: 0.22
@@ -2499,8 +2546,8 @@ Cohesion: 0.07
 Nodes (26): Advanced Shapes, Basic Shapes, BufferAttribute Types, BufferGeometry, Built-in Geometries, Center Geometry, Clone and Transform, Common Patterns (+18 more)
 
 ### Community 280 - "from_synth.py"
-Cohesion: 0.14
-Nodes (15): Emotions, _balanced(), extract(), find_functions(), take(), find_scripts(), from_objects(), main() (+7 more)
+Cohesion: 0.13
+Nodes (16): _balanced(), extract(), find_functions(), take(), find_scripts(), from_objects(), instrument(), main() (+8 more)
 
 ### Community 281 - "kling_official_animated_explainer_e2e.py"
 Cohesion: 0.22
@@ -2515,32 +2562,32 @@ Cohesion: 0.07
 Nodes (26): After ASSETS stage:, After COMPOSE stage:, After EDIT stage:, After PROPOSAL stage:, After RESEARCH stage:, After SCENE_PLAN stage:, After SCRIPT stage:, Common Pitfalls (+18 more)
 
 ### Community 284 - "Process"
-Cohesion: 0.10
-Nodes (20): 3a: Title and Emotional Hook, 3b: Emotional Arc, 3c: Delivery Promise, 3d: Visual Treatment, 3e: Renderer Family Selection, 4a: Progressive Reveal, 4b: Diversity Check, 4c: Invite Mixing (+12 more)
+Cohesion: 0.07
+Nodes (27): 3a: Title and Emotional Hook, 3b: Emotional Arc, 3c: Delivery Promise, 3d: Visual Treatment, 3e: Renderer Family Selection, 4a: Progressive Reveal, 4b: Diversity Check, 4c: Invite Mixing (+19 more)
 
 ### Community 285 - "Process"
 Cohesion: 0.07
 Nodes (26): Audience-Aware Query Variants, Common Pitfalls, Example: Good vs Bad Research, Execution Constraints, Prerequisites, Process, Quality Bar, Quote Mining (+18 more)
 
 ### Community 287 - "gesture.py"
-Cohesion: 0.12
-Nodes (14): air(), _air_tail(), check(), _deterministic(), fit(), _fit_tones(), load(), _load() (+6 more)
+Cohesion: 0.11
+Nodes (15): air(), _air_tail(), check(), _deterministic(), fit(), _fit_tones(), gain_tones(), load() (+7 more)
 
 ### Community 288 - "bgm.mjs"
-Cohesion: 0.13
-Nodes (21): Background music (BGM), Driving it from the request, Failure modes, HeyGen retrieval (default), Local generation (fallback) — Lyria → MusicGen, Lyria knobs (direct recipe use), Mood inference (the generate prompt), BGM_PY_DEPS (+13 more)
+Cohesion: 0.10
+Nodes (26): Background music (BGM), Driving it from the request, Failure modes, HeyGen retrieval (default), Local generation (fallback) — Lyria → MusicGen, Lyria knobs (direct recipe use), Mood inference (the generate prompt), BGM_PY_DEPS (+18 more)
 
 ### Community 289 - "remotion-best-practices/remotion-maps/techniques/maptiler/scripts/prep-geo.mjs"
 Cohesion: 0.08
 Nodes (18): ANCHOR_BBOX, biggestPoly(), borders, COUNTRIES, countryMeta, __dir, flowKm, FRAME_BBOX (+10 more)
 
-### Community 290 - "onetake/scripts/render.py"
-Cohesion: 0.05
-Nodes (42): generate_bgm(), main(), parse_args(), frames(), main(), run(), collect(), collect_page() (+34 more)
+### Community 290 - "argparse"
+Cohesion: 0.03
+Nodes (58): analyse(), main(), render(), render_box(), visible_window(), compute_band_edges(), compute_fft_bands(), decode_audio() (+50 more)
 
 ### Community 291 - "test_server.py"
-Cohesion: 0.13
-Nodes (7): _make_project(), TestBacklotHostValidation, TestBacklotPerformanceBudgets, TestBacklotServerApi, TestFindingsFixes, _write_json(), _write_png()
+Cohesion: 0.10
+Nodes (10): client(), _make_project(), projects_root(), TestBacklotHostValidation, TestBacklotPerformanceBudgets, TestBacklotServerApi, TestFindingsFixes, _write_json() (+2 more)
 
 ### Community 292 - "Video Status and Polling"
 Cohesion: 0.08
@@ -2647,7 +2694,7 @@ Cohesion: 0.10
 Nodes (6): BitStringVisualization, QuantumParallelism, Superposition, SuperpositionDemo, create_bit_string(), create_ket()
 
 ### Community 320 - "test_export_bundle.py"
-Cohesion: 0.19
+Cohesion: 0.23
 Nodes (9): _make_video(), test_chapter_time_formatting_hours(), test_contract_metadata(), test_default_export_dir_inside_project_workspace(), test_export_bundle_layout_and_publish_log(), test_infer_project_name(), test_missing_optional_asset_errors(), test_missing_video_errors() (+1 more)
 
 ### Community 321 - "Webhooks"
@@ -2668,7 +2715,7 @@ Nodes (25): Best Practices, Event Payload Structure, Express.js Example, Handle 
 
 ### Community 325 - ".provider_menu"
 Cohesion: 0.09
-Nodes (15): Composition Runtimes (Inside video_compose), Critical Rule: Motion-Required Requests, Mandatory Preflight, Provider Menu (Mandatory at Preflight), Setup Offer Protocol, Knowledge Architecture, Prerequisites, Step 3: Animation Approach Selection (+7 more)
+Nodes (21): Composition Runtimes (Inside video_compose), Critical Rule: Motion-Required Requests, Mandatory Preflight, Provider Menu (Mandatory at Preflight), Remotion scene types available in `remotion-composer/`, Setup Offer Protocol, Agent Skill and Setup Contract, Anti-Patterns (+13 more)
 
 ### Community 326 - "StateTracker"
 Cohesion: 0.11
@@ -2687,44 +2734,40 @@ Cohesion: 0.08
 Nodes (24): Built-in Uniforms (auto-provided), Car Paint Example, Common Material Properties, Environment Maps, Glass Material Example, LineBasicMaterial & LineDashedMaterial, Material Cloning and Modification, Material Types Overview (+16 more)
 
 ### Community 330 - "Provider and model update plan — 3 October 2026"
-Cohesion: 0.08
-Nodes (23): 1. Additions beyond the requested models, 2. Requested models: concrete integration map, 3. Important catch-up work outside the strict window, 4. Delivery order and acceptance criteria, 5. Validation and remaining research, 6. Pull and local-work preservation, Implementation status, PR 1 — Model contracts and route correctness (+15 more)
+Cohesion: 0.14
+Nodes (14): 1. Additions beyond the requested models, 2. Requested models: concrete integration map, 3. Important catch-up work outside the strict window, 4. Delivery order and acceptance criteria, 5. Validation and remaining research, 6. Pull and local-work preservation, Implementation status, PR 1 — Model contracts and route correctness (+6 more)
 
 ### Community 331 - "HyperFrames Skill (Layer 2)"
 Cohesion: 0.09
 Nodes (22): Always preview-scrub footage-forward scenes before render, Anti-patterns, Bump stock-footage legibility, not opacity, Cost model, Decision matrix, Full-frame background video: source-resolution trap (NOT a framework bug), Gotchas in practice (hard-earned), Hard rule: motion-required deliverables (+14 more)
 
 ### Community 332 - "Process"
-Cohesion: 0.12
-Nodes (17): 4a: Title and Hook, 4b: Animation Approach and Visual Identity, 4c: Narrative Structure, 4d: Duration and Platform, 4e: Concept Diversity Check, Process, Step 0: Check for Reference Video Context, Step 1: Absorb the Research (or Direct Brief) (+9 more)
+Cohesion: 0.08
+Nodes (24): 4a: Title and Hook, 4b: Animation Approach and Visual Identity, 4c: Narrative Structure, 4d: Duration and Platform, 4e: Concept Diversity Check, Common Pitfalls, Gate Reminder (Binding), How This Connects Downstream (+16 more)
 
-### Community 335 - "MusicLibrary"
-Cohesion: 0.18
-Nodes (10): _make_track(), test_contract_metadata(), test_execute_empty_library(), test_execute_input_dir_overrides_env(), test_execute_lists_tracks_sorted(), test_status_available_with_tracks(), test_status_ignores_non_audio_files(), test_status_unavailable_when_dir_empty() (+2 more)
+### Community 335 - "test_comfyui_tools.py"
+Cohesion: 0.08
+Nodes (13): isolated_tool_registry(), _DegradedComfyImage, test_t2v_workflow_latent_is_temporal_not_an_image_batch(), _make_track(), test_contract_metadata(), test_execute_empty_library(), test_execute_input_dir_overrides_env(), test_execute_lists_tracks_sorted() (+5 more)
 
 ### Community 336 - "test_audio_mixer_amix_normalize.py"
 Cohesion: 0.18
 Nodes (16): _amix_nodes(), _assert_all_amix_unnormalized(), _build(), _levels(), _render(), _stub_tracks(), test_duck_amix_disables_normalize(), test_duck_keeps_speech_at_unity() (+8 more)
 
-### Community 338 - "_Assets"
-Cohesion: 0.10
-Nodes (6): _Assets, encode_lossy(), _jpeg(), _norm(), _read(), _save_png()
+### Community 338 - "ink-theater/ink-theater.js"
+Cohesion: 0.20
+Nodes (16): balloon(), el(), fabrik(), inkPath(), inkRibbon(), lerpTo(), mascot(), poseArm() (+8 more)
 
 ### Community 339 - "Animating Clawd"
-Cohesion: 0.08
-Nodes (24): 1. Storyboard, 1. The medium is solid: brush strokes, flat 2D, boil, 2. Build, 2. No text, 3. Look at it: the review loop, 3. Something happens in every scene, 4. Render, 4. Timing: model the viewer (+16 more)
-
-### Community 340 - "MiniMaxVideo"
-Cohesion: 0.16
-Nodes (8): _isolate_minimax_environment(), test_minimax_h3_normalizes_selector_duration_and_first_last_frames(), test_minimax_h3_validates_frame_and_audio_rules(), test_minimax_video_region_routing(), test_minimax_video_surfaces_v1_base_resp_error(), test_minimax_video_unavailable_without_key(), MiniMaxVideo, _timeout_result()
+Cohesion: 0.06
+Nodes (33): 1. Storyboard, 1. The medium is solid: brush strokes, flat 2D, boil, 2. Build, 2. No text, 3. Look at it: the review loop, 3. Something happens in every scene, 4. Render, 4. Timing: model the viewer (+25 more)
 
 ### Community 341 - "Process"
-Cohesion: 0.11
-Nodes (18): Common Pitfalls, Enhancement Cues, Example: Well-Written Section, Gate Reminder (Binding), Mid-Production Fact Verification, Prerequisites, Process, Pronunciation Guides (+10 more)
+Cohesion: 0.10
+Nodes (19): Common Pitfalls, Enhancement Cues, Example: Well-Written Section, Gate Reminder (Binding), Mid-Production Fact Verification, Prerequisites, Process, Pronunciation Guides (+11 more)
 
 ### Community 342 - "Agent Configuration"
-Cohesion: 0.09
-Nodes (23): Additional Top-Level Fields, agent, Agent Configuration, asr (Automatic Speech Recognition), auth, call_limits, CI/CD Integration, Configuration Structure (+15 more)
+Cohesion: 0.12
+Nodes (16): Additional Top-Level Fields, agent, Agent Configuration, asr (Automatic Speech Recognition), CI/CD Integration, Configuration Structure, conversation_config, Custom LLM (+8 more)
 
 ### Community 343 - "Video Templates"
 Cohesion: 0.08
@@ -2739,7 +2782,7 @@ Cohesion: 0.08
 Nodes (24): 1.1 Core FLUX Prompting Principles, 1. Core Principles, 2.1 FLUX Model Selection Guide, 2.2 FLUX.1 Model Family, 2.3 FLUX.2 Model Family, 2. Model Selection, 3.1 Text-to-Image (T2I) Prompting, 3. Text-to-Image Prompting (+16 more)
 
 ### Community 346 - "Writing Scripts for HeyGen Videos"
-Cohesion: 0.08
+Cohesion: 0.09
 Nodes (23): Adding Pauses with Break Tags, Announcement (30 seconds, ~75 words), Avoid, Consecutive Breaks, Do, Examples, Formatting Rules, Multi-Scene Scripts (+15 more)
 
 ### Community 347 - "Video Templates"
@@ -2754,9 +2797,9 @@ Nodes (24): Basic: Prompt Only, Before You Call This API, Best Practices, Checki
 Cohesion: 0.11
 Nodes (7): AnimationComposition, ColorTransitions, GroupOperations, LaggedAnimations, PathAnimations, ShapeCreation, TextAnimations
 
-### Community 350 - "ParametricCurve"
-Cohesion: 0.09
-Nodes (14): ParametricCurve, ConeUnfolding, ParametricSurface3D, SaddleSurface, SphereSurface, TorusSurface, 1. Core Concept, 2. Technical Implementation (+6 more)
+### Community 350 - "three_d_surfaces.py"
+Cohesion: 0.14
+Nodes (8): ConeUnfolding, ParametricSurface3D, SaddleSurface, SphereSurface, TorusSurface, 1. Core Concept, 3. Scene Variants, Scene Thinking Process (3b1b Style)
 
 ### Community 351 - "StateTracker"
 Cohesion: 0.12
@@ -2772,7 +2815,7 @@ Nodes (7): AlignedEquationsTemplate, CalculusVisualizationTemplate, ColoredMathT
 
 ### Community 354 - "ci.yml"
 Cohesion: 0.08
-Nodes (23): concurrency, cancel-in-progress, group, jobs, validate, name, permissions, contents (+15 more)
+Nodes (23): concurrency, cancel-in-progress, group, jobs, validate, name, on, pull_request (+15 more)
 
 ### Community 355 - "Short-Form Video Pipeline (TikTok / Reels / Shorts)"
 Cohesion: 0.08
@@ -2783,16 +2826,16 @@ Cohesion: 0.08
 Nodes (23): After ASSETS stage:, After COMPOSE stage:, After EDIT stage:, After IDEA stage:, After SCENE_PLAN stage:, After SCRIPT stage:, Common Pitfalls, Cumulative State (+15 more)
 
 ### Community 357 - "ComfyUIClient"
-Cohesion: 0.06
-Nodes (6): _install_fake_websocket(), _raise_on_websocket_import(), TestClientHelpers, TestMultiServer, TestWebsocketWait, ComfyUIClient
+Cohesion: 0.08
+Nodes (3): TestClientHelpers, TestMultiServer, ComfyUIClient
 
-### Community 360 - "Using calculateMetadata"
-Cohesion: 0.09
-Nodes (20): Matching dimensions of a video, Return value, Setting a default outName, Setting duration based on a video, Setting duration based on multiple videos, Transforming props, Using calculateMetadata, Getting video dimensions (+12 more)
+### Community 360 - "remotion-best-practices/remotion-markup/compositions.md"
+Cohesion: 0.07
+Nodes (26): Matching dimensions of a video, Return value, Setting a default outName, Setting duration based on a video, Setting duration based on multiple videos, Transforming props, Using calculateMetadata, Default Props and scaffold metadata (+18 more)
 
 ### Community 361 - "test_gallery.py"
-Cohesion: 0.14
-Nodes (14): _html(), _report(), _scrub_module(), test_compare_versions(), test_embed(), test_embed_compressed(), test_gallery_page(), test_refs_never_bench() (+6 more)
+Cohesion: 0.13
+Nodes (15): _html(), _report(), _scrub_module(), test_cli(), test_compare_versions(), test_embed(), test_embed_compressed(), test_gallery_page() (+7 more)
 
 ### Community 362 - "Blocks"
 Cohesion: 0.09
@@ -2824,38 +2867,38 @@ Nodes (22): Best Practices, Color by Value, Color Constants, Color Gradient on M
 
 ### Community 369 - "StateTracker"
 Cohesion: 0.13
-Nodes (4): Blocks3D, update_blocks(), PreviewClip3D, StateTracker
+Nodes (3): Blocks3D, PreviewClip3D, StateTracker
 
-### Community 370 - "manimgl-best-practices/SKILL.md"
-Cohesion: 0.09
-Nodes (21): Animation Parameters, Animation System Overview, Creation Animations, Indication Animations, LaggedStart and Groups, ManimGL Animations, Movement Animations, Playing Animations (+13 more)
+### Community 370 - "ManimGL Animations"
+Cohesion: 0.17
+Nodes (11): Animation Parameters, Animation System Overview, Creation Animations, Indication Animations, LaggedStart and Groups, ManimGL Animations, Movement Animations, Playing Animations (+3 more)
 
 ### Community 371 - "openmontage/.claude/skills/remotion-best-practices/SKILL.md"
-Cohesion: 0.11
-Nodes (11): FFmpeg in Remotion, Trimming videos, Measuring DOM nodes in Remotion, Measuring element dimensions, Color picker, Audio visualization, Captions, How to use (+3 more)
+Cohesion: 0.08
+Nodes (16): FFmpeg in Remotion, Trimming videos, Getting audio duration, Getting audio duration with Mediabunny, In Node.js and Bun, Usage, Using with staticFile in Remotion, Measuring DOM nodes in Remotion (+8 more)
 
 ### Community 373 - "hear.py"
 Cohesion: 0.25
 Nodes (11): ask_model(), bench(), bench_captions(), ffmpeg(), have_model(), install(), main(), run_jobs() (+3 more)
 
-### Community 374 - "tier-3-data-driven/remotion-src/package.json"
-Cohesion: 0.15
-Nodes (16): dependencies, react@^18.3.1, react-dom@^18.3.1, remotion@^4.0.0, @remotion/cli@^4.0.0, zod@^3.22.0, react, react-dom (+8 more)
+### Community 374 - "Stargazed.tsx"
+Cohesion: 0.07
+Nodes (33): dependencies, react@^18.3.1, react-dom@^18.3.1, remotion@^4.0.0, @remotion/cli@^4.0.0, zod@^3.22.0, react, react-dom (+25 more)
 
 ### Community 375 - "dither.mjs"
 Cohesion: 0.18
 Nodes (19): frameRateNumber(), IMAGE_EXTENSIONS, OUTPUT_IMAGE_EXTENSIONS, probe(), processImage(), processVideo(), run(), temporaryOutput() (+11 more)
 
 ### Community 376 - "test_silence_speed_timeline.py"
-Cohesion: 0.15
-Nodes (16): Dashboard tiles, Event catalog (verified present in-project), Identity (see `scripts/lib/telemetry.mjs`), media-use usage dashboard, Recreate in an analytics dashboard, Add your sounds, Step 6: Verify Edit Completeness, command() (+8 more)
+Cohesion: 0.24
+Nodes (8): command(), regions(), rms(), source(), test_mark_mode_retains_source_coordinates(), test_no_silence_returns_original_source(), test_remove_mode_retains_only_speech(), test_speed_up_keeps_ordered_source_regions_once()
 
 ### Community 377 - "loadFont"
 Cohesion: 0.05
-Nodes (35): graphify, montages, Pro montage kit (offline), Reels content (`reels/`), Fonts — `assets/fonts/<Family>/` (WOFF2 + OFL.txt), Offline assets: SFX, fonts, overlays, Overlays — `assets/overlays/`, Sound effects — `assets/sfx/` (see `assets/sfx/INDEX.md` for every file) (+27 more)
+Nodes (42): Fonts — `assets/fonts/<Family>/` (WOFF2 + OFL.txt), Offline assets: SFX, fonts, overlays, Overlays — `assets/overlays/`, Sound effects — `assets/sfx/` (see `assets/sfx/INDEX.md` for every file), loadFont(), Google Fonts with @remotion/google-fonts, Prerequisites, Using fonts in Remotion (+34 more)
 
 ### Community 378 - "refstyle.py"
-Cohesion: 0.14
+Cohesion: 0.13
 Nodes (12): aggregate(), _band(), bed_share(), compare(), export(), find_style(), gestures(), group_gestures() (+4 more)
 
 ### Community 379 - "remotion-captions/SKILL.md"
@@ -2879,7 +2922,7 @@ Cohesion: 0.09
 Nodes (22): 1. Positive Descriptions Only, 2. Prompt Structure Formula, 3. Specificity Matters, 4. Natural Language Works Best, 5. Lighting is Critical, 6. Word Order Matters, 7. Medium Prompt Length, 8. Iterative Refinement (+14 more)
 
 ### Community 384 - "Video Dimensions and Resolution"
-Cohesion: 0.09
+Cohesion: 0.10
 Nodes (21): Avatar IV Dimensions, Background Considerations, Creating a Video Config Factory, curl, Custom Dimensions, Dimension Constraints, Dimension Helper Functions, Instagram Feed Post (+13 more)
 
 ### Community 385 - "test_video_compose_vertical.py"
@@ -2890,15 +2933,15 @@ Nodes (6): _dims(), _edit_decisions(), _make_clip(), test_compose_default_is_lan
 Cohesion: 0.13
 Nodes (4): MLPExpansion3D, MLPNeuronsFlow, NeuralNetworkBasic, value_to_color()
 
-### Community 388 - "test_theme_text_contrast_contract.py"
-Cohesion: 0.15
-Nodes (10): validate_contrast(), _composite(), _read(), test_components_render_from_props_not_literals(), test_every_playbook_theme_keeps_captions_legible(), test_explainer_gives_captions_the_theme_text_color(), test_hero_scrim_flips_with_theme_lightness(), test_overlay_renderer_receives_the_theme() (+2 more)
+### Community 388 - "_fit_texture"
+Cohesion: 0.12
+Nodes (11): _avg_stats(), _coherence(), _fine_psd(), _fit_am(), _fit_fine(), _fit_texture(), fit_density(), loss() (+3 more)
 
 ### Community 389 - "Local Providers (Free, No API Key)"
 Cohesion: 0.09
 Nodes (22): Clips longer than five seconds, ComfyUI Video — Local Workflows and Hosted Partner Nodes, Fitting a 12GB card, HyperFrames - HTML/CSS/GSAP Video Composition, Local Diffusion — Offline Image Generation (GPU Required), Local Providers (Free, No API Key), Local Video Generation (GPU Required), LTX-2 on Modal — Self-Hosted Cloud GPU (+14 more)
 
-### Community 390 - "render_report"
+### Community 390 - "Process"
 Cohesion: 0.09
 Nodes (21): 0. Hard Requirement Check, 1. Resolve The Canvas, 2. Build The Concat Plan For `video_compose`, 3. Apply Grade Via LUT, Not Per Clip, 4. Mix The Audio Once, In Compose, 4b. Render The End-Tag Via Remotion, 5. Render At Documentary Spec, 6. Post-Render Verification (+13 more)
 
@@ -2918,33 +2961,33 @@ Nodes (3): captured_synthesize(), fake_post(), _FakeResponse
 Cohesion: 0.08
 Nodes (21): arcD(), C, clamp(), E, el(), env(), f2(), Fig (+13 more)
 
-### Community 395 - "delivery_promise.py"
+### Community 395 - "DeliveryPromise"
 Cohesion: 0.20
 Nodes (6): classify_from_brief(), DeliveryPromise, PromiseType, test_classify_from_brief_avatar_defaults_stay_motion_required_without_footage(), test_classify_from_brief_explicit_motion_override_survives_reclassification(), test_classify_from_brief_source_led_reclassification_clears_motion_requirement()
 
 ### Community 396 - "Per category"
-Cohesion: 0.09
-Nodes (21): Click (`click`), 5 (1 / 2; two measured only), Element pop-in (`pop_in`, not a forge category yet), 10 (10 / 0), Glitch / stutter (`glitch`), 1 (1 / 0), Hover tick (`hover_tick`), 6 (3 / 3), How to read the numbers (and how far to trust them), Logo / end sting (`logo_sting`), 2 (1 / 1), Notification ding (`notify`), 4 (4 / 0), Per category (+13 more)
-
-### Community 397 - "test_corpus_builder_path_traversal.py"
 Cohesion: 0.12
-Nodes (10): ClipRecord, DummyCandidate, DummyTraversingSource, test_corpus_builder_execute_skips_and_records_unsafe_candidates(), mock_process_candidate(), test_is_safe_clip_id_accepts_valid_ids(), test_is_safe_clip_id_rejects_malicious_and_traversal_ids(), test_process_candidate_rejects_traversing_clip_id() (+2 more)
+Nodes (16): Click (`click`), 5 (1 / 2; two measured only), Element pop-in (`pop_in`, not a forge category yet), 10 (10 / 0), Glitch / stutter (`glitch`), 1 (1 / 0), Hover tick (`hover_tick`), 6 (3 / 3), Impact (`impact`), 3 (2 / 0), Logo / end sting (`logo_sting`), 2 (1 / 1), Notification ding (`notify`), 4 (4 / 0), Per category (+8 more)
+
+### Community 397 - "test_process_candidate_rejects_traversing_clip_id"
+Cohesion: 0.22
+Nodes (3): DummyCandidate, DummyTraversingSource, test_process_candidate_rejects_traversing_clip_id()
 
 ### Community 398 - "remotion-best-practices/remotion-maps/techniques/maplibre/TECHNIQUE.md"
 Cohesion: 0.12
 Nodes (14): Moving Map Render Stability, Plate sizing and sharpness, Required pattern: fixed map plate, Symptom and cause, Verification, Animated flight route example, Basic map example, Camera guidance (+6 more)
 
-### Community 399 - "media_profiles.py"
+### Community 399 - "get_profile"
 Cohesion: 0.16
 Nodes (6): AspectRatio, ffmpeg_output_args(), get_profile(), get_profiles_for_platform(), MediaProfile, TestMediaProfiles
 
 ### Community 400 - "earshot"
-Cohesion: 0.12
-Nodes (17): launch(), 0.4.0 - 2026-10-22, Changed, Measured (replication benchmark), Not done (known gaps), Agent skills, earshot, earshot fit: audio to code (+9 more)
+Cohesion: 0.15
+Nodes (13): Agent skills, earshot, earshot fit: audio to code, Gallery, How good is it?, Install, Licence, Limits (+5 more)
 
-### Community 401 - "scatterPoints"
-Cohesion: 0.26
-Nodes (12): addMesh(), buildLandmark(), dominantRegion(), hashString(), heightAt(), landform(), loadProductionPalette(), materialPair() (+4 more)
+### Community 401 - "mallet.py"
+Cohesion: 0.14
+Nodes (8): _damper(), _len(), _note(), _pluck(), render(), run_freqs(), _vary(), _voice()
 
 ### Community 402 - "Framer Motion Animation Principles"
 Cohesion: 0.12
@@ -2959,8 +3002,8 @@ Cohesion: 0.10
 Nodes (21): Avatar IV Dimensions, Background Considerations, Creating a Video Config Factory, curl, Custom Dimensions, Dimension Constraints, Dimension Helper Functions, Instagram Feed Post (+13 more)
 
 ### Community 405 - "BFL API Endpoints"
-Cohesion: 0.10
-Nodes (20): Authentication, Base URLs, BFL API Endpoints, Common Resolutions, Error Responses, FLUX1.1 [pro], FLUX.1 Endpoints, FLUX.1 Fill (+12 more)
+Cohesion: 0.06
+Nodes (31): Authentication, Base URLs, Basic T2I Request, BFL API Endpoints, Common Request Parameters, Common Resolutions, Error Responses, Example Requests (+23 more)
 
 ### Community 406 - "Video Captions"
 Cohesion: 0.10
@@ -2974,25 +3017,25 @@ Nodes (20): Basic Usage, Best Practices, Common Combinations, Custom Output Dire
 Cohesion: 0.10
 Nodes (20): Background Color, Best Practices, Caching, CLI Section, Common Configuration Options, Configuration, Configuration Hierarchy, Custom Output Directory (+12 more)
 
-### Community 409 - "manimce-best-practices/SKILL.md"
-Cohesion: 0.10
-Nodes (20): Animation Control, Basic Scene Structure, Common Pitfalls to Avoid, Configuration & CLI, Coordinate Systems & Graphing, Core Concepts, Creation & Transformation, How to use (+12 more)
+### Community 409 - "How to use"
+Cohesion: 0.20
+Nodes (10): Animation Control, Configuration & CLI, Coordinate Systems & Graphing, Core Concepts, Creation & Transformation, How to use, Positioning & Layout, Shapes & Geometry (+2 more)
 
 ### Community 410 - "attention_arcs_animation.py"
 Cohesion: 0.13
 Nodes (5): AttentionArcs3D, AttentionArcsAnimation, random_bright_color(), SimpleEmbedding, value_to_color()
 
 ### Community 411 - "ComfyUI Provider Adapter for OpenMontage"
-Cohesion: 0.11
-Nodes (17): Agent Skill and Setup Contract, Architecture, ComfyUI Provider Adapter for OpenMontage, Configuration, Design, Future (add models to ComfyUI, no code changes to OpenMontage), Hardware portability, Immediate (with existing models) (+9 more)
+Cohesion: 0.12
+Nodes (16): Architecture, ComfyUI Provider Adapter for OpenMontage, Configuration, Design, Future (add models to ComfyUI, no code changes to OpenMontage), Hardware portability, Immediate (with existing models), Implementation Scope (+8 more)
 
 ### Community 412 - "FishAudioTTS"
-Cohesion: 0.07
-Nodes (13): api_key(), _FakeResponse, no_api_key(), TestCost, TestGenerate, TestIdempotencyKey, TestKeyRedaction, TestModelContract (+5 more)
+Cohesion: 0.15
+Nodes (6): _FakeResponse, TestGenerate, TestKeyRedaction, TestModelContract, TestStatus, FishAudioTTS
 
-### Community 413 - "Transcriber"
-Cohesion: 0.08
-Nodes (12): TestPhase1ErrorHandling, TestPhase1ToolStatus, _Info, test_transcriber_falls_back_when_cuda_fails_during_iteration(), transcribe(), test_transcriber_uses_ctranslate2_cuda_without_torch(), transcribe(), test_existing_concat_directory_is_not_owned_by_call() (+4 more)
+### Community 413 - "nasa.py"
+Cohesion: 0.15
+Nodes (5): _encode_url_path(), NasaSource, _pick_image_url(), _pick_video_url(), _sanitize_source_id()
 
 ### Community 414 - "Color Grading for Video Production"
 Cohesion: 0.10
@@ -3003,32 +3046,32 @@ Cohesion: 0.10
 Nodes (20): Animation authoring — which runtime, Asset Director — Explainer Pipeline, Common Pitfalls, Gate Reminder (Binding), Mid-Production Fact Verification, Pre/Post Self-Review for Generation Prompts, Prerequisites, Process (+12 more)
 
 ### Community 416 - "KlingClient"
-Cohesion: 0.09
-Nodes (20): FakeResponse, FakeSession, test_1303_retryable_message_mentions_concurrency(), test_business_error_preserves_code_message_request_id(), test_classic_create_and_poll_parse_result_paths(), test_headers_use_bearer_api_key(), test_missing_api_key_header_error(), test_turbo_create_and_poll_parse_result_paths() (+12 more)
+Cohesion: 0.02
+Nodes (94): test_advanced_lip_sync_accepts_official_nested_face_choose(), test_advanced_lip_sync_execute_downloads_video(), test_advanced_lip_sync_payload_uses_face_and_audio_path(), test_advanced_lip_sync_rejects_conflicting_top_level_and_nested_values(), test_auto_select_face_area_avoids_position_inflation(), test_avatar_cost_estimate_is_not_zero(), test_avatar_payload_uses_image_and_audio_paths(), test_avatar_requires_image_and_audio() (+86 more)
 
-### Community 417 - "MiniMaxVideo"
-Cohesion: 0.12
-Nodes (18): _FakeResponse, _h3_success_task(), test_minimax_h3_reference_content_and_cn_watermark(), fake_get(), fake_post(), test_minimax_h3_text_to_video_v2_contract(), fake_get(), fake_post() (+10 more)
+### Community 417 - "test_minimax_video.py"
+Cohesion: 0.07
+Nodes (25): _FakeResponse, _h3_success_task(), _isolate_minimax_environment(), test_minimax_h3_normalizes_selector_duration_and_first_last_frames(), test_minimax_h3_reference_content_and_cn_watermark(), fake_get(), fake_post(), test_minimax_h3_text_to_video_v2_contract() (+17 more)
 
 ### Community 418 - "SoraVideo"
-Cohesion: 0.16
-Nodes (4): test_sora_video_executes_with_current_create_and_poll_sdk_surface(), test_sora_video_loads_openai_key_from_repo_dotenv_when_process_env_is_empty(), test_sora_video_reports_unavailable_when_openai_sdk_lacks_video_api(), SoraVideo
+Cohesion: 0.19
+Nodes (3): test_sora_video_executes_with_current_create_and_poll_sdk_surface(), test_sora_video_reports_unavailable_when_openai_sdk_lacks_video_api(), SoraVideo
 
 ### Community 419 - "_wan_engine.py"
 Cohesion: 0.09
-Nodes (18): model_info(), channel_stats(), derive_pipeline(), export_frames(), free_wan_pipelines(), _generate_chained(), _generate_single(), generate_wan() (+10 more)
+Nodes (17): channel_stats(), derive_pipeline(), export_frames(), free_wan_pipelines(), _generate_chained(), _generate_single(), generate_wan(), _generator() (+9 more)
 
 ### Community 420 - "telemetry.mjs"
-Cohesion: 0.12
-Nodes (26): withFileLock(), resolveNpxCliPath(), resolveNpxInvocation(), mergeTokensToWords(), anonymousId(), __anonymousIdForTest(), heygenAccountDistinctId(), identifyAccount() (+18 more)
+Cohesion: 0.15
+Nodes (21): Dashboard tiles, Event catalog (verified present in-project), Identity (see `scripts/lib/telemetry.mjs`), media-use usage dashboard, Recreate in an analytics dashboard, withFileLock(), anonymousId(), __anonymousIdForTest() (+13 more)
 
 ### Community 421 - "real-sfx/scripts/look.py"
 Cohesion: 0.25
 Nodes (13): at(), esc(), events_sheet(), ff(), find_font(), frames_row(), label_filter(), main() (+5 more)
 
 ### Community 422 - "skills/remotion-markup/remotion-maps/REFERENCE.md"
-Cohesion: 0.06
-Nodes (27): [CesiumJS](techniques/cesium/TECHNIQUE.md), [Mapbox](techniques/mapbox/TECHNIQUE.md), [MapLibre](techniques/maplibre/TECHNIQUE.md), [MapTiler](techniques/maptiler/TECHNIQUE.md), Remotion Maps, [Static map](techniques/static-map/TECHNIQUE.md), Build the flight, Camera behavior (+19 more)
+Cohesion: 0.10
+Nodes (16): [CesiumJS](techniques/cesium/TECHNIQUE.md), [Mapbox](techniques/mapbox/TECHNIQUE.md), [MapLibre](techniques/maplibre/TECHNIQUE.md), [MapTiler](techniques/maptiler/TECHNIQUE.md), Remotion Maps, [Static map](techniques/static-map/TECHNIQUE.md), Build the flight, Camera behavior (+8 more)
 
 ### Community 424 - "Video Backgrounds"
 Cohesion: 0.10
@@ -3070,17 +3113,17 @@ Nodes (19): Basic Text Creation, Basic TexText, Best Practices, Common Patterns,
 Cohesion: 0.10
 Nodes (17): 3D buildings, Adding a map, Animating lines, Animating the camera, Curved lines (geodesic/great circle), Drawing lines, Map style, Markers (+9 more)
 
-### Community 434 - "Client-Side Real-Time Streaming"
-Cohesion: 0.10
-Nodes (16): cURL / REST API, Environment Variables, Getting an API Key, Installation, JavaScript / TypeScript, Migrating from deprecated packages, Python, Client-Side Real-Time Streaming (+8 more)
+### Community 434 - "speech-to-text/SKILL.md"
+Cohesion: 0.18
+Nodes (7): cURL / REST API, Environment Variables, Getting an API Key, Installation, JavaScript / TypeScript, Migrating from deprecated packages, Python
 
 ### Community 435 - "ElevenLabs Speech-to-Text"
-Cohesion: 0.10
-Nodes (20): Commit Strategies, cURL, ElevenLabs Speech-to-Text, Error Handling, Event Types, JavaScript, JavaScript (Client-Side with React), Keyterm Prompting (+12 more)
+Cohesion: 0.13
+Nodes (15): cURL, ElevenLabs Speech-to-Text, Error Handling, JavaScript, Keyterm Prompting, Language Detection, Models, Python (+7 more)
 
-### Community 436 - "Candidate"
-Cohesion: 0.01
-Nodes (94): embed_images(), embed_texts(), _load(), pool_frames(), _DummySource, test_corpus_builder_rejects_unavailable_pinned_sources(), test_corpus_builder_reports_source_level_discoverability(), test_direct_clip_search_honors_overall_timeout() (+86 more)
+### Community 436 - "corpus_builder.py"
+Cohesion: 0.03
+Nodes (39): test_is_safe_clip_id_accepts_valid_ids(), test_is_safe_clip_id_rejects_malicious_and_traversal_ids(), test_safe_child_path_confines_paths(), _Candidate, run_builder(), run(), _Source, test_all_candidate_failures_fail_closed_with_diagnostics() (+31 more)
 
 ### Community 437 - "properties"
 Cohesion: 0.10
@@ -3091,8 +3134,8 @@ Cohesion: 0.10
 Nodes (19): 1. Lock The Avatar Generation Path, 1b. Sample Preview (Prevents Wasted Spend), 2. Resolve Narration Before Support Graphics, 3. Build The Minimal Support Kit, 4. Use Metadata For Capability Truth, 5. Quality Gate, Asset Director - Avatar Spokesperson Pipeline, Common Pitfalls (+11 more)
 
 ### Community 439 - "Process"
-Cohesion: 0.10
-Nodes (20): 0. Guardrails — No Silent Major Changes, 10. Quality Gate, 1. Set The Rhythm Grid, 2. Arrange By Narrative Beat, Not By Score, 3. Trim Each Clip To Its Beat, 4. Sync To The Music Bed, 5. Choose Transitions From A Small Vocabulary, 6. Apply Register Continuity (+12 more)
+Cohesion: 0.15
+Nodes (13): 0. Guardrails — No Silent Major Changes, 10. Quality Gate, 1. Set The Rhythm Grid, 2. Arrange By Narrative Beat, Not By Score, 3. Trim Each Clip To Its Beat, 4. Sync To The Music Bed, 5. Choose Transitions From A Small Vocabulary, 6. Apply Register Continuity (+5 more)
 
 ### Community 440 - "Process"
 Cohesion: 0.10
@@ -3100,27 +3143,31 @@ Nodes (19): Common Pitfalls, Compose Director — Explainer Pipeline, Prerequisi
 
 ### Community 441 - "Process"
 Cohesion: 0.11
-Nodes (18): loc(), 2. Decompose The Thematic Question Into Concrete Beats, 3. Write The Slot Description, 4. Write 2-3 Queries Per Slot, 5. Target Sources Per Slot (Era-Aware), 6. Mark Hero Slots, 7. Leave Headroom For The Asset Stage, 8. Record The Shot List (+10 more)
+Nodes (18): 1. Turn The Shape Into A Beat Count, 2. Decompose The Thematic Question Into Concrete Beats, 3. Write The Slot Description, 4. Write 2-3 Queries Per Slot, 5. Target Sources Per Slot (Era-Aware), 6. Mark Hero Slots, 7. Leave Headroom For The Asset Stage, 8. Record The Shot List (+10 more)
 
 ### Community 442 - "ComfyUIVideo"
-Cohesion: 0.14
-Nodes (4): TestCustomWorkflowContract, test_comfyui_partner_workflows_and_local_h3_metadata(), test_ltx_local_does_not_fall_back_to_wan(), ComfyUIVideo
+Cohesion: 0.13
+Nodes (5): test_t2v_builder_patches_frame_count_into_length_not_batch_size(), TestCustomWorkflowContract, test_comfyui_partner_workflows_and_local_h3_metadata(), test_ltx_local_does_not_fall_back_to_wan(), ComfyUIVideo
 
-### Community 443 - "humanize.py"
-Cohesion: 0.06
-Nodes (30): 1. Get timestamps (offline), 2. Helpers, 3. Cuts on beats with Series, 4. Placement rules (pro, not mechanical), 5. Check, Beat & audio sync in Remotion, _cp(), humanize() (+22 more)
+### Community 443 - "build_ayah_data.py"
+Cohesion: 0.15
+Nodes (11): 1. Get timestamps (offline), 2. Helpers, 3. Cuts on beats with Series, 4. Placement rules (pro, not mechanical), 5. Check, Beat & audio sync in Remotion, fa_timing(), fallback_timing() (+3 more)
 
-### Community 445 - "json"
-Cohesion: 0.01
-Nodes (156): authenticate(), main(), run_steps(), sweep(), main(), find_project_anchors(), instrument(), run_script() (+148 more)
+### Community 445 - "reset_default_asset_cache"
+Cohesion: 0.08
+Nodes (15): get_default_asset_cache(), reset_default_asset_cache(), test_get_default_asset_cache_honors_env_and_is_singleton(), clean_owned_cache(), test_actual_stitch_dry_run_bypasses_cached_output(), reset_owned_cache(), run(), test_actual_reframe_matches_independent_display_crop() (+7 more)
+
+### Community 446 - "check_edges"
+Cohesion: 0.15
+Nodes (11): check_clicks(), check_edges(), check_splices(), lv(), db(), detect_clicks(), hf_owner(), judge_edges() (+3 more)
 
 ### Community 447 - "info, upgrade, compositions, timeline, docs, benchmark, telemetry, asset preprocessing"
-Cohesion: 0.12
-Nodes (12): Asset Preprocessing, benchmark, compositions, docs, info, info, upgrade, compositions, timeline, docs, benchmark, telemetry, asset preprocessing, Remaining harness usage, telemetry, upgrade (+4 more)
+Cohesion: 0.18
+Nodes (10): Asset Preprocessing, benchmark, compositions, docs, info, info, upgrade, compositions, timeline, docs, benchmark, telemetry, asset preprocessing, Query one-liners (jq, node fallback if jq is absent), Remaining harness usage, telemetry (+2 more)
 
-### Community 448 - "AnimeScene.tsx"
-Cohesion: 0.15
-Nodes (20): AnimeScene(), AnimeSceneProps, AnimeVignette(), useCameraMotion(), Fireflies(), LightRays(), Mist(), ParticleOverlay() (+12 more)
+### Community 448 - "ParticleOverlay.tsx"
+Cohesion: 0.50
+Nodes (8): Fireflies(), LightRays(), Mist(), ParticleOverlay(), ParticleOverlayProps, Petals(), seededRandom(), Sparkles()
 
 ### Community 449 - "English"
 Cohesion: 0.11
@@ -3135,16 +3182,16 @@ Cohesion: 0.12
 Nodes (15): A, AB, B, clip, __dir, even, havKm(), hs (+7 more)
 
 ### Community 452 - "skills/remotion-markup/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs"
-Cohesion: 0.12
+Cohesion: 0.13
 Nodes (15): A, AB, B, clip, __dir, even, havKm(), hs (+7 more)
 
-### Community 453 - "music"
-Cohesion: 0.04
-Nodes (49): Generate a project beat grid, `data-automation`: envelopes, Group buses, Level and fades, Mixing in HyperFrames, Music under a voice, 1. Top level and includes, 0. Cue list from the picture (+41 more)
+### Community 453 - "The process"
+Cohesion: 0.12
+Nodes (15): 0. Cue list from the picture, 10. Master, credits, mux, 1. Brief, 2. Sourcing, per category (`templates/prompts/sourcing.md`), 3. Licence audit (`templates/prompts/licence_audit.md`), 4. Music (`templates/prompts/music_supervisor.md`), 5. Design fragments, per category (`templates/prompts/designer.md`), 6-7. Integrate, QA, listen (+7 more)
 
-### Community 454 - "manim"
-Cohesion: 0.11
-Nodes (3): YourScene, YourCameraScene, Your3DScene
+### Community 454 - "manimce-best-practices/SKILL.md"
+Cohesion: 0.07
+Nodes (13): Basic Scene Structure, Common Pitfalls to Avoid, Installation, Jupyter Notebook Support, Key Differences from 3b1b/ManimGL, Quick Reference, Render Command, Scene Templates (+5 more)
 
 ### Community 455 - "Protocol"
 Cohesion: 0.15
@@ -3187,8 +3234,8 @@ Cohesion: 0.11
 Nodes (19): properties, type, dominant_colors, end, end_time, energy_level, narration_text, on_screen_text (+11 more)
 
 ### Community 465 - "Remotion Skill"
-Cohesion: 0.11
-Nodes (18): Architecture, Audio Layering, Cost Tracking, Critical Constraints, Dynamic Duration with calculateMetadata, How Artifacts Map to Remotion Props, Key Patterns, Media Profile Mapping (+10 more)
+Cohesion: 0.09
+Nodes (22): Anime Scene — Multi-Image Crossfade + Particles, Architecture, Audio Layering, Cost Tracking, Critical Constraints, Dynamic Duration with calculateMetadata, How Artifacts Map to Remotion Props, Key Patterns (+14 more)
 
 ### Community 466 - "Image Generation Usage for OpenMontage"
 Cohesion: 0.11
@@ -3202,17 +3249,17 @@ Nodes (18): 1. Pixabay URLs Expire, 2. Pixabay Resolution Limit, 3. Pexels Auth 
 Cohesion: 0.11
 Nodes (18): 1. Avatar Spokesperson, 2. Multi-Language Avatar, 3. Quick Social Content, 4. Photo-to-Explainer, Applying to OpenMontage, Audio, Common Workflows, expression_scale Tuning (+10 more)
 
-### Community 469 - "edit"
-Cohesion: 0.16
-Nodes (18): Animated Explainer Pipeline (`pipelines/explainer/`) — v2.0, Animation Pipeline (`pipelines/animation/`) — v2.0, Avatar Spokesperson Pipeline (`pipelines/avatar-spokesperson/`) — v2.0, Cinematic Pipeline (`pipelines/cinematic/`) — v2.0, Clip Factory Pipeline (`pipelines/clip-factory/`) — v2.0, Hybrid Pipeline (`pipelines/hybrid/`) — v2.0, Localization Dub Pipeline (`pipelines/localization-dub/`) — v2.0, Pipeline Stage Director Skills (+10 more)
+### Community 469 - "Pipeline Stage Director Skills"
+Cohesion: 0.09
+Nodes (22): Adding New Tools, Animated Explainer Pipeline (`pipelines/explainer/`) — v2.0, Animation Pipeline (`pipelines/animation/`) — v2.0, Avatar Spokesperson Pipeline (`pipelines/avatar-spokesperson/`) — v2.0, Capability Families & Tool Discovery, Capability Family Reference, Cinematic Pipeline (`pipelines/cinematic/`) — v2.0, Clip Factory Pipeline (`pipelines/clip-factory/`) — v2.0 (+14 more)
 
 ### Community 470 - "Process"
 Cohesion: 0.11
 Nodes (18): Common Pitfalls, Execution Constraints, Prerequisites, Process, Quality Bar, Research Director — Animation Pipeline, Step 0: Check for Reference Video Context, Step 10: Assemble and Submit (+10 more)
 
 ### Community 471 - "remotion-create/REFERENCE.md"
-Cohesion: 0.09
-Nodes (17): Designing a video, Empty folder, Follow-up, Interactivity Best Practices, Is this a multi-scene video?, Is this a timeline of clips?, Non-empty folder, Open the preview before building the video (+9 more)
+Cohesion: 0.13
+Nodes (11): Designing a video, Empty folder, Follow-up, Interactivity Best Practices, Is this a multi-scene video?, Is this a timeline of clips?, Non-empty folder, Open the preview before building the video (+3 more)
 
 ### Community 472 - "MapTiler maps in Remotion"
 Cohesion: 0.18
@@ -3234,13 +3281,13 @@ Nodes (8): AtlasError, download(), _headers(), _payload_of(), poll(), _raise_for
 Cohesion: 0.13
 Nodes (14): 1.5 Plan each scene as its own composition — no hero-component spine, 1. Commit to an art direction *for this subject* — the divergence engine, 2. Decide the motion language — principles, not presets, 3. Reach for a richer vocabulary only when the concept demands it, 4. Get the engine mechanics right — the gotcha codex, 5. Render through the runtime-appropriate bespoke path, Atelier and the two runtimes, Bespoke Composition (Atelier Mode) (+6 more)
 
-### Community 478 - "KlingAvatar"
-Cohesion: 0.21
-Nodes (4): test_avatar_cost_estimate_is_not_zero(), test_avatar_requires_image_and_audio(), test_execute_downloads_avatar_video(), KlingAvatar
+### Community 478 - "The process"
+Cohesion: 0.12
+Nodes (15): 0. Cue list from the picture, 10. Master, credits, mux, 1. Brief, 2. Sourcing, per category (`templates/prompts/sourcing.md`), 3. Licence audit (`templates/prompts/licence_audit.md`), 4. Music (`templates/prompts/music_supervisor.md`), 5. Design fragments, per category (`templates/prompts/designer.md`), 6-7. Integrate, QA, listen (+7 more)
 
 ### Community 479 - "Coral — Frame (video / frame layer)"
-Cohesion: 0.11
-Nodes (17): Approved Entities, Aspect-Ratio Behavior, Colors, Components, Composition Rules, Coral — Frame (video / frame layer), Depth & Surface, Do (+9 more)
+Cohesion: 0.08
+Nodes (24): 1 · Region-Split Cover (identity · move: hard region edge · left), 2 · Feature Stat (anchor · move: scale · coral environment · left), 3 · Quote Layout (quote · move: panel split · giant mark), 4 · Closing Plate (closer · move: cream field + coral band · centered), 5 · Three-Column Catalog (catalog · move: density — the dense frame · centered head), 6 · Timeline (process · move: horizontal rail · left), Approved Entities, Aspect-Ratio Behavior (+16 more)
 
 ### Community 480 - "wait-bgm.mjs"
 Cohesion: 0.11
@@ -3251,7 +3298,7 @@ Cohesion: 0.12
 Nodes (14): Angular, Choosing a template or a framework, Rendering, Svelte, The `<Player>`, With Vue, Azure Container Apps, Cloudflare Containers (+6 more)
 
 ### Community 482 - "skills/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs"
-Cohesion: 0.13
+Cohesion: 0.12
 Nodes (15): A, AB, B, clip, __dir, even, havKm(), hs (+7 more)
 
 ### Community 483 - "Delaying, trimming"
@@ -3299,8 +3346,8 @@ Cohesion: 0.11
 Nodes (17): Arrow, Arrow Variations, Best Practices, Brace, Brace Directions, Connecting Mobjects, CurvedArrow, DashedLine (+9 more)
 
 ### Community 494 - "laplace_integral.py"
-Cohesion: 0.14
-Nodes (4): AverageValueInterpretation, IntegralAsSum, LaplaceIntegral, exp_func()
+Cohesion: 0.13
+Nodes (3): AverageValueInterpretation, IntegralAsSum, LaplaceIntegral
 
 ### Community 495 - "sqrt_random_process.py"
 Cohesion: 0.14
@@ -3315,16 +3362,20 @@ Cohesion: 0.11
 Nodes (16): cURL / REST API, Getting an API Key, Installation, JavaScript / TypeScript, Python, cURL, ElevenLabs Sound Effects, Error Handling (+8 more)
 
 ### Community 498 - "test_openai_image_multi_output.py"
-Cohesion: 0.14
+Cohesion: 0.13
 Nodes (8): _FakeImage, _FakeImages, _FakeResponse, openai_tool(), test_all_requested_images_are_written(), test_artifacts_match_billed_image_count(), test_multi_output_paths_are_suffixed_and_unique(), test_single_image_keeps_exact_output_path()
+
+### Community 499 - "RemotionCaptionBurn"
+Cohesion: 0.11
+Nodes (7): _pixels(), _request(), _source(), test_native_encoder_failure_cleans_only_owned_subtitle(), test_same_second_native_caption_calls_have_private_subtitles(), test_remotion_video_src_is_relative_to_public_dir(), RemotionCaptionBurn
 
 ### Community 500 - "Screen Recording Pipeline"
 Cohesion: 0.11
 Nodes (17): Applying to OpenMontage, Audio Enhancement, Cursor Behavior, Cursor Management, Dead Air Removal, Frame Rate, IDE/Editor Setup, Pan Rules (+9 more)
 
-### Community 501 - "CapRecorder"
-Cohesion: 0.18
-Nodes (5): CapRecorder, _find_cap_binary(), _find_cap_recordings_dir(), _get_recent_recordings(), _is_cap_running()
+### Community 501 - "glob"
+Cohesion: 0.14
+Nodes (5): classify(), load_manifests(), rel(), source_name(), _files()
 
 ### Community 502 - "Executive Producer — Cinematic Pipeline"
 Cohesion: 0.11
@@ -3354,73 +3405,73 @@ Nodes (9): _block_network(), guarded_connect(), guarded_connect_ex(), guarded_cr
 Cohesion: 0.22
 Nodes (5): _op_diversify(), _op_find_similar_set(), _op_get(), _op_rank_for_slot(), _op_stats()
 
-### Community 510 - "test_09_hyperframes_compose.py"
-Cohesion: 0.32
-Nodes (5): _make_fixture_asset(), _minimal_scenario(), _runtime_ready(), test_hyperframes_full_render(), test_hyperframes_scaffold_lint_validate()
+### Community 510 - "playbook_generator.py"
+Cohesion: 0.19
+Nodes (6): _create_minimal_playbook(), generate_playbook(), list_playbooks(), load_existing_playbook(), _load_playbook_schema(), save_playbook()
 
 ### Community 511 - "SAM Content OS — Kuwaiti Content Director"
 Cohesion: 0.11
 Nodes (17): 1. Understand the topic, 2. Verify facts, 3. Generate and pick the hook, 4. Write the script in Kuwaiti Arabic, 5. Edit plan, 6. Caption, 7. CTA selection, 8. Quality score (+9 more)
 
-### Community 512 - "RunwayVideo"
-Cohesion: 0.15
-Nodes (4): test_default_model_constant_matches_schema(), test_estimate_default_model_matches_schema(), HiggsFieldVideo, RunwayVideo
+### Community 512 - "probe_output"
+Cohesion: 0.03
+Nodes (35): _queue_mocks(), get(), post(), _Response, test_fal_gemini_omni_and_minimax_h3_are_discovered_and_submit(), test_fal_seedance_20_reference_to_video_uses_fal_reference_fields(), test_fal_seedance_25_uses_current_endpoint_and_reference_fields(), test_runway_supports_all_three_current_model_identifiers() (+27 more)
 
-### Community 513 - "KlingTTS"
-Cohesion: 0.04
-Nodes (17): test_execute_accepts_synchronous_create_response(), test_execute_downloads_all_audio_results(), test_tts_payload_and_validation(), test_tts_schema_and_skill_metadata(), BinaryDependencyTests, DummyTool, _inputs(), test_existing_output_is_never_overwritten() (+9 more)
+### Community 513 - "DependencyError"
+Cohesion: 0.07
+Nodes (19): BinaryDependencyTests, DummyTool, test_bg_remove_selects_model_through_rembg_session(), _inputs(), test_cinematic_compose_advertises_lite_as_an_optional_route(), test_existing_output_is_never_overwritten(), test_missing_video_fails_before_runtime_checks(), test_run_emits_mp4_timeline_audiomap_and_openmontage_report() (+11 more)
 
 ### Community 515 - "remotion-best-practices/remotion-markup/transitions.md"
-Cohesion: 0.13
-Nodes (14): Available transition types, Calculating total composition duration, Custom presentation, Duration calculation, Getting the duration of a transition, Mixing transitions and overlays, Overlay example, Overlay props (+6 more)
+Cohesion: 0.08
+Nodes (24): Choose how items share time, Complete example, Editable timeline structure, Give substantial groups their own timelines, Connected compositions, Create the connection, Extract an existing group, Make the component independent of its parent (+16 more)
 
 ### Community 516 - "Commands"
 Cohesion: 0.13
 Nodes (14): Audio only, Commands, Download best quality, Download specific resolution, Download subtitles, Get metadata (no download), List available formats, Output Template Variables (+6 more)
 
-### Community 517 - "build"
-Cohesion: 0.11
-Nodes (12): align_variants(), audition_ok(), _bench_index(), build(), _cat_order(), describe_category(), family_of(), _load_json() (+4 more)
+### Community 517 - "unsplash.py"
+Cohesion: 0.19
+Nodes (6): test_unsplash_helpers_preserve_query_params(), _build_download_url(), _matches_orientation(), _orientation_for_unsplash(), _photo_to_candidate(), UnsplashSource
 
 ### Community 518 - ".claude/skills/real-sound/scripts/audit.py"
-Cohesion: 0.17
-Nodes (11): agent_fields(), audit(), audit_entry(), backup(), decodes_clean(), fetch_match(), main(), say() (+3 more)
+Cohesion: 0.15
+Nodes (12): agent_fields(), audit(), audit_entry(), backup(), decodes_clean(), fetch_match(), ffprobe(), main() (+4 more)
 
 ### Community 519 - "attention_scenes.py"
 Cohesion: 0.06
-Nodes (14): break_into_pieces(), break_into_words(), ContextAnimation, CrossAttention, get_piece_rectangles(), LowRankTransformation, MultiHeadedAttention, QueryMap (+6 more)
+Nodes (14): break_into_pieces(), break_into_words(), ContextAnimation, CrossAttention, get_piece_rectangles(), MultiHeadedAttention, QueryMap, RandomizeMatrixEntries (+6 more)
 
 ### Community 520 - "remotion-best-practices/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx"
-Cohesion: 0.20
-Nodes (11): bearing(), CesiumFlythrough(), CesiumFlythroughProps, clamp(), FlyoverMode, havKm(), lerp(), loadCesium() (+3 more)
+Cohesion: 0.15
+Nodes (14): bearing(), CesiumFlythrough(), setCamera(), settle(), tilesAreLoaded(), CesiumFlythroughProps, clamp(), FlyoverMode (+6 more)
 
 ### Community 521 - "remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx"
-Cohesion: 0.20
-Nodes (11): bearing(), CesiumFlythrough(), CesiumFlythroughProps, clamp(), FlyoverMode, havKm(), lerp(), loadCesium() (+3 more)
+Cohesion: 0.15
+Nodes (14): bearing(), CesiumFlythrough(), setCamera(), settle(), tilesAreLoaded(), CesiumFlythroughProps, clamp(), FlyoverMode (+6 more)
 
 ### Community 522 - "skills/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx"
-Cohesion: 0.20
-Nodes (11): bearing(), CesiumFlythrough(), CesiumFlythroughProps, clamp(), FlyoverMode, havKm(), lerp(), loadCesium() (+3 more)
+Cohesion: 0.15
+Nodes (14): bearing(), CesiumFlythrough(), setCamera(), settle(), tilesAreLoaded(), CesiumFlythroughProps, clamp(), FlyoverMode (+6 more)
 
 ### Community 523 - "skills/remotion-markup/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx"
-Cohesion: 0.20
-Nodes (11): bearing(), CesiumFlythrough(), CesiumFlythroughProps, clamp(), FlyoverMode, havKm(), lerp(), loadCesium() (+3 more)
+Cohesion: 0.15
+Nodes (14): bearing(), CesiumFlythrough(), setCamera(), settle(), tilesAreLoaded(), CesiumFlythroughProps, clamp(), FlyoverMode (+6 more)
 
-### Community 524 - "test_video_stitch_workspaces.py"
-Cohesion: 0.36
-Nodes (5): prepare_job(), stub_probe(), test_failed_encoding_removes_partial_intermediates(), test_overlapping_jobs_keep_their_own_intermediates(), run_command()
+### Community 524 - "_synth"
+Cohesion: 0.15
+Nodes (8): _fine_gain(), _gauss_process(), _group_blend(), _group_centres(), _k_gain2(), _stft(), _synth(), _workers()
 
 ### Community 525 - "Story"
-Cohesion: 0.12
-Nodes (15): 1. The one thing, 2. Three storylines, then one, 3. The hook, 4. Beats, 5. Worlds, 6. Copy and voice, 7. The brand, 8. Tells of a generated film (+7 more)
+Cohesion: 0.11
+Nodes (16): 1. The one thing, 2. Three storylines, then one, 3. The hook, 4. Beats, 5. Worlds, 6. Copy and voice, 7. The brand, 8. Tells of a generated film (+8 more)
 
 ### Community 526 - "Standalone HyperFrames Slideshow Harness"
 Cohesion: 0.12
 Nodes (16): 1. Interim framing — why this exists, 2. The parent wrapper (`index.html` for deliverables, `demo.html` in examples), 3. Playhead-driven scene visibility, 4. Imperative entrances on slide-activate, 5. The scenes bootstrap postMessage, 6. Audio/SFX — built-in mute control via `<hyperframes-slideshow sound>`, 7. Three.js (optional), 8. Foot-gun checklist (+8 more)
 
 ### Community 528 - "earshot/tests/conftest.py"
-Cohesion: 0.12
-Nodes (8): Azure AI Speech — Text-to-Speech, Cost, Limits & tips, Parameters that matter, Setup, Using it in a pipeline, sine(), wav()
+Cohesion: 0.20
+Nodes (3): click(), sine(), wav()
 
 ### Community 529 - "BFL API Integration Guide"
 Cohesion: 0.12
@@ -3495,32 +3546,32 @@ Cohesion: 0.12
 Nodes (16): Gate Reminder (Binding), Prerequisites, Process, Scene Director — Talking Head Pipeline, Step 0: Footage Analysis, Step 10: Submit, Step 1: Watch & Listen — Understand the Content, Step 2: Propose Creative Overlays (+8 more)
 
 ### Community 547 - "RealtimeAudioSession"
-Cohesion: 0.17
-Nodes (4): test_mai_realtime_requires_session_ack_and_raw_pcm(), test_realtime_eleven_mints_secret_and_does_not_persist_it(), RealtimeAudio, RealtimeAudioSession
+Cohesion: 0.18
+Nodes (3): test_mai_realtime_requires_session_ack_and_raw_pcm(), RealtimeAudio, RealtimeAudioSession
 
 ### Community 548 - "test_fit_choice.py"
 Cohesion: 0.18
 Nodes (13): _clap_alts(), _clap_pick(), _bed(), _db(), _row(), _strike(), test_bed_check_drops_a_bed_whose_stripped_fit_loses(), test_bed_check_records_both_scores_and_keeps_the_better() (+5 more)
 
-### Community 549 - "test_openai_image_multi_output.py"
-Cohesion: 0.13
+### Community 549 - "test_google_imagen_gemini_backend.py"
+Cohesion: 0.14
 Nodes (11): _FakeCandidate, _FakeContent, _FakeInline, _FakePart, _FakeResponse, imagen_tool(), generate_content(), test_gemini_cost_estimate_is_per_image() (+3 more)
 
 ### Community 550 - "Text To Speech"
 Cohesion: 0.12
-Nodes (14): Available routes, ffmpeg requirement, Gemini narration, HeyGen word-timestamp shape, Long scripts, Narrating a HyperFrames docs video, Self-contained HeyGen (no CLI) — `scripts/heygen-tts.mjs`, Speed (+6 more)
+Nodes (15): Available routes, ffmpeg requirement, Gemini narration, HeyGen word-timestamp shape, Long scripts, Multilingual (Kokoro voice prefix → language), Narrating a HyperFrames docs video, Self-contained HeyGen (no CLI) — `scripts/heygen-tts.mjs` (+7 more)
 
 ### Community 551 - "Media operations: agent guidance"
 Cohesion: 0.12
 Nodes (15): Cut / trim: keep a slice, Ducking (declare in-composition / bake for export), Exact error-diffusion dither, Generate: images (local first, cloud upsell), Generate: video (`resolve --type video`, HeyGen avatar first), HEVC / H.265 sources, Image-to-video (animate any still into a talking clip), Media operations: agent guidance (+7 more)
 
 ### Community 552 - ".claude/skills/real-sound/scripts/mux.mjs"
-Cohesion: 0.13
-Nodes (12): abr, args, argv, audio, fail(), out, pa, po (+4 more)
+Cohesion: 0.12
+Nodes (13): abr, args, argv, audio, fail(), out, pa, po (+5 more)
 
 ### Community 553 - "remotion-captions/REFERENCE.md"
-Cohesion: 0.13
-Nodes (13): Importing .srt subtitles into Remotion, Prerequisites, Reading an .srt file, Using imported captions, Displaying captions, Generating captions, Importing captions, Post-creation (+5 more)
+Cohesion: 0.07
+Nodes (24): Adding the Basic Captions element, Displaying captions alongside video content, Displaying captions in Remotion, Prerequisites, White-space preservation, Importing .srt subtitles into Remotion, Prerequisites, Reading an .srt file (+16 more)
 
 ### Community 554 - "remotion-best-practices/remotion-maps/techniques/mapbox/TECHNIQUE.md"
 Cohesion: 0.12
@@ -3546,6 +3597,10 @@ Nodes (14): Moving Map Render Stability, Plate sizing and sharpness, Required pa
 Cohesion: 0.12
 Nodes (14): Moving Map Render Stability, Plate sizing and sharpness, Required pattern: fixed map plate, Symptom and cause, Verification, Animated flight route example, Basic map example, Camera guidance (+6 more)
 
+### Community 560 - "Lib"
+Cohesion: 0.21
+Nodes (7): auto_curve(), db2a(), Lib, resample_pitch(), varispeed(), build_layers(), bus_curve()
+
 ### Community 561 - "Lottie Animation Principles"
 Cohesion: 0.12
 Nodes (15): 10. Exaggeration, 11. Solid Drawing, 12. Appeal, 1. Squash and Stretch, 2. Anticipation, 3. Staging, 4. Straight Ahead / Pose to Pose, 5. Follow Through and Overlapping Action (+7 more)
@@ -3555,8 +3610,8 @@ Cohesion: 0.12
 Nodes (16): Color Palette, Content, Implementation Order, Narration Notes, Narrative Arc, Open Questions / Decisions Needed, Overview, Recurring Visual Motifs (+8 more)
 
 ### Community 563 - "Animations in Manim"
-Cohesion: 0.13
-Nodes (14): Animation Parameters, Animation vs Instant Changes, Animations in Manim, Common Animation Classes, Creation Animations, Movement Animations, Playing Multiple Animations, rate_func (+6 more)
+Cohesion: 0.12
+Nodes (15): Animation Parameters, Animation vs Instant Changes, Animations in Manim, Best Practices, Common Animation Classes, Creation Animations, Movement Animations, Playing Multiple Animations (+7 more)
 
 ### Community 564 - "Camera Control"
 Cohesion: 0.12
@@ -3627,36 +3682,36 @@ Cohesion: 0.12
 Nodes (15): 1. Extract The Thematic Question, 2. Fix The Tone, 3. Pick A Duration And A Shape, 4. Note Music Intent (MANDATORY), 5. Note End-Tag Intent (MANDATORY), 6. Note Narration Intent (OPTIONAL), 7. Record The Brief, 8. Quality Gate (+7 more)
 
 ### Community 581 - "CogVideoVideo"
-Cohesion: 0.14
-Nodes (5): test_2b_variant_is_t2v_only(), test_execute_allows_i2v_for_5b_variant(), test_execute_rejects_i2v_for_2b_variant(), test_is_operation_available_reflects_default_variant(), CogVideoVideo
+Cohesion: 0.10
+Nodes (7): test_2b_variant_is_t2v_only(), test_execute_allows_i2v_for_5b_variant(), test_execute_rejects_i2v_for_2b_variant(), test_is_operation_available_reflects_default_variant(), CogVideoVideo, HunyuanVideo, estimate_local_runtime()
 
-### Community 582 - "Python and MCP"
-Cohesion: 0.13
-Nodes (14): 0.3.0 - 2026-10-19, Added, Changed, Python and MCP, kit_render(), over_bed(), place(), space_run() (+6 more)
+### Community 582 - "level"
+Cohesion: 0.33
+Nodes (5): 0.3.0 - 2026-10-19, Changed, Fixed (review before release), level(), num()
 
 ### Community 583 - "test_runtime_presentation_contract.py"
 Cohesion: 0.18
 Nodes (7): _load_manifest(), _load_skill(), _planning_stages(), test_agent_guide_carries_hard_rule(), test_compose_stage_references_runtime_routing(), test_planning_skill_mentions_runtime_contract(), test_reviewer_has_critical_finding_for_single_option_runtime()
 
 ### Community 584 - "earshot/skills/real-sound/scripts/mux.mjs"
-Cohesion: 0.13
-Nodes (12): abr, args, argv, audio, fail(), out, pa, po (+4 more)
+Cohesion: 0.12
+Nodes (13): abr, args, argv, audio, fail(), out, pa, po (+5 more)
 
 ### Community 585 - "verify_scene_pacing.py"
 Cohesion: 0.33
 Nodes (4): assert_alignment(), Landmark, step_duration(), trace()
 
-### Community 586 - "threshold"
-Cohesion: 0.13
-Nodes (14): threshold(), guardrails, AdaptiveDetector, Algorithm Selection, Applying to OpenMontage, Component Weights (Advanced), Content-Type Presets, ContentDetector (Default, Start Here) (+6 more)
+### Community 586 - "Scene Detection Usage for OpenMontage"
+Cohesion: 0.15
+Nodes (12): AdaptiveDetector, Algorithm Selection, Applying to OpenMontage, Component Weights (Advanced), Content-Type Presets, ContentDetector (Default, Start Here), Post-Processing Detected Scenes, Quick Reference Card (+4 more)
 
-### Community 587 - "AtlasImage"
-Cohesion: 0.12
-Nodes (8): test_exact_atlas_model_pins_image_selector_candidate(), TestImageRoutes, completed(), FakeResponse, TestAtlasImageExecute, TestAtlasVideoExecute, TestErrorHandling, AtlasImage
+### Community 587 - ".execute"
+Cohesion: 0.18
+Nodes (5): completed(), FakeResponse, TestAtlasImageExecute, TestAtlasVideoExecute, TestReferenceToVideo
 
-### Community 588 - "Placeholder material"
-Cohesion: 0.25
-Nodes (8): Accent, Checklist, Depth without colour, Gradients that stay, Placeholder material, Reading each kind in black and white, The one rule, The ramp
+### Community 588 - "transcribe.mjs"
+Cohesion: 0.23
+Nodes (10): resolveNpxCliPath(), resolveNpxInvocation(), mergeTokensToWords(), atomicWrite(), inputPath, outPath, report(), runCli() (+2 more)
 
 ### Community 589 - "test_corpus_diversify_scale.py"
 Cohesion: 0.33
@@ -3726,10 +3781,6 @@ Nodes (3): RadialWaveDemo, WaveInterferencePattern, WavePropagation3D
 Cohesion: 0.17
 Nodes (3): AnimatedDistributionBars, get_paragraph(), TokenProbabilityDistribution
 
-### Community 606 - "token_sampling.py"
-Cohesion: 0.16
-Nodes (3): TemperatureSampling, TokenSamplingAnimation, highlight_randomly()
-
 ### Community 607 - "weight_matrix_product.py"
 Cohesion: 0.19
 Nodes (4): NumericEmbedding, value_to_color(), WeightMatrix, WeightMatrixProduct
@@ -3743,8 +3794,8 @@ Cohesion: 0.13
 Nodes (15): 7.10 Hoist RegExp Creation, 7.11 Use flatMap to Map and Filter in One Pass, 7.12 Use Loop for Min/Max Instead of Sort, 7.13 Use Set/Map for O(1) Lookups, 7.14 Use toSorted() Instead of sort() for Immutability, 7.1 Avoid Layout Thrashing, 7.2 Build Index Maps for Repeated Lookups, 7.3 Cache Property Access in Loops (+7 more)
 
 ### Community 610 - "moment_test.py"
-Cohesion: 0.19
-Nodes (10): build_moment(), candidates_for(), cmd_build(), current_cues(), _ir(), kpower(), loud150(), lufs_of() (+2 more)
+Cohesion: 0.18
+Nodes (11): build_moment(), candidates_for(), cmd_build(), current_cues(), _ir(), kpower(), loud150(), lufs_of() (+3 more)
 
 ### Community 611 - "Visual Style"
 Cohesion: 0.13
@@ -3790,9 +3841,9 @@ Nodes (14): AI-specific tips, AI TTS (ElevenLabs) Mixing, Applying to OpenMontag
 Cohesion: 0.13
 Nodes (14): Anti-Subjective Rule, Applying to OpenMontage, Camera Intent Per Beat, Guided Discovery (3Blue1Brown Method), Hook Types, Mayer's Multimedia Learning Principles (Applied), Misconception-First Approach (Research-Backed), Pacing Rules (+6 more)
 
-### Community 622 - "duration"
-Cohesion: 0.06
-Nodes (30): Query one-liners (jq, node fallback if jq is absent), timeline, 1. Install the component, 2. Read the snippet, 3. Wire into your composition, 4. Lint and preview, 5. Customize, Scenario (+22 more)
+### Community 622 - "Steps"
+Cohesion: 0.22
+Nodes (8): 1. Install the component, 2. Read the snippet, 3. Wire into your composition, 4. Lint and preview, 5. Customize, Scenario, Steps, Worked Example: Adding a Component
 
 ### Community 623 - "Process"
 Cohesion: 0.13
@@ -3802,7 +3853,7 @@ Nodes (14): 1. Absorb the Proposal, 2. Write in Animation Beats, 3. Keep On-Scre
 Cohesion: 0.13
 Nodes (14): After ASSETS stage:, After COMPOSE stage:, After EDIT stage:, After IDEA stage:, After SCENE_PLAN stage:, After SCRIPT stage:, Common Pitfalls, Cumulative State (+6 more)
 
-### Community 625 - "Process"
+### Community 625 - "render_report"
 Cohesion: 0.06
 Nodes (31): render_report(), Stage Agents, Canonical Artifacts (11 types, all JSON-schema validated), Architecture: Instruction-Driven (Agent-First), Available Pipelines, Identity, Key Files, Key Patterns (+23 more)
 
@@ -3842,9 +3893,9 @@ Nodes (14): Moving Map Render Stability, Plate sizing and sharpness, Required pa
 Cohesion: 0.18
 Nodes (11): `<AbsoluteFill>` → positioned div, `<Composition>` → root `#stage`, Crossfading scene boundaries, `<Freeze>`, `<Loop>`, Multiple parallel tracks, Nested `<Sequence>` flattens, `<Sequence>` → sub-composition host (+3 more)
 
-### Community 636 - "test_new_video_model_support.py"
-Cohesion: 0.21
-Nodes (12): _queue_mocks(), get(), post(), _Response, test_fal_seedance_20_reference_to_video_uses_fal_reference_fields(), test_fal_seedance_25_uses_current_endpoint_and_reference_fields(), test_runway_supports_all_three_current_model_identifiers(), get() (+4 more)
+### Community 636 - "Workflow"
+Cohesion: 0.14
+Nodes (13): 1. What is already in the sound, 2. Find the moments (from the best source to the worst), 3. Editing the cue sheet without an editor, 4. Choosing sounds for the main moments: look, do not guess, 5. Build, 6. The self-critique loop (required before showing the result), 7. Deliver, Quick path (+5 more)
 
 ### Community 637 - "SFX index (`assets/sfx/`)"
 Cohesion: 0.14
@@ -3854,13 +3905,13 @@ Nodes (13): Bells, chimes & gongs, Calm, made in code with earshot (`earshot_cal
 Cohesion: 0.14
 Nodes (13): Camera on the beat — the domino film's tree (8–12 s), Carry — the three cuts of Pocket Weather Club, Cut 1 — the card field (rejected: 「PPT 式一个一个展示」), Cut 2 — full-frame footage, hard cuts (rejected: 「也没有节奏变化 依然是 ppt」), Cut 3 — the reference's structure (accepted), Rhythm and carry — what the first two films taught, Rhythm — the three cuts of motion-web, The numbers (+5 more)
 
-### Community 639 - "argparse"
-Cohesion: 0.03
-Nodes (43): analyse(), main(), render(), render_box(), visible_window(), compute_band_edges(), compute_fft_bands(), decode_audio() (+35 more)
+### Community 639 - "lint_source.py"
+Cohesion: 0.13
+Nodes (7): _find_matching_paren(), Finding, lint_file(), main(), _regex_matcher(), Rule, _use_effect_with_deps()
 
 ### Community 640 - "._process_candidate"
-Cohesion: 0.22
-Nodes (4): _extract_video_thumbs(), _guess_ext(), _safe_child_path(), _save_as_jpeg()
+Cohesion: 0.25
+Nodes (3): _extract_video_thumbs(), _guess_ext(), _save_as_jpeg()
 
 ### Community 641 - "Outbound Calls"
 Cohesion: 0.14
@@ -3869,6 +3920,10 @@ Nodes (14): Agent Settings, Basic Usage, Complete Example, Configuration Overrid
 ### Community 642 - "flux-best-practices/SKILL.md"
 Cohesion: 0.15
 Nodes (9): Critical Rules, Example Prompt, FLUX Best Practices, Model Selection, Prompt Structure Formula, Quick Reference, Related, Rules Reference (+1 more)
+
+### Community 643 - "heygen/SKILL.md"
+Cohesion: 0.12
+Nodes (10): Full Example: Brief to Production Prompt, Input Brief, Output Prompt, Premium Report, Product Comparison, Ready-to-Use Templates, Social Ad (30 seconds), Strategy Presentation (+2 more)
 
 ### Community 644 - "manim-composer/SKILL.md"
 Cohesion: 0.14
@@ -3898,17 +3953,17 @@ Nodes (3): MLPBlockDiagram, MLPForwardPass, value_to_color()
 Cohesion: 0.19
 Nodes (5): break_into_pieces(), break_into_words(), get_piece_rectangles(), random_bright_color(), TokenizationDemo
 
-### Community 651 - "Scene Thinking Process (3b1b Style)"
-Cohesion: 0.14
-Nodes (13): 1. Identify the Core Concept, 2. Visual Design Decisions, 3. Technical Implementation, Creating a Self-Contained Physics Component, Dynamic Velocity/Force Vectors, Key Patterns Demonstrated, Pattern: Pausable Physics, Pattern: TracedPath for Graphs (+5 more)
+### Community 651 - "ParametricCurve"
+Cohesion: 0.11
+Nodes (14): ParametricCurve, 1. Identify the Core Concept, 2. Visual Design Decisions, 3. Technical Implementation, Creating a Self-Contained Physics Component, Dynamic Velocity/Force Vectors, Key Patterns Demonstrated, Pattern: Pausable Physics (+6 more)
 
 ### Community 652 - "ManimGL LaTeX (Tex Class)"
 Cohesion: 0.14
 Nodes (13): Aligned Equations, Backstroke for Readability, Color Mapping with t2c, Common LaTeX Symbols, Debugging LaTeX, Font Size, Isolating Substrings, ManimGL LaTeX (Tex Class) (+5 more)
 
-### Community 653 - "subtitles.md"
-Cohesion: 0.16
-Nodes (10): Importing .srt subtitles into Remotion, Prerequisites, Reading an .srt file, Using imported captions, Displaying captions, Generating captions, Importing captions, Prerequisites (+2 more)
+### Community 653 - "Displaying captions in Remotion"
+Cohesion: 0.09
+Nodes (19): Creating pages, Display captions alongside video content, Displaying captions in Remotion, Fetching captions, Prerequisites, Rendering with Sequences, Separate component for captions, White-space preservation (+11 more)
 
 ### Community 654 - "rules/transitions.md"
 Cohesion: 0.14
@@ -3921,6 +3976,10 @@ Nodes (13): Audio Requirements, Commit Message, Configuration, Direct WebSocket 
 ### Community 656 - "React Best Practices"
 Cohesion: 0.14
 Nodes (14): 2.1 Avoid Barrel File Imports, 2.2 Conditional Module Loading, 2.3 Defer Non-Critical Third-Party Libraries, 2.4 Dynamic Imports for Heavy Components, 2.5 Preload Based on User Intent, 2. Bundle Size Optimization, 8.1 Initialize App Once, Not Per Mount, 8.2 Store Event Handlers in Refs (+6 more)
+
+### Community 657 - "pexels.py"
+Cohesion: 0.21
+Nodes (3): PexelsSource, _pick_video_rendition(), _slug_tags_from_url()
 
 ### Community 658 - "properties"
 Cohesion: 0.14
@@ -3979,16 +4038,20 @@ Cohesion: 0.14
 Nodes (14): font, weight, font, size_multiplier, weight, typography, code, scale_system (+6 more)
 
 ### Community 673 - "test_fit_gesture.py"
-Cohesion: 0.22
-Nodes (12): _balance_db(), _band(), _band_db(), _struck(), test_air_only_and_tone_floor(), test_gesture_fit_splits_tones_and_air(), test_modal_tones_and_gain_tones(), test_render_determinism_fresh_air_and_json() (+4 more)
+Cohesion: 0.20
+Nodes (14): _balance_db(), _band(), _band_db(), _struck(), test_air_only_and_tone_floor(), test_gesture_fit_splits_tones_and_air(), test_modal_tones_and_gain_tones(), test_render_determinism_fresh_air_and_json() (+6 more)
 
 ### Community 674 - "ScreenRecorder"
 Cohesion: 0.20
 Nodes (3): _detect_audio_device_mac(), _detect_audio_device_windows(), ScreenRecorder
 
 ### Community 675 - "الأسلوب الديني لأيمن — Ayman's religious reel style (aymen.1303)"
-Cohesion: 0.11
-Nodes (17): 0. باختصار — In one minute, 10. افعل / لا تفعل — Do's and don'ts (from Ayman's feedback and the 001→002 fixes), 11. النشر — Publishing (caption for TikTok + IG Reels), 12. قائمة الفحص — QA checklist (before every render/push), 14. غير موجود / غير مؤكد — Not found / not confirmed, 15. ما نأخذه من دليل @aymen.ai.lab — Lessons from the Instagram session (`docs/montage-playbook.md`), 1. الهوية — Identity, 2. الأسلوب البصري — Visual style (BASE layer, always) (+9 more)
+Cohesion: 0.10
+Nodes (19): 0. باختصار — In one minute, 10. افعل / لا تفعل — Do's and don'ts (from Ayman's feedback and the 001→002 fixes), 11. النشر — Publishing (caption for TikTok + IG Reels), 12. قائمة الفحص — QA checklist (before every render/push), 13. خريطة الملفات — File map, 14. غير موجود / غير مؤكد — Not found / not confirmed, 15. ما نأخذه من دليل @aymen.ai.lab — Lessons from the Instagram session (`docs/montage-playbook.md`), 16. الأسلوب ٢ — Style v2 (2026-10-29): hand-inked, acted, finished (+11 more)
+
+### Community 676 - "earshot fit: translate a recording into code"
+Cohesion: 0.14
+Nodes (12): Commands, earshot fit: translate a recording into code, Licence, Limits (honest), Measured quality, Morph examples, Takes: a fit rendered for use (0.3), The mini blind test (+4 more)
 
 ### Community 677 - "compilerOptions"
 Cohesion: 0.14
@@ -4003,12 +4066,12 @@ Cohesion: 0.15
 Nodes (12): Calibration, Checklist, Component quality bar, Duplicates, which one survives, Fatal, cut the item, Fixable, keep and repair, How an audit runs, Mechanical first pass (+4 more)
 
 ### Community 680 - "eval.mjs"
-Cohesion: 0.19
-Nodes (12): countAssetFiles(), escapeHtml(), evalBlock(), generateReport(), outPath, REPO_ROOT, report, RESOLVE_SCRIPT (+4 more)
+Cohesion: 0.18
+Nodes (13): countAssetFiles(), walk(), escapeHtml(), evalBlock(), generateReport(), outPath, REPO_ROOT, report (+5 more)
 
 ### Community 681 - "Product demos without a screen recording — rebuild the UI, narrate it, cut it in any language"
-Cohesion: 0.15
-Nodes (12): 1 · Reference takes: the smallest ask, 2 · Build the replica, 3 · Show it so it reads, 4 · Narration, 5 · Languages: one composition, many cuts, 6 · Ending on the brand's own clip, 7 · Things that bit, 8 · What is *not* in this method — decide it fresh every film (+4 more)
+Cohesion: 0.17
+Nodes (11): 1 · Reference takes: the smallest ask, 2 · Build the replica, 3 · Show it so it reads, 4 · Narration, 5 · Languages: one composition, many cuts, 6 · Ending on the brand's own clip, 7 · Things that bit, 8 · What is *not* in this method — decide it fresh every film (+3 more)
 
 ### Community 682 - "remotion-create/SKILL.md"
 Cohesion: 0.15
@@ -4026,9 +4089,9 @@ Nodes (12): compilerOptions, esModuleInterop, forceConsistentCasingInFileNames, 
 Cohesion: 0.15
 Nodes (12): compilerOptions, esModuleInterop, forceConsistentCasingInFileNames, isolatedModules, jsx, module, moduleResolution, resolveJsonModule (+4 more)
 
-### Community 686 - "Remotion → HyperFrames API Map"
-Cohesion: 0.17
-Nodes (12): Composition root, Distributed rendering, Lottie, Media, Parameters, React patterns, Reading this table, Remotion → HyperFrames API Map (+4 more)
+### Community 686 - "Launch-film sound: the playbook for coding agents"
+Cohesion: 0.14
+Nodes (13): 10. Real recordings, not synthesis, 1. Music leads the edit, 2. Loudness and peaks for web delivery, 3. The arc: open strong, hold the body, land the ending, 4. Picture and sound: what the references actually sync, 5. UI foley (clicks, typing, notifications), 6. Logo sting and endings, 8. Density and restraint (+5 more)
 
 ### Community 687 - "Avatar Video"
 Cohesion: 0.15
@@ -4043,8 +4106,8 @@ Cohesion: 0.15
 Nodes (12): Example 1: Explaining the Dot Product, Example 2: Introduction to Fourier Series, Example 3: Matrix as Linear Transformation, Scene 1: Grid Transformation, Scene 1: The Hook, Scene 1: The Question, Scene 2: Basis Vectors Determine Everything, Scene 2: Building Blocks (+4 more)
 
 ### Community 690 - "Operations Reference"
-Cohesion: 0.14
-Nodes (13): compress, concat, convert, CRF-based (simple, recommended), extract-audio, GIF conversion (high quality, two-pass palette), info, Operations Reference (+5 more)
+Cohesion: 0.13
+Nodes (14): compress, concat, convert, CRF-based (simple, recommended), extract-audio, GIF conversion (high quality, two-pass palette), info, Operations Reference (+6 more)
 
 ### Community 691 - "bloch_sphere_3d.py"
 Cohesion: 0.18
@@ -4058,9 +4121,9 @@ Nodes (10): Background Rectangle, CameraFrame, CameraFrame Methods (from officia
 Cohesion: 0.15
 Nodes (11): Best Practices, checkpoint_paste(), Debugging Tips, Exit and Continue, Interactive Shell Commands, ManimGL Interactive Development, Quick Iteration Pattern, Recording Mode (+3 more)
 
-### Community 695 - "ManimGL Mobjects"
-Cohesion: 0.15
-Nodes (12): Common Methods, Creating Mobjects, Generating Targets, Group vs VGroup, ManimGL Mobjects, Mobject Hierarchy, Positioning, Saving and Restoring State (+4 more)
+### Community 695 - "manimgl-best-practices/SKILL.md"
+Cohesion: 0.06
+Nodes (25): Common Methods, Creating Mobjects, Generating Targets, Group vs VGroup, ManimGL Mobjects, Mobject Hierarchy, Positioning, Saving and Restoring State (+17 more)
 
 ### Community 696 - "Quick Reference"
 Cohesion: 0.15
@@ -4111,8 +4174,8 @@ Cohesion: 0.15
 Nodes (12): 1. Write For Speech, Not For Slides, 2. Break Into Scene-Safe Chunks, 3. Keep On-Screen Text Light, 4. Use Metadata For Delivery Notes, 5. Quality Gate, Common Pitfalls, Gate Reminder (Binding), Mid-Production Fact Verification (+4 more)
 
 ### Community 708 - "one-dot-15s — the concept film"
-Cohesion: 0.29
-Nodes (6): Beat sheet, Camera, Numbers (the accepted cut), one-dot-15s — the concept film, Sound, Versions
+Cohesion: 0.18
+Nodes (12): Beat sheet, Camera, Numbers (the accepted cut), one-dot-15s — the concept film, Sound, Versions, What the film added to the skill, lattice() (+4 more)
 
 ### Community 709 - "Process"
 Cohesion: 0.15
@@ -4130,13 +4193,9 @@ Nodes (12): 1. Build A Beat Map First, 2. Use Dialogue Sparingly, 3. Keep Title 
 Cohesion: 0.15
 Nodes (12): 1. Choose The Right Frame For Each Clip, 2. Plan First-Second Composition, 3. Standardize The Batch, 4. Store Reframe Detail In Metadata, 5. Use Scenes To Represent Deliverables, 6. Quality Gate, Common Pitfalls, Gate Reminder (Binding) (+4 more)
 
-### Community 713 - "test_google_vertex_backends.py"
-Cohesion: 0.16
-Nodes (7): _Models, test_blank_google_location_uses_documented_default(), test_google_music_requests_the_global_vertex_location(), test_veo_accepts_vertex_and_requires_inline_bytes(), _VertexClient, _VideoAsset, resolve_google_location()
-
 ### Community 714 - "Process"
-Cohesion: 0.15
-Nodes (12): Common Pitfalls, Edit Director — Explainer Pipeline, Prerequisites, Process, Step 1: Map Assets to Timeline, Step 2: Define Cuts, Step 3: Configure Subtitles, Step 4: Configure Audio Layers (+4 more)
+Cohesion: 0.14
+Nodes (13): Common Pitfalls, Edit Director — Explainer Pipeline, Prerequisites, Process, Step 1: Map Assets to Timeline, Step 2: Define Cuts, Step 3: Configure Subtitles, Step 4: Configure Audio Layers (+5 more)
 
 ### Community 715 - "Idea Director - Hybrid Pipeline"
 Cohesion: 0.15
@@ -4182,21 +4241,29 @@ Nodes (13): font, line_height, weight, font, weight, font, size_multiplier, weig
 Cohesion: 0.29
 Nodes (6): Context, Critic lens: masking and density (can every sound be heard; is the effect layer dense or repetitive?), Measure, Return (JSON only), Test your fixes, Typical fixes
 
-### Community 729 - "test_music_gen_force_instrumental.py"
-Cohesion: 0.19
-Nodes (6): _FakeResponse, _install_fake_requests(), fake_post(), test_explicit_vocal_opt_out_is_respected(), test_force_instrumental_is_sent_true_by_default(), test_schema_defaults_force_instrumental_to_true()
+### Community 726 - "ChangeHub"
+Cohesion: 0.23
+Nodes (6): ChangeHub, library_events(), stream(), project_events(), stream(), _sse()
 
-### Community 731 - "GrokVideo"
-Cohesion: 0.24
-Nodes (6): test_grok_video_has_quality_score(), test_quality_score_surfaces_in_tool_info(), test_grok_lite_and_pinned_frame_validation(), _file_to_data_uri(), GrokVideo, _normalize_media_ref()
+### Community 729 - "MusicGen"
+Cohesion: 0.15
+Nodes (8): TestMusicGen, _FakeResponse, _install_fake_requests(), fake_post(), test_explicit_vocal_opt_out_is_respected(), test_force_instrumental_is_sent_true_by_default(), test_schema_defaults_force_instrumental_to_true(), MusicGen
+
+### Community 731 - "test_provider_oct23.py"
+Cohesion: 0.04
+Nodes (49): TestElevenLabsTTS, _alignment(), _json_response(), test_default_path_is_unchanged(), test_missing_alignment_fails_loudly(), test_with_timestamps_calls_endpoint_and_returns_words(), test_with_timestamps_is_part_of_idempotency_key(), test_with_timestamps_pcm_output_is_wrapped_as_wav() (+41 more)
 
 ### Community 732 - "Capsule — Frame (video / frame layer)"
 Cohesion: 0.08
-Nodes (23): 1 · Cover (identity · move: title pill + display · centered), 2 · Pillar Cards (catalog · move: 3-up grid · left — the dense frame), 3 · Stat Grid (data · move: stat pills · centered head), 4 · Pull Quote (quote · move: highlight pill · left), 5 · Orbit (concept · move: gravitational pills · centered), 6 · Closing Plate (closer · move: title pill + display · centered), Approved Entities, Capsule — Frame (video / frame layer) (+15 more)
+Nodes (24): 1 · Cover (identity · move: title pill + display · centered), 2 · Pillar Cards (catalog · move: 3-up grid · left — the dense frame), 3 · Stat Grid (data · move: stat pills · centered head), 4 · Pull Quote (quote · move: highlight pill · left), 5 · Orbit (concept · move: gravitational pills · centered), 6 · Closing Plate (closer · move: title pill + display · centered), Approved Entities, Aspect-Ratio Behavior (+16 more)
 
 ### Community 733 - "locate.mjs"
 Cohesion: 0.18
 Nodes (5): [cmd, ...rest], font(), gridFilters(), opt, pos
+
+### Community 734 - "bandwidths"
+Cohesion: 0.21
+Nodes (8): analyse(), _band_nfft(), bandwidths(), n_frames(), _ridge_remove(), _wband(), weights(), test_bands_partition_and_widths()
 
 ### Community 735 - "Files"
 Cohesion: 0.12
@@ -4219,7 +4286,7 @@ Cohesion: 0.21
 Nodes (5): OpenMontage, OpenMontage - Codex Agent Instructions, OpenMontage - Copilot Agent Instructions, OpenMontage - Cursor Agent Instructions, OpenMontage
 
 ### Community 742 - "Rate Limiting"
-Cohesion: 0.17
+Cohesion: 0.15
 Nodes (12): 1. Client-Side Tracking, 2. Retry with Exponential Backoff, 3. Queue-Based Architecture, 4. Async with Semaphore, Best Practices, Current Limits, Handling Strategies, HTTP 429 Response (+4 more)
 
 ### Community 743 - "JSON Structured Prompting"
@@ -4237,10 +4304,6 @@ Nodes (11): Best Practices, Chained Transformations, MoveToTarget, Path Arc Tran
 ### Community 746 - "ig-dm"
 Cohesion: 0.20
 Nodes (9): Before writing, get the specifics, Follow-ups, ig-dm, Never, Output, The collab pitch, The first message to someone warm, The keyword delivery (+1 more)
-
-### Community 747 - "LinearSystemPhasePortrait"
-Cohesion: 0.18
-Nodes (3): EigenvectorFlowField, LinearSystemPhasePortrait, func()
 
 ### Community 748 - "exponential_derivative.py"
 Cohesion: 0.20
@@ -4319,8 +4382,8 @@ Cohesion: 0.17
 Nodes (11): 1. Lead With The Strongest Clip, 2. Tailor Copy By Platform, 3. Package The Batch Cleanly, 4. Preserve Batch Truth, 5. Quality Gate, Common Pitfalls, Gate Reminder (Binding), Prerequisites (+3 more)
 
 ### Community 767 - "Process"
-Cohesion: 0.17
-Nodes (12): Process, Quality/Cost Tradeoff Matrix, Step 0: Check for Reference Video Context, Step 1: Absorb the Research, Step 2: Run Preflight, Step 2c: Mood Board (Before Concepts), Step 4: Progressive Reveal and Concept Selection, Step 5: Build the Production Plan (+4 more)
+Cohesion: 0.06
+Nodes (30): 3a: Title and Hook, 3b: Narrative Structure, 3c: Visual Identity — Design It, Don't Pick It, 3d: Duration and Platform, 3e: When to Break the Patterns, 3f: Concept Diversity Gate, 3g: Playbook Violation Budget, 3h: Voice Selection (+22 more)
 
 ### Community 768 - "Process"
 Cohesion: 0.17
@@ -4362,6 +4425,10 @@ Nodes (11): Gate Reminder (Binding), Idea Director — Talking Head Pipeline, Pr
 Cohesion: 0.17
 Nodes (11): Gate Reminder (Binding), Prerequisites, Process, Publish Director — Talking Head Pipeline, Step 1: Generate Metadata, Step 2: Thumbnail Concept, Step 3: Package Export, Step 4: Build Publish Log (+3 more)
 
+### Community 778 - "Workflow"
+Cohesion: 0.17
+Nodes (11): 1. Load the browser tools in ONE call, 2. Write the prompt (in English, even if the user wrote in Arabic), 3. Open the provider, 4. Send the prompt, 5. Wait for the image, 6. Download, 7. Use it and clean up, Free Image Gen (+3 more)
+
 ### Community 780 - "test_stage_remotion_media.py"
 Cohesion: 0.26
 Nodes (8): media_file(), _stage(), test_background_image_is_staged(), test_background_video_is_staged(), test_missing_local_file_pass_through(), test_non_media_keys_are_left_alone(), test_remote_urls_pass_through(), test_same_source_staged_once_across_keys()
@@ -4373,10 +4440,6 @@ Nodes (10): analyze(), clean(), db(), decode(), describe(), frame_rms(), key_est
 ### Community 783 - "GrokImage"
 Cohesion: 0.30
 Nodes (3): _file_to_data_uri(), GrokImage, _normalize_image_input()
-
-### Community 784 - "Lottie translation: @remotion/lottie → HF lottie adapter"
-Cohesion: 0.22
-Nodes (8): After Effects → Lottie limitations, Asset handling, Loop behavior, Lottie source isn't actually translation-blocking, Lottie translation: @remotion/lottie → HF lottie adapter, Multiple Lottie animations, Pattern, Performance note
 
 ### Community 785 - "Sound design rules: launch videos and code-made films"
 Cohesion: 0.17
@@ -4391,8 +4454,8 @@ Cohesion: 0.18
 Nodes (10): Background Removal, Canonical 3-layer template (plate + content + cutout), Compositing patterns — pick the right one, Device (`--device`), Layer separation (`--background-output`), Output Format, Quality (`--quality`), Text-behind-subject pattern (two non-obvious rules) (+2 more)
 
 ### Community 788 - "Process"
-Cohesion: 0.15
-Nodes (12): 1. Transcribe The Full Source, 3. Apply The Standalone Test, 4. Select The Final Batch, 5. Use Metadata For Ranking Truth, 6. Quality Gate, Common Pitfalls, Gate Reminder (Binding), Mid-Production Fact Verification (+4 more)
+Cohesion: 0.14
+Nodes (13): 1. Transcribe The Full Source, 2. Score Candidate Moments, 3. Apply The Standalone Test, 4. Select The Final Batch, 5. Use Metadata For Ranking Truth, 6. Quality Gate, Common Pitfalls, Gate Reminder (Binding) (+5 more)
 
 ### Community 789 - "Pro editing style & pacing (AG Anime house style)"
 Cohesion: 0.18
@@ -4414,17 +4477,17 @@ Nodes (9): Async calculateMetadata (NOT translatable), Boolean props, Default pr
 Cohesion: 0.24
 Nodes (10): analyze(), clean(), db(), decode(), describe(), frame_rms(), key_estimate(), main() (+2 more)
 
-### Community 794 - "Timing translation: interpolate, spring, easing"
-Cohesion: 0.22
-Nodes (9): Conversion: frames → seconds, Custom count-up / number tweens, interpolate driving non-numeric properties, interpolate — linear, interpolate — multi-segment, interpolate with custom easing, spring → GSAP back.out, Stagger via per-instance prop (+1 more)
+### Community 794 - "earshot: ears for an agent"
+Cohesion: 0.17
+Nodes (11): earshot: ears for an agent, Limits (say these plainly when they matter), Loop 1: choose an asset, Loop 2: review a mix or a film, Loop 3: A/B a change, Loop 4: make a sound in code (earshot forge), Loop 5: make a film's sound kit (earshot sfx / earshot kit), Optional: a second opinion in words (audio LLM) (+3 more)
 
 ### Community 795 - "Eval: how to validate a translation end-to-end"
 Cohesion: 0.20
-Nodes (11): CI integration, Critical: encoder config, Eval: how to validate a translation end-to-end, Per-fixture flow, Reading `diff/summary.json`, The three scripts, Threshold rule of thumb, Validated tier thresholds (+3 more)
+Nodes (10): CI integration, Critical: encoder config, Eval: how to validate a translation end-to-end, Per-fixture flow, Reading `diff/summary.json`, The three scripts, Threshold rule of thumb, Validated tier thresholds (+2 more)
 
 ### Community 796 - "Patterns that work with caveats"
-Cohesion: 0.18
-Nodes (10): Code-split components (`React.lazy`), Custom `presentation` in `<TransitionSeries>`, `<Loop>` with stateful children, Patterns that work with caveats, React patterns the skill refuses, Remotion's `<Img>` with crossOrigin, Reporting gaps to the user, Translation limitations (+2 more)
+Cohesion: 0.17
+Nodes (11): Code-split components (`React.lazy`), Custom `presentation` in `<TransitionSeries>`, `<Loop>` with stateful children, Patterns that always work, Patterns that work with caveats, React patterns the skill refuses, Remotion's `<Img>` with crossOrigin, Reporting gaps to the user (+3 more)
 
 ### Community 797 - "eigenvalue_equations.py"
 Cohesion: 0.20
@@ -4450,10 +4513,6 @@ Nodes (10): 1. Core Principles (core), 2. Model Selection (model, flux2, flux1),
 Cohesion: 0.18
 Nodes (11): 80s Film, Anime/Manga, Artistic Styles, Digital Art, Film Photography, Modern Digital, Oil Painting, Photorealistic (+3 more)
 
-### Community 803 - "gradient_descent_basic.py"
-Cohesion: 0.20
-Nodes (3): GradientDescent3D, GradientDescentBasic, loss_func()
-
 ### Community 804 - "Workflow"
 Cohesion: 0.17
 Nodes (11): 0. Report progress honestly, 1. Words first: sam-content-os, 2. Audio from Ayman's video, 3. Identify the passage → exact text, 4. Word timing → pages JSON, 5. Mix + master, 6b. Reads sheet first (style v2), 7. QA (+3 more)
@@ -4463,8 +4522,8 @@ Cohesion: 0.18
 Nodes (10): Adding vs Playing, Class Attributes, Interactive Mode, InteractiveScene (Recommended), ManimGL Scenes, Scene (Base Class), Scene Methods, Scene Types (+2 more)
 
 ### Community 807 - "Transcription Options"
-Cohesion: 0.18
-Nodes (11): cURL Example, Format Requirements, JavaScript Example, Meeting Transcription with Custom Terms, Python Example, Response Fields, Response Structure, Subtitle Generation with Speakers (+3 more)
+Cohesion: 0.17
+Nodes (12): cURL Example, Format Requirements, JavaScript Example, Meeting Transcription with Custom Terms, Python Example, Request Parameters, Response Fields, Response Structure (+4 more)
 
 ### Community 808 - "properties"
 Cohesion: 0.18
@@ -4506,9 +4565,9 @@ Nodes (10): 1. Separate Hero And Derivatives, 2. Match Metadata To Tone, 3. Pres
 Cohesion: 0.18
 Nodes (10): 1. Build A Shared Edit Template, 2. Optimize The First 2-3 Seconds, 3. Keep Boundaries Clean, 4. Use Metadata For Multi-Variant Detail, 5. Quality Gate, Common Pitfalls, Edit Director - Clip Factory Pipeline, Prerequisites (+2 more)
 
-### Community 818 - "Proposal Director — Explainer Pipeline"
-Cohesion: 0.20
-Nodes (9): Common Pitfalls, Example: Full Proposal Flow, Gate Reminder (Binding), How This Connects Downstream, Input: research_brief on "How DNS Works", Proposal Director — Explainer Pipeline, Runtime Selection (required field — `render_runtime`), When to Use (+1 more)
+### Community 818 - "Design format: the JSON that mix.py renders"
+Cohesion: 0.17
+Nodes (11): 11. What mix.py writes, 12. qa_ok: acknowledging a deliberate exception, 13. Worked examples from a shipped film, 1. Top level and includes, 2. The cue file, 5. pools, 6. rules (cue-driven placements), 7. place (free placements) (+3 more)
 
 ### Community 819 - "Compose Director - Hybrid Pipeline"
 Cohesion: 0.18
@@ -4554,21 +4613,29 @@ Nodes (11): motion, animation_style, entrance, exit, pacing_rules, transitions, 
 Cohesion: 0.18
 Nodes (11): motion, animation_style, entrance, exit, pacing_rules, transitions, max_scene_hold_seconds, min_scene_hold_seconds (+3 more)
 
+### Community 830 - "The composition — one HTML file, every value a function of time"
+Cohesion: 0.18
+Nodes (10): A camera, Contract, Footage in the composition, Moves come from `lib/motion.js`, Natural media — a brush, Probe — read the composition before rendering it, Render, The composition — one HTML file, every value a function of time (+2 more)
+
+### Community 832 - "CostTracker"
+Cohesion: 0.09
+Nodes (7): BudgetMode, TestCostTracker, CostTrackerGovernanceTests, ApprovalRequiredError, BudgetExceededError, CostTracker, EntryStatus
+
 ### Community 833 - "preview, play, render, publish"
 Cohesion: 0.20
 Nodes (9): Agent context from Studio selection, feedback (report after rendering), Launching with an external browser (preview + play), play (lightweight player), preview, preview, play, render, publish, publish, render (+1 more)
 
-### Community 834 - "Contribute Templates"
-Cohesion: 0.20
-Nodes (7): Contributing a Block or Component to the Registry, Quality Gate, Caption Template, Component Template, Contribute Templates, registry-item.json Templates, VFX Template
+### Community 834 - "Placeholder material"
+Cohesion: 0.07
+Nodes (25): All types, Caption blocks, Contributing a Block or Component to the Registry, Quality Gate, Step 1: Clarify, Step 2: Scaffold, Step 3: Build, Step 4: Validate (+17 more)
 
-### Community 835 - "Workflow"
-Cohesion: 0.20
-Nodes (10): All types, Caption blocks, Step 1: Clarify, Step 2: Scaffold, Step 3: Build, Step 4: Validate, Step 5: Preview, Step 6: Ship (+2 more)
+### Community 835 - "MapTiler maps in Remotion"
+Cohesion: 0.18
+Nodes (11): Choose the source for each map element, Drawing rivers, Files, Hybrid, Keep it minmal, MapTiler maps in Remotion, MapTiler SDK (`@maptiler/sdk`), MapTiler vector (+3 more)
 
 ### Community 836 - "3D films — a product model, thousands of instances, a chain as f(t)"
-Cohesion: 0.18
-Nodes (10): 3D films — a product model, thousands of instances, a chain as f(t), Sound from the comp, The camera, The chain as f(t) — no physics, The model through the Blender MCP, The pipeline, The scene, Thousands of instances (+2 more)
+Cohesion: 0.20
+Nodes (9): 3D films — a product model, thousands of instances, a chain as f(t), Sound from the comp, The camera, The chain as f(t) — no physics, The model through the Blender MCP, The pipeline, The scene, Thousands of instances (+1 more)
 
 ### Community 837 - "Using videos in Remotion"
 Cohesion: 0.20
@@ -4606,9 +4673,9 @@ Nodes (10): Full Example: Brief to Production Prompt, Input Brief, Output Prompt
 Cohesion: 0.20
 Nodes (10): Authentication, Best Practices, Core Workflow, Create Video, Default Workflow, Foundation, Quick Reference, Reference Files (+2 more)
 
-### Community 847 - "test_remotion_theme_playbook_keys.py"
-Cohesion: 0.28
-Nodes (6): _raw(), test_derived_theme_only_reads_documented_palette_keys(), test_heading_font_comes_from_the_playbook(), test_identity_pace_drives_the_motion_feel(), test_muted_text_color_comes_from_the_playbook(), _theme()
+### Community 847 - "OpenMontage Provider Guide"
+Cohesion: 0.18
+Nodes (9): Capability Coverage, Current Video Model Coverage, Environment Variable Summary, FAQ, October 2026 provider refresh, October 23, 2026 additions and migrations, OpenMontage Provider Guide, Provider-to-Tool Mapping (+1 more)
 
 ### Community 848 - "Reference Files"
 Cohesion: 0.20
@@ -4618,13 +4685,13 @@ Nodes (10): Advanced Features, Core Video Creation, Default Workflow, Foundation
 Cohesion: 0.20
 Nodes (10): Combining Patterns, Emotional Arc, Narrative Patterns for Math Explainers, Pacing Guidelines, Pattern 1: Mystery → Investigation → Resolution, Pattern 2: Build Up → Payoff, Pattern 3: Two Perspectives → Unity, Pattern 4: Wrong → Less Wrong → Right (+2 more)
 
-### Community 850 - "renderAt"
-Cohesion: 0.29
-Nodes (7): cameraAt(), clamp(), finalizeWorld(), formatTime(), interpolateVector(), renderAt(), smoothstep()
+### Community 850 - "probe_duration"
+Cohesion: 0.24
+Nodes (3): test_composition_validator_hyperframes_asset_root(), probe_duration(), CompositionValidator
 
-### Community 852 - "backlot/__main__.py"
-Cohesion: 0.27
-Nodes (6): cmd_open(), cmd_serve(), main(), _port(), _server_alive(), _spawn_server()
+### Community 852 - "Prompt Recipes"
+Cohesion: 0.20
+Nodes (9): B-roll still, Icon / logo mark (square 1:1), Illustration, Instagram post / carousel (portrait 4:5), Notes, Product shot, Prompt Recipes, Reel / Story background (vertical 9:16) (+1 more)
 
 ### Community 854 - "Using audio in Remotion"
 Cohesion: 0.20
@@ -4667,8 +4734,8 @@ Cohesion: 0.08
 Nodes (24): 1. Sequential Stitching, 2. Spatial Stitching, 3. AI Clip Chaining (LTX-2 / CogVideo), 4. Hybrid Stitching, Aspect Ratio Mixing, Audio at Stitch Points, Audio Coordination, Audio Drift in Long Stitches (+16 more)
 
 ### Community 864 - "Delaying, trimming"
-Cohesion: 0.25
-Nodes (8): Delaying, trimming, `durationInFrames`, Fallback, `from`, `loop`, Order of operations, `playbackRate`, `trimBefore`
+Cohesion: 0.18
+Nodes (9): Choose the timing boundary, Delaying, trimming, `durationInFrames`, Fallback, `from`, `loop`, Order of operations, `playbackRate` (+1 more)
 
 ### Community 865 - "Publish Director - Animation Pipeline"
 Cohesion: 0.20
@@ -4702,9 +4769,9 @@ Nodes (8): ig-viral, Output, Step 1: pick the accounts, Step 2: go and look, Ste
 Cohesion: 0.22
 Nodes (3): _resolves(), test_agent_skill_pointer_resolves(), test_some_tools_declare_layer_three_skills()
 
-### Community 875 - "test_ui_bug_bash.py"
+### Community 875 - "bake-basemap.mjs"
 Cohesion: 0.20
-Nodes (4): _build_approval_projects(), _complete_predecessors(), staged_backlot_server(), test_every_canonical_gate_promotes_its_artifact_before_approval()
+Nodes (5): CENTER, COUNTRIES, framesDir, MARGIN, N
 
 ### Community 876 - "التعليق الصوتي لإعلان تطبيق «مِسْبَحة»"
 Cohesion: 0.22
@@ -4763,12 +4830,12 @@ Cohesion: 0.22
 Nodes (8): 1. The render harness (per frame), 2. Timing model — time-based; beat length derived from the sequences, 3. Provider-vector animation, 4. Custom line animation — reveal + electric draw-head, 5. Country animation — border draws → fill blooms → label rises, 6. Labels — HTML overlay, projected each frame, 7. Camera — fixed map plate for any movement, Map Explainer — architecture reference
 
 ### Community 891 - "api-map.md"
-Cohesion: 0.24
-Nodes (6): Pattern: `<TransitionSeries>` is `<Series>` with overlap, Presentation table, Timing translations, Transitions translation: @remotion/transitions → HF crossfades / shader-transitions, When the source uses a custom Presentation, When to use HF shader-transitions
+Cohesion: 0.08
+Nodes (22): After Effects → Lottie limitations, Asset handling, Loop behavior, Lottie source isn't actually translation-blocking, Lottie translation: @remotion/lottie → HF lottie adapter, Multiple Lottie animations, Pattern, Performance note (+14 more)
 
-### Community 892 - "HyperFrames registry"
-Cohesion: 0.33
-Nodes (5): Contributing, Find and install, HyperFrames registry, What's in it, Wiring
+### Community 892 - ".claude/skills/real-sound/scripts/credits.py"
+Cohesion: 0.31
+Nodes (5): and_join(), credits(), main(), processing(), say()
 
 ### Community 893 - "Reference "House Style" Analysis: Ayman's religious edits"
 Cohesion: 0.20
@@ -4786,21 +4853,25 @@ Nodes (8): Core pattern: overlap two scenes and drive both with progress `t` (0�
 Cohesion: 0.22
 Nodes (8): أدوات المونتاج الاحترافية — فهرس ودليل تثبيت, الأدوات مرتّبة حسب الاستخدام, البحث عن المزيد, التكامل مع video-ad-editor (مهارة مجتبى خليفة), ☁️ خيار تجاري (سحابي — يحتاج حساب مدفوع), 🎬 ريلز وكابشن من فيديو كلام (الأقرب لشغل المستخدم), ⚠️ ملاحظة جوهرية قبل أي شي, ✨ موشن قرافيكس متقدّم (Remotion)
 
-### Community 898 - "renderApprovalReview"
-Cohesion: 0.42
-Nodes (9): artifactReviewContent(), artifactReviewTitle(), genericArtifactSummary(), humanize(), renderApprovalReview(), reviewFact(), reviewFacts(), shortText() (+1 more)
+### Community 898 - "3D Flyover — architecture reference"
+Cohesion: 0.20
+Nodes (9): 1. Provider initialization, 2. The camera path — structure & generation, 3. Camera animation per frame (position, heading, pitch, bank), 3D Flyover — architecture reference, 4. The feel — proven water-wars values, 5. The complete component, 6. Render, City (+1 more)
 
 ### Community 899 - "bfl-api/SKILL.md"
-Cohesion: 0.22
-Nodes (4): API Key Setup, For Agents Making Direct API Calls, Get a Key, Quick Validation
+Cohesion: 0.20
+Nodes (5): API Key Setup, For Agents Making Direct API Calls, Get a Key, Quick Validation, curl-examples.sh script
 
 ### Community 900 - "When to bow out: the runtime interop pattern"
-Cohesion: 0.13
-Nodes (13): Animation runtimes, dotLottie browser setup, GSAP facts that bite, Other runtimes, The seek protocol, Contract, The lint output already includes recommendations, The recommendation message (+5 more)
+Cohesion: 0.10
+Nodes (18): Animation runtimes, dotLottie browser setup, GSAP facts that bite, Other runtimes, The seek protocol, Contract, HyperFrames, Keep it editable (+10 more)
 
 ### Community 901 - "Audio Visualization in Remotion"
 Cohesion: 0.22
 Nodes (8): Audio Visualization in Remotion, Bass-Reactive Effects, Loading Audio Data, Postprocessing, Prerequisites, Spectrum Bar Visualization, Volume-Based Waveform, Waveform Visualization
+
+### Community 902 - "3D Flyover — architecture reference"
+Cohesion: 0.20
+Nodes (9): 1. Provider initialization, 2. The camera path — structure & generation, 3. Camera animation per frame (position, heading, pitch, bank), 3D Flyover — architecture reference, 4. The feel — proven water-wars values, 5. The complete component, 6. Render, City (+1 more)
 
 ### Community 903 - "Using Animated images in Remotion"
 Cohesion: 0.22
@@ -4842,9 +4913,9 @@ Nodes (8): Camera vocabulary VEO honors literally, Example, Subtitle Prevention,
 Cohesion: 0.22
 Nodes (8): Creative Intake, Handling Detailed Briefs, Handling Reference Video Input, Handling Vague Briefs, How to Ask, Output, Required Questions (ask conversationally, not as a survey), What NOT To Do
 
-### Community 913 - "Step 3: Design Concept Options"
-Cohesion: 0.22
-Nodes (9): 3a: Title and Hook, 3b: Narrative Structure, 3c: Visual Identity — Design It, Don't Pick It, 3d: Duration and Platform, 3e: When to Break the Patterns, 3f: Concept Diversity Gate, 3g: Playbook Violation Budget, 3h: Voice Selection (+1 more)
+### Community 913 - "3D Flyover — architecture reference"
+Cohesion: 0.20
+Nodes (9): 1. Provider initialization, 2. The camera path — structure & generation, 3. Camera animation per frame (position, heading, pitch, bank), 3D Flyover — architecture reference, 4. The feel — proven water-wars values, 5. The complete component, 6. Render, City (+1 more)
 
 ### Community 914 - "color_palette"
 Cohesion: 0.22
@@ -4871,12 +4942,8 @@ Cohesion: 0.28
 Nodes (3): _jsx_block(), test_chart_scenes_receive_the_theme_text_color(), test_comparison_card_surface_follows_the_theme()
 
 ### Community 921 - "Recipes (practice, use deliberately)"
-Cohesion: 0.18
-Nodes (10): 3. Riser → dip → hit (for one or two heroic moments per film), 4. An interface cluster (clicks, panels appearing), 5. Music carries the film, 6. Voice carries the film (a narrator on top), 7. What `suggest_cues.py` does by default, Recipes (practice, use deliberately), Sound design recipes and what backs them, What could not be measured (important not to make it up) (+2 more)
-
-### Community 924 - "_oom_aware_error"
-Cohesion: 0.15
-Nodes (5): test_default_variant_covers_the_full_matrix(), test_ti2v_is_the_only_32_aligned_line(), test_wan21_1_3b_does_not_claim_image_to_video(), TestAllocatorDiagnostics, _oom_aware_error()
+Cohesion: 0.17
+Nodes (12): 1. A cut (the default), 2. The main accent (a title, a logo, the finale), in layers, 3. Riser → dip → hit (for one or two heroic moments per film), 4. An interface cluster (clicks, panels appearing), 5. Music carries the film, 6. Voice carries the film (a narrator on top), 7. What `suggest_cues.py` does by default, Recipes (practice, use deliberately) (+4 more)
 
 ### Community 925 - "Color correction"
 Cohesion: 0.18
@@ -4915,8 +4982,8 @@ Cohesion: 0.18
 Nodes (10): Available options, Google Fonts with @remotion/google-fonts, Loading a local font, Loading multiple weights, Local fonts with @remotion/fonts, Prerequisites, Prerequisites, Using fonts in Remotion (+2 more)
 
 ### Community 934 - "real-sfx"
-Cohesion: 0.25
-Nodes (7): Install, Licences, Needs, real-sfx, Test, Use, What it will not do
+Cohesion: 0.22
+Nodes (8): Add your sounds, Install, Licences, Needs, real-sfx, Test, Use, What it will not do
 
 ### Community 935 - "How the skill "hears" sound"
 Cohesion: 0.25
@@ -4969,10 +5036,6 @@ Nodes (7): interface, brand_color, default_prompt, display_name, icon_large, ico
 ### Community 947 - "Map Explainer — basemap & geo prep"
 Cohesion: 0.25
 Nodes (7): `anchor` — label centre via pole of inaccessibility, Basemap styling — strip the clutter, `border` — complete source geometry, Map Explainer — basemap & geo prep, `../scripts/prep-geo.mjs` → outputs, `stop` — when a country lights up, Tuning the geo prep for a new scenario
-
-### Community 948 - "test_gate_scenarios.py"
-Cohesion: 0.29
-Nodes (8): _approve_predecessors(), _manifest_artifact(), _script_artifact(), test_awaiting_then_approved_archives_history_without_gate_skip(), test_completed_gated_stage_without_approval_is_rejected(), test_handwritten_completed_checkpoint_surfaces_gate_skip(), test_typo_pipeline_type_fails_closed(), _write()
 
 ### Community 949 - "interface"
 Cohesion: 0.25
@@ -5054,41 +5117,37 @@ Nodes (7): interface, brand_color, default_prompt, display_name, icon_large, ico
 Cohesion: 0.25
 Nodes (7): interface, brand_color, default_prompt, display_name, icon_large, icon_small, short_description
 
-### Community 969 - "chart-template.jsx"
-Cohesion: 0.38
-Nodes (4): App(), BasicChart(), App(), InteractiveChart()
+### Community 969 - "Animation Runtime Selector"
+Cohesion: 0.20
+Nodes (9): Animation library decision matrix, Animation Runtime Selector, Check against the pipeline's stage director, HARD RULE — present both runtimes, don't silently default, Never do, Running GSAP deterministically inside Remotion, Runtime choice (Remotion vs HyperFrames vs FFmpeg), The "keep it simple" bias (+1 more)
 
 ### Community 970 - "interface"
 Cohesion: 0.25
 Nodes (7): interface, brand_color, default_prompt, display_name, icon_large, icon_small, short_description
 
 ### Community 971 - "test_kling_official_e2e_script.py"
-Cohesion: 0.39
+Cohesion: 0.48
 Nodes (5): _load_script(), test_cli_modes_are_explicit_and_non_paid_by_default(), test_env_status_redacts_secret_values(), test_live_all_combines_core_and_avatar_results(), test_video_duration_aligns_to_narration_within_kling_limits()
 
-### Community 972 - "openNarrModal"
-Cohesion: 0.32
-Nodes (8): closeModal(), openNarrModal(), openScriptModal(), renderScriptCard(), renderStoryboard(), sceneCard(), sceneLabel(), scriptSections()
-
-### Community 973 - "library.js"
-Cohesion: 0.36
-Nodes (6): applyTheme(), card(), grid, miniRail(), render(), renderThemeToggle()
+### Community 972 - "test_fish_audio_tts.py"
+Cohesion: 0.22
+Nodes (4): api_key(), no_api_key(), TestRegistryMetadata, TestSelectorRouting
 
 ### Community 974 - "Azure AI Speech — Speech-to-Text"
 Cohesion: 0.25
 Nodes (7): Azure AI Speech — Speech-to-Text, Limits & tips, Parameters that matter, Response shape (mapped to the transcriber schema), Setup, Using it in a pipeline, Why Fast Transcription (not Batch)
 
-### Community 975 - "test_pipeline_catalog.py"
-Cohesion: 0.24
-Nodes (4): _declared_stages(), test_declared_approval_gates_are_enforceable(), test_effective_stage_order_is_the_declared_one(), test_shipped_manifest_validates()
+### Community 976 - "ClipRecord"
+Cohesion: 0.15
+Nodes (3): ClipRecord, test_corpus_builder_execute_skips_and_records_unsafe_candidates(), mock_process_candidate()
 
 ### Community 977 - "دليل المونتاج — @aymen.ai.lab"
 Cohesion: 0.22
 Nodes (8): الأدوات, الأنماط الثلاثة الجاهزة, الهوية, تحليل فيديو مرجعي (الطريقة), خط الإنتاج, دليل المونتاج — @aymen.ai.lab, قواعد الحركة اللي أعطت النتيجة الاحترافية, مشاكل حلّيناها (لا تتكرر)
 
-### Community 978 - "revcymbal.py"
-Cohesion: 0.29
-Nodes (6): _edit(), level_db(), _lfnoise(), recipe_for(), render(), _texture()
+### Community 978 - "Changelog"
+Cohesion: 0.20
+Nodes (10): 0.1.0 - 2026-10-16, 0.2.1 - 2026-10-17, 0.4.0 - 2026-10-22, Added, Changed, Changed, Changelog, Fixed (+2 more)
 
 ### Community 979 - "3D Surfaces - Reference Guide"
 Cohesion: 0.25
@@ -5147,12 +5206,16 @@ Cohesion: 0.20
 Nodes (8): FFmpeg in Remotion, Trimming videos, Adaptive Silence Detection, Identifying leading and trailing silence, Interpreting the output, Step 1: Measure loudness with `loudnorm`, Step 2: Detect silences using adaptive threshold, Using with Remotion's `<Video>` component
 
 ### Community 994 - "snap_frames"
-Cohesion: 0.25
+Cohesion: 0.27
 Nodes (3): TestGeometry, snap_dimension(), snap_frames()
 
-### Community 995 - "Ready-to-Use Templates"
+### Community 995 - "render"
 Cohesion: 0.20
-Nodes (10): Full Example: Brief to Production Prompt, Input Brief, Output Prompt, Premium Report, Product Comparison, Ready-to-Use Templates, Social Ad (30 seconds), Strategy Presentation (+2 more)
+Nodes (5): render(), bend(), _motion_tau(), pass_pan(), test_bend_is_a_doppler_pitch_turn()
+
+### Community 997 - "earshot/skills/real-sound/scripts/credits.py"
+Cohesion: 0.31
+Nodes (5): and_join(), credits(), main(), processing(), say()
 
 ### Community 998 - "ig-caption"
 Cohesion: 0.25
@@ -5162,9 +5225,17 @@ Nodes (7): First, decide which job this caption has, Hashtags, honestly, ig-capt
 Cohesion: 0.22
 Nodes (8): Beat sheet, Camera, Geometry, Numbers (the accepted draft), pith-21s — the window grew out of the terminal, Sound, What the first cut (20.0 s) did not have, Why it is a case
 
-### Community 1002 - "spectrogram_rgb"
-Cohesion: 0.25
-Nodes (4): _band_mean(), _cmap(), _onset(), spectrogram_rgb()
+### Community 1000 - "The process: how a real-recordings soundtrack gets built by agents who cannot hear"
+Cohesion: 0.22
+Nodes (8): 1. Roles and files, 2. The steps, 3. What each critic measures, 4. Thresholds and where they come from, 5. Variants: how critics test a fix without touching the design, 6. Rounds, stopping, reporting, Contents, The process: how a real-recordings soundtrack gets built by agents who cannot hear
+
+### Community 1001 - "Decision Communication Contract"
+Cohesion: 0.22
+Nodes (9): Announce Before Execution, Ask Before Major Changes, Composition Authoring Mode — Templated vs Atelier, Decision Communication Contract, Escalate Blockers Explicitly, No Unilateral Substitutions, Present Both Composition Runtimes (HARD RULE), Re-log Changed Decisions (Binding) (+1 more)
+
+### Community 1002 - "Client-Side Real-Time Streaming"
+Cohesion: 0.22
+Nodes (9): Client-Side Real-Time Streaming, Installation, JavaScript Implementation, Manual Audio Chunking, Microphone Options, React Implementation, `scribe.status` Values, Security (+1 more)
 
 ### Community 1003 - "ig-comment"
 Cohesion: 0.25
@@ -5178,9 +5249,9 @@ Nodes (6): Audio mixing in Remotion, Ducking music under the voice (from speech 
 Cohesion: 0.25
 Nodes (7): ig-human, Order of operations, Say this honestly, The five checks, What does NOT get fixed automatically, What gets fixed automatically, Why this matters more on Instagram than it looks
 
-### Community 1006 - "Frame Treatments"
-Cohesion: 0.29
-Nodes (7): 1 · Region-Split Cover (identity · move: hard region edge · left), 2 · Feature Stat (anchor · move: scale · coral environment · left), 3 · Quote Layout (quote · move: panel split · giant mark), 4 · Closing Plate (closer · move: cream field + coral band · centered), 5 · Three-Column Catalog (catalog · move: density — the dense frame · centered head), 6 · Timeline (process · move: horizontal rail · left), Frame Treatments
+### Community 1006 - "Output Format"
+Cohesion: 0.22
+Nodes (8): Frame Object, Frame Path Convention, Null Fields, Output Format, Result JSON, Top-Level Fields, Transcript Segment, Using with Claude
 
 ### Community 1007 - "Captions"
 Cohesion: 0.29
@@ -5230,13 +5301,17 @@ Nodes (6): Context, Critic lens: director (does the soundtrack tell the film's s
 Cohesion: 0.25
 Nodes (7): How to reply, ig-reply, Input, Keyword comments, Output, The move most people miss, Triage first
 
-### Community 1019 - "gallery"
-Cohesion: 0.15
-Nodes (8): category_of(), compare_versions(), discover(), gallery(), parse_alias(), refs_for(), _split_label(), _wavs()
+### Community 1019 - "render_demo.py"
+Cohesion: 0.42
+Nodes (6): discover_demos(), ensure_demo_environment(), find_command(), main(), render_demo(), validate_props_file()
 
-### Community 1022 - "Displaying captions in Remotion"
+### Community 1020 - "The process: how a real-recordings soundtrack gets built by agents who cannot hear"
 Cohesion: 0.22
-Nodes (9): Creating pages, Display captions alongside video content, Displaying captions in Remotion, Fetching captions, Prerequisites, Rendering with Sequences, Separate component for captions, White-space preservation (+1 more)
+Nodes (8): 1. Roles and files, 2. The steps, 3. What each critic measures, 4. Thresholds and where they come from, 5. Variants: how critics test a fix without touching the design, 6. Rounds, stopping, reporting, Contents, The process: how a real-recordings soundtrack gets built by agents who cannot hear
+
+### Community 1022 - "EffectCraft (headless VFX)"
+Cohesion: 0.25
+Nodes (7): Effect on the user's own clip, EffectCraft (headless VFX), Find things, Gotchas (found by testing), Overlay in Remotion, Recipes (`recipes/*.json`, tested), Run
 
 ### Community 1023 - "_doc"
 Cohesion: 0.07
@@ -5246,9 +5321,13 @@ Nodes (23): Brief: design the {{CATEGORY}} fragment, Context, Return, Rules, Ste
 Cohesion: 0.10
 Nodes (16): [CesiumJS](techniques/cesium/TECHNIQUE.md), [Mapbox](techniques/mapbox/TECHNIQUE.md), [MapLibre](techniques/maplibre/TECHNIQUE.md), [MapTiler](techniques/maptiler/TECHNIQUE.md), Remotion Maps, [Static map](techniques/static-map/TECHNIQUE.md), Build the flight, Camera behavior (+8 more)
 
+### Community 1025 - "HyperFrames CLI"
+Cohesion: 0.25
+Nodes (8): Commands by job, Edit the timeline, HyperFrames CLI, Project history, References, Render where, The loop, When a command fails
+
 ### Community 1026 - "remotion-interactivity/REFERENCE.md"
-Cohesion: 0.05
-Nodes (31): Adding the Basic Captions element, Displaying captions alongside video content, Displaying captions in Remotion, Prerequisites, White-space preservation, Effects should be inline too, Animate using `interpolate()`, Effects should be inline too (+23 more)
+Cohesion: 0.10
+Nodes (16): Effects should be inline too, Animate using `interpolate()`, Choose schema fields, Effects should be inline too, Give interactive elements a descriptive name, Keep all CSS styles inline, Keep composition metadata inline, Keep SVG paths editable with `Interactive.Path` (+8 more)
 
 ### Community 1027 - "softmax_visualization.py"
 Cohesion: 0.32
@@ -5263,8 +5342,8 @@ Cohesion: 0.57
 Nodes (6): read_json_value(), require_render_tier_tools(), run_lint_tier(), run_render_tier(), run.sh script, write_result()
 
 ### Community 1030 - "Process"
-Cohesion: 0.22
-Nodes (9): 1. Start With Deterministic Assets, 1b. Sample Preview (Prevents Wasted Spend), 1c. Multi-Image Generation for Image-Based Animation (Approach A), 2. Build Reusable Systems, 3. Narration Is Optional, But The Plan Must Be Explicit, 4. Use Metadata For Feasibility Truth, 5. Quality Gate, Mid-Production Fact Verification (+1 more)
+Cohesion: 0.12
+Nodes (16): 1. Start With Deterministic Assets, 1b. Sample Preview (Prevents Wasted Spend), 1c. Multi-Image Generation for Image-Based Animation (Approach A), 2. Build Reusable Systems, 3. Narration Is Optional, But The Plan Must Be Explicit, 4. Use Metadata For Feasibility Truth, 5. Quality Gate, Animation authoring — which runtime (+8 more)
 
 ### Community 1032 - "CRUD Operations"
 Cohesion: 0.29
@@ -5274,9 +5353,9 @@ Nodes (7): CRUD Operations, SDK: Delete Agent, SDK: Get Agent, SDK: List Agents,
 Cohesion: 0.29
 Nodes (7): Complete Example: Generate Video with Any Avatar's Default Voice, Get Avatar Details (v2 API), Recommended Flow, Response Format, TypeScript, Using Avatar's Default Voice, Why Use Default Voice?
 
-### Community 1034 - "Example Requests"
-Cohesion: 0.29
-Nodes (7): Basic T2I Request, Example Requests, FLUX.2 [flex] with Custom Steps, I2I Request (FLUX.2 - Recommended), Multi-Reference I2I (FLUX.2), Response, T2I with All Options
+### Community 1034 - "Troubleshooting"
+Cohesion: 0.25
+Nodes (7): audit.py / credits.py, mix.py, Mux and delivery, Platform, qa.py, Sources and downloads, Troubleshooting
 
 ### Community 1036 - "Font Style Categories"
 Cohesion: 0.29
@@ -5286,9 +5365,21 @@ Nodes (7): Display/Decorative, Font Style Categories, Handwritten, Monospace, Sa
 Cohesion: 0.29
 Nodes (6): Apple Silicon (MPS) Support, How It Works, Known Limitations, Quick Setup, Requirements, Verifying MPS Is Active
 
-### Community 1040 - "Proposal Director — Animation Pipeline"
+### Community 1038 - "AudioMixer"
+Cohesion: 0.07
+Nodes (15): _has_audio(), _sine(), test_full_mix_multi_narration_plus_music_with_ducking(), test_full_mix_single_narration_plus_music_with_ducking(), _filter(), test_default_target_is_podcast_minus_16(), test_non_numeric_target_falls_back_to_default(), test_out_of_range_target_is_clamped() (+7 more)
+
+### Community 1039 - "MultiScene.tsx"
+Cohesion: 0.43
+Nodes (5): ImageScene(), MultiScene(), OutroScene(), TitleScene(), RemotionRoot()
+
+### Community 1040 - "platform_settings"
 Cohesion: 0.25
-Nodes (7): Common Pitfalls, Gate Reminder (Binding), How This Connects Downstream, Proposal Director — Animation Pipeline, Runtime Selection (required field — `render_runtime`), When to Use, When You Do Not Know How
+Nodes (8): auth, call_limits, conversation (inside conversation_config), guardrails, platform_settings, privacy, Top-Level Fields, widget
+
+### Community 1041 - "Azure AI Speech — Text-to-Speech"
+Cohesion: 0.25
+Nodes (7): Azure AI Speech — Text-to-Speech, Cost, Limits & tips, Parameters that matter, Setup, Using it in a pipeline, Voice selection
 
 ### Community 1042 - "Importing assets in Remotion"
 Cohesion: 0.29
@@ -5326,10 +5417,6 @@ Nodes (6): Connectors, Design Principles, Figma, HeyGen Video Agent, HTML Slides
 Cohesion: 0.29
 Nodes (6): Connectors, Design Principles, Figma, HeyGen Video Agent, HTML Slides, paper.design
 
-### Community 1051 - "Proposal Director — Cinematic Pipeline"
-Cohesion: 0.25
-Nodes (7): Common Pitfalls, Gate Reminder (Binding), Prerequisites, Proposal Director — Cinematic Pipeline, Runtime Selection (required field — `render_runtime`), When to Use, When You Do Not Know How
-
 ### Community 1052 - "BGM Montage Lite"
 Cohesion: 0.29
 Nodes (6): BGM Montage Lite, Call from the cinematic compose stage, Choose the right mode, End-to-end verification, Install the optional local runtime, Licensing and attribution
@@ -5338,9 +5425,9 @@ Nodes (6): BGM Montage Lite, Call from the cinematic compose stage, Choose the r
 Cohesion: 0.29
 Nodes (6): Changes, Final checks, Integration with latest main, Provider refresh — October 23, 2026, Review, Validation limits
 
-### Community 1054 - "test_audio_mixer_loudnorm_target.py"
-Cohesion: 0.39
-Nodes (6): _filter(), test_default_target_is_podcast_minus_16(), test_non_numeric_target_falls_back_to_default(), test_out_of_range_target_is_clamped(), test_schema_exposes_loudnorm_target_default(), test_youtube_target_minus_14_is_honored()
+### Community 1054 - "Edit Director - Documentary Montage Pipeline"
+Cohesion: 0.25
+Nodes (7): Common Pitfalls, Edit Director - Documentary Montage Pipeline, Gate Reminder (Binding), Mental Model, Prerequisites, When To Use, Worked Pacing Example — "A Minute in the Rain"
 
 ### Community 1057 - "AYMAN_NOTES — how to use sam-content-os for Ayman (read with SKILL.md)"
 Cohesion: 0.29
@@ -5389,14 +5476,6 @@ Nodes (6): Context, Critic lens: edges (clicks, cuts, truncations, splices), Mea
 ### Community 1070 - "Measuring text in Remotion"
 Cohesion: 0.29
 Nodes (6): Best practices, Checking text overflow, Fitting text to a width, Measuring text dimensions, Measuring text in Remotion, Prerequisites
-
-### Community 1071 - "KPIGrid.tsx"
-Cohesion: 0.33
-Nodes (6): formatDisplayValue(), KPIAnimationStyle, KPICardContent(), KPICardContentProps, KPIGridProps, Metric
-
-### Community 1072 - "gateway"
-Cohesion: 0.38
-Nodes (5): gateway(), do_GET(), do_POST(), local_request(), respond()
 
 ### Community 1073 - "Storyboard recipe — plan a video as stills the person approves"
 Cohesion: 0.40
@@ -5467,8 +5546,8 @@ Cohesion: 0.33
 Nodes (5): Example: grain-overlay (CSS-only, no timeline integration), Example: shimmer-sweep (needs timeline integration), General process, Key principles, Wiring Components
 
 ### Community 1091 - "Sound effects (SFX)"
-Cohesion: 0.33
-Nodes (5): Cues — request → meta, Licences, Openverse, Rules, Sound effects (SFX)
+Cohesion: 0.29
+Nodes (6): Bundled library (fallback), Cues — request → meta, Licences, Openverse, Rules, Sound effects (SFX)
 
 ### Community 1092 - "Ownership matrix, usage stats, telemetry, privacy"
 Cohesion: 0.33
@@ -5479,8 +5558,8 @@ Cohesion: 0.33
 Nodes (5): CLI tools used (what to run, and how to enable each), Host HeyGen access (no CLI sign-in), Providers, Setup and providers — install, auth, RAM ladders, forcing a provider, Setup — install heygen first (free-usage path)
 
 ### Community 1094 - "Montage kit (offline) — index"
-Cohesion: 0.33
-Nodes (5): Default specs, Golden rules, Montage kit (offline) — index, Quick self-check before every render, Which skill to load
+Cohesion: 0.22
+Nodes (8): Adding a new open-source tool (he sends a GitHub link), Default specs, Golden rules, Montage kit (offline) — index, Open-source sources already in this kit, Quick self-check before every render, Which skill to load, «مونتاجي»: pick the kit by the type of work
 
 ### Community 1095 - "domino-25s — one phone is one pixel (25.6 s, accepted v8, 2026-09-27)"
 Cohesion: 0.33
@@ -5538,21 +5617,25 @@ Nodes (6): ig-story, Output, Rules, The daily shape, The DM funnel, done honestl
 Cohesion: 0.29
 Nodes (6): Captions for talking-head / VO reels, Chunking rules, House style component (AG Anime: Cairo Black, white, active word yellow, dark pill, lower third), QA, Timing sources (best first), Variants
 
-### Community 1110 - "Alibaba DashScope — Qwen Image + TTS + ASR"
-Cohesion: 0.40
-Nodes (5): Alibaba DashScope — Qwen Image + TTS + ASR, API notes, Pricing, Setup, What it's best for
+### Community 1111 - "Validation"
+Cohesion: 0.25
+Nodes (8): 1. Matching descriptions, ranking, finding moments ([eval/semantics/RESULTS.md](../eval/semantics/RESULTS.md)), 2. Real vs code-synthesized ([eval/realness/RESULTS.md](../eval/realness/RESULTS.md)), 3. Listening through a soundtrack ([eval/timeline/RESULTS.md](../eval/timeline/RESULTS.md)), 4. Launch scorecard ([eval/launch/RESULTS.md](../eval/launch/RESULTS.md)), 5. Interfaces, 6. The real-sound skill reproduces the Clawd soundtrack exactly, 7. Tests, Validation
 
 ### Community 1112 - "Map element data sources"
 Cohesion: 0.33
 Nodes (5): Custom geodata mode, Decision rule, Hybrid mode, Map element data sources, MapTiler vector mode
 
-### Community 1113 - "Azure AI Speech — Text-to-Speech"
-Cohesion: 0.40
-Nodes (5): API Notes, Azure AI Speech — Text-to-Speech, Pricing, Setup, What It Is Best For
+### Community 1113 - "Troubleshooting"
+Cohesion: 0.25
+Nodes (7): audit.py / credits.py, mix.py, Mux and delivery, Platform, qa.py, Sources and downloads, Troubleshooting
 
 ### Community 1114 - "Map element data sources"
 Cohesion: 0.33
 Nodes (5): Custom geodata mode, Decision rule, Hybrid mode, Map element data sources, MapTiler vector mode
+
+### Community 1115 - "montages"
+Cohesion: 0.29
+Nodes (6): graphify, montages, Pro montage kit (offline), Reels content (`reels/`), Sound tools (added 2026-10-26), VFX tool (added 2026-12-22)
 
 ### Community 1116 - "Tier 2 — title-image-outro"
 Cohesion: 0.33
@@ -5566,9 +5649,9 @@ Nodes (6): Common Visual Metaphors, Derivatives as Slopes, Functions as Machines
 Cohesion: 0.33
 Nodes (5): Calculate Metadata, Default Props, Folders, Nesting compositions within another, Stills
 
-### Community 1120 - "Getting audio duration with Mediabunny"
-Cohesion: 0.40
-Nodes (5): Getting audio duration, Getting audio duration with Mediabunny, In Node.js and Bun, Usage, Using with staticFile in Remotion
+### Community 1120 - "Motion"
+Cohesion: 0.29
+Nodes (6): Common faults, Motion, Motion craft, Seeing motion, The right mechanism, Transitions with a cause
 
 ### Community 1121 - "Workflow"
 Cohesion: 0.33
@@ -5583,8 +5666,8 @@ Cohesion: 0.33
 Nodes (6): 1.1 Defer Await Until Needed, 1.2 Dependency-Based Parallelization, 1.3 Prevent Waterfall Chains in API Routes, 1.4 Promise.all() for Independent Operations, 1.5 Strategic Suspense Boundaries, 1. Eliminating Waterfalls
 
 ### Community 1124 - "React Best Practices"
-Cohesion: 0.33
-Nodes (5): Creating a New Rule, Getting Started, React Best Practices, Rule File Structure, Structure
+Cohesion: 0.18
+Nodes (10): Acknowledgments, Contributing, Creating a New Rule, File Naming Convention, Getting Started, Impact Levels, React Best Practices, Rule File Structure (+2 more)
 
 ### Community 1125 - "Getting video duration with Mediabunny"
 Cohesion: 0.40
@@ -5662,9 +5745,13 @@ Nodes (6): identity, best_for, category, mood, name, pace
 Cohesion: 0.32
 Nodes (3): main(), _result_record(), run()
 
-### Community 1146 - "The process: how a real-recordings soundtrack gets built by agents who cannot hear"
-Cohesion: 0.13
-Nodes (12): Context, Critic lens: sync (does every sound land on its cause?), Measure, Return (JSON only), Rules, Test your fixes, Context, Critic lens: sync (does every sound land on its cause?) (+4 more)
+### Community 1145 - "Mixing in HyperFrames"
+Cohesion: 0.29
+Nodes (6): `data-automation`: envelopes, `data-fx-chain`: effects, Group buses, Level and fades, Mixing in HyperFrames, Music under a voice
+
+### Community 1146 - "Critic lens: sync (does every sound land on its cause?)"
+Cohesion: 0.29
+Nodes (6): Context, Critic lens: sync (does every sound land on its cause?), Measure, Return (JSON only), Rules, Test your fixes
 
 ### Community 1147 - "Brief: licence audit of every recording"
 Cohesion: 0.33
@@ -5718,9 +5805,9 @@ Nodes (6): Files, manifests, tools, Licences: what is allowed, Picture map (film
 Cohesion: 0.40
 Nodes (4): After download, Licence rules (always), Network limits in this cloud container (checked 2026-10-26), openverse-sfx: free sounds from Openverse, licence-checked
 
-### Community 1160 - "HyperFrames"
-Cohesion: 0.33
-Nodes (5): HyperFrames, Keep it editable, The HyperFrames desktop app, What to read, Work loop
+### Community 1160 - "The blind "resound" test (`tests/resound.py`)"
+Cohesion: 0.29
+Nodes (6): How to read `REPORT.md`, Round 1 (skill 0.12.0, seed 635056751), as an example of reading, Steps, The blind "resound" test (`tests/resound.py`), Traps (all caught in round 1), What is needed
 
 ### Community 1161 - "Flyover data sources"
 Cohesion: 0.40
@@ -5728,31 +5815,39 @@ Nodes (4): City, Flyover data sources, Landscape, Why not extruded buildings
 
 ### Community 1162 - "render"
 Cohesion: 0.08
-Nodes (27): 3D Flyover — troubleshooting, Gotchas checklist, Symptom → fix, The headless dead-end (why we render through Remotion), 3D Flyover — troubleshooting, Gotchas checklist, Symptom → fix, The headless dead-end (why we render through Remotion) (+19 more)
+Nodes (29): 3D Flyover — troubleshooting, Gotchas checklist, Symptom → fix, The headless dead-end (why we render through Remotion), 3D Flyover — troubleshooting, Gotchas checklist, Symptom → fix, The headless dead-end (why we render through Remotion) (+21 more)
 
 ### Community 1165 - "Editable video timelines"
 Cohesion: 0.33
 Nodes (6): Choose the cut behavior, Editable video timelines, Keep synchronized layers on one clock, Place overlays at the scope they span, Preserve the edit when restructuring, Put music segments on a shared track
 
+### Community 1166 - "Critic lens: tonal (pleasant on phones and laptops: harshness, brightness, low end, width, key, limiter)"
+Cohesion: 0.29
+Nodes (6): Context, Critic lens: tonal (pleasant on phones and laptops: harshness, brightness, low end, width, key, limiter), Measure, Return (JSON only), Test your fixes, Typical fixes
+
 ### Community 1167 - "Flyover data sources"
 Cohesion: 0.40
 Nodes (4): City, Flyover data sources, Landscape, Why not extruded buildings
 
-### Community 1168 - "_as_feature_tensor"
-Cohesion: 0.42
-Nodes (6): _as_feature_tensor(), _ModelOutput, _Tensor, test_missing_pooler_output_does_not_replace_features_with_none(), test_transformers_4_tensor_passes_through(), test_transformers_5_output_unwraps_projected_pooler_output()
+### Community 1168 - "clip_embedder.py"
+Cohesion: 0.14
+Nodes (11): _as_feature_tensor(), embed_images(), embed_texts(), _load(), model_info(), pool_frames(), _ModelOutput, _Tensor (+3 more)
 
 ### Community 1170 - "Flyover data sources"
 Cohesion: 0.40
 Nodes (4): City, Flyover data sources, Landscape, Why not extruded buildings
 
+### Community 1171 - "SOUND BRIEF: {{FILM}} soundtrack from professional recordings"
+Cohesion: 0.29
+Nodes (6): Files, manifests, tools, Licences: what is allowed, Picture map (film seconds; cue ids from `{{CUES}}`), Quality bar, SOUND BRIEF: {{FILM}} soundtrack from professional recordings, Sound concept
+
 ### Community 1173 - "Arabic and right-to-left text"
 Cohesion: 0.40
 Nodes (5): Animate words, not letters, Arabic and right-to-left text, Fonts, Per-letter animation, if it is needed, Set the base direction
 
-### Community 1174 - "dsp.py"
-Cohesion: 0.05
-Nodes (44): air(), _blep(), mic(), modal(), modal_cloud(), njit(), noise(), osc() (+36 more)
+### Community 1174 - "svf"
+Cohesion: 0.06
+Nodes (42): Added, _blep(), njit(), noise(), osc(), _osc(), shepard(), svf() (+34 more)
 
 ### Community 1175 - "Flyover data sources"
 Cohesion: 0.40
@@ -5782,21 +5877,25 @@ Nodes (5): Content, Narration Notes, Scene 1: [Scene Name], Technical Notes, Vis
 Cohesion: 0.40
 Nodes (5): Content, Narration Notes, Scene 3: [Scene Name], Technical Notes, Visual Elements
 
-### Community 1183 - "Doubao Speech — Mandarin TTS"
-Cohesion: 0.33
-Nodes (6): API Notes, Doubao Speech — Mandarin TTS, Pacing, Pricing, Setup, What It Is Best For
+### Community 1183 - "Using Three.js and React Three Fiber in Remotion"
+Cohesion: 0.29
+Nodes (6): Animate using `useCurrentFrame()`, No animations not driven by `useCurrentFrame()`, Prerequisites, Using `<Sequence>` inside `<ThreeCanvas>`, Using Three.js and React Three Fiber in Remotion, Using ThreeCanvas
 
-### Community 1184 - "PieChart.tsx"
-Cohesion: 0.40
-Nodes (5): describeArc(), PieAnimationStyle, PieChartProps, PieDatum, polarToCartesian()
+### Community 1184 - "Using Three.js and React Three Fiber in Remotion"
+Cohesion: 0.29
+Nodes (6): Animate using `useCurrentFrame()`, No animations not driven by `useCurrentFrame()`, Prerequisites, Using `<Sequence>` inside `<ThreeCanvas>`, Using Three.js and React Three Fiber in Remotion, Using ThreeCanvas
+
+### Community 1185 - "_install_fake_websocket"
+Cohesion: 0.11
+Nodes (5): _FakeWSConn, _FakeWSTimeout, _install_fake_websocket(), _raise_on_websocket_import(), TestWebsocketWait
 
 ### Community 1186 - "Checking if a video can be decoded"
 Cohesion: 0.40
 Nodes (4): Checking if a video can be decoded, The `canDecode()` function, Usage, Using with Blob
 
 ### Community 1187 - "Adaptive Silence Detection"
-Cohesion: 0.33
-Nodes (6): Adaptive Silence Detection, Identifying leading and trailing silence, Interpreting the output, Step 1: Measure loudness with `loudnorm`, Step 2: Detect silences using adaptive threshold, Using with Remotion's `<Video>` component
+Cohesion: 0.20
+Nodes (8): FFmpeg in Remotion, Trimming videos, Adaptive Silence Detection, Identifying leading and trailing silence, Interpreting the output, Step 1: Measure loudness with `loudnorm`, Step 2: Detect silences using adaptive threshold, Using with Remotion's `<Video>` component
 
 ### Community 1188 - "Getting video dimensions with Mediabunny"
 Cohesion: 0.40
@@ -5814,9 +5913,9 @@ Nodes (5): 4.1 Deduplicate Global Event Listeners, 4.2 Use Passive Event Listene
 Cohesion: 0.40
 Nodes (4): Guidelines Source, How It Works, Usage, Web Interface Guidelines
 
-### Community 1193 - "test_decision_log_approval_policy.py"
-Cohesion: 0.53
-Nodes (4): _decision_log(), test_approval_policy_category_is_schema_valid(), test_checkpoint_accepts_approval_policy_decision_log(), test_unknown_category_still_rejected()
+### Community 1193 - "Tier 3 — stargazed-data-driven"
+Cohesion: 0.29
+Nodes (6): Composition shape, How to render and evaluate, The lossy parts (and why threshold = 0.90), Tier 3 — stargazed-data-driven, Translation walk-through (skill cheat sheet), What it tests
 
 ### Community 1196 - "Rendering Transparent Videos"
 Cohesion: 0.50
@@ -5861,6 +5960,10 @@ Nodes (5): asset_generation, consistency_anchors, diagram_style, image_negative_
 ### Community 1210 - "Using Lottie Animations in Remotion"
 Cohesion: 0.40
 Nodes (4): Displaying a Lottie file, Prerequisites, Styling and animating, Using Lottie Animations in Remotion
+
+### Community 1211 - "Using Three.js and React Three Fiber in Remotion"
+Cohesion: 0.29
+Nodes (6): Animate using `useCurrentFrame()`, No animations not driven by `useCurrentFrame()`, Prerequisites, Using `<Sequence>` inside `<ThreeCanvas>`, Using Three.js and React Three Fiber in Remotion, Using ThreeCanvas
 
 ### Community 1212 - "Arabic and right-to-left text"
 Cohesion: 0.40
@@ -5966,17 +6069,21 @@ Nodes (3): name, private, version
 Cohesion: 0.50
 Nodes (3): Fetching a page as Markdown, Searching the docs, Workflow
 
-### Community 1238 - "HyperFrames slideshow"
-Cohesion: 0.40
-Nodes (4): HyperFrames slideshow, Porting an existing page, Present and hand off, What changes from a video project
+### Community 1238 - "rules/sequencing.md"
+Cohesion: 0.29
+Nodes (6): Frame References Inside Sequences, Nested Sequences, Nesting compositions within another, Premounting, Series, Series with overlaps
 
-### Community 1239 - "renderDrawer"
-Cohesion: 0.67
-Nodes (4): artifactNamesForStage(), renderDrawer(), reviewMetrics(), reviewSummaryText()
+### Community 1239 - "Google — TTS + Imagen + Music + Video (Shared Key)"
+Cohesion: 0.29
+Nodes (7): Gemini Omni Video Pricing, Google Imagen Pricing, Google Music (Lyria) Pricing, Google — TTS + Imagen + Music + Video (Shared Key), Google TTS Pricing, Google TTS Voice Types, Setup
 
 ### Community 1240 - "Mathematical Content"
 Cohesion: 0.50
 Nodes (4): Equations to Render, Geometric Objects, Graphs/Plots, Mathematical Content
+
+### Community 1241 - "Executive Producer - Character Animation Pipeline"
+Cohesion: 0.29
+Nodes (6): Contract, Executive Producer - Character Animation Pipeline, Governance Rules, Send-Back Triggers, Stage Order, When To Use
 
 ### Community 1243 - "trimming.md"
 Cohesion: 0.50
@@ -6010,13 +6117,37 @@ Nodes (4): font, tracking, weight, headings
 Cohesion: 0.83
 Nodes (3): _read(), test_explainer_directors_do_not_reference_fictitious_submit_functions(), test_music_plans_discover_all_music_capabilities()
 
-### Community 1401 - "remotion-best-practices/rules/text-animations.md"
-Cohesion: 0.50
-Nodes (3): Text animations, Typewriter Effect, Word Highlighting
+### Community 1253 - "Integration: earshot inside a Cinetic film"
+Cohesion: 0.29
+Nodes (7): 1. What Cinetic produces that the soundtrack needs, 2. The bridge, step by step (Cinetic untouched), 3. Where earshot slots into Cinetic's self-critique loop, 4. A minimal change list for a future Cinetic, Integration: earshot inside a Cinetic film, score.json sections -> an arrange.py arc, Synth voices -> real recordings
 
-### Community 1402 - "Pipeline System"
-Cohesion: 0.50
-Nodes (4): Available Pipelines, Pipeline Manifests, Pipeline System, Standard Stage Progression
+### Community 1255 - "_clicks"
+Cohesion: 0.33
+Nodes (4): _clicks(), _local_norm(), _movavg(), test_levelled_grain_train_follows_its_expectation()
+
+### Community 1264 - ".__init__"
+Cohesion: 0.33
+Nodes (4): Ctx, need(), InputError, lufs()
+
+### Community 1279 - "Critic lens: edges (clicks, cuts, truncations, splices)"
+Cohesion: 0.29
+Nodes (6): Context, Critic lens: edges (clicks, cuts, truncations, splices), Measure, Return (JSON only), Test your fixes, Typical fixes
+
+### Community 1361 - "Critic lens: sync (does every sound land on its cause?)"
+Cohesion: 0.29
+Nodes (6): Context, Critic lens: sync (does every sound land on its cause?), Measure, Return (JSON only), Rules, Test your fixes
+
+### Community 1401 - "text-animations-word-highlight.tsx"
+Cohesion: 0.21
+Nodes (9): Cursor(), getTypedText(), MyAnimation(), {fontFamily}, Highlight(), MyAnimation(), Text animations, Typewriter Effect (+1 more)
+
+### Community 1402 - "Critic lens: tonal (pleasant on phones and laptops: harshness, brightness, low end, width, key, limiter)"
+Cohesion: 0.29
+Nodes (6): Context, Critic lens: tonal (pleasant on phones and laptops: harshness, brightness, low end, width, key, limiter), Measure, Return (JSON only), Test your fixes, Typical fixes
+
+### Community 1403 - "كاتب الكابشن العربي"
+Cohesion: 0.33
+Nodes (5): القواعد, المخرجات, قبل ما تكتب, كاتب الكابشن العربي, مثال
 
 ### Community 1404 - "SAM Content OS — مهارة صناعة ريلز انستقرام على Claude"
 Cohesion: 0.33
@@ -6034,6 +6165,30 @@ Nodes (5): Format, On-screen captions (subtitles for the video), Rules, When to 
 Cohesion: 0.33
 Nodes (5): Interpretation guide, Next-step rule, Patterns across several Reels, Reel performance analysis, Structure of the answer
 
+### Community 1408 - "سكل الصور المجانية لـ Claude Code 🎨"
+Cohesion: 0.33
+Nodes (5): الاستخدام, التثبيت, سكل الصور المجانية لـ Claude Code 🎨, شنو تحتاج, ملاحظات
+
+### Community 1410 - "image-to-video: a still photo becomes a moving shot"
+Cohesion: 0.33
+Nodes (5): Choosing the move, image-to-video: a still photo becomes a moving shot, Quality rules, Run, What it does (and does not)
+
+### Community 1411 - "Media in HyperFrames"
+Cohesion: 0.33
+Nodes (5): Looks on real footage, Media in HyperFrames, Offer once, never add silently, Two ways to get it, Where to look
+
+### Community 1413 - "my-voice: say anything in the creator's own voice"
+Cohesion: 0.33
+Nodes (5): Each new session (the container is wiped), Generate (line by line, checked, retaken until clean), my-voice: say anything in the creator's own voice, ⛔ Privacy rule (the creator's explicit instruction), Tips
+
+### Community 1414 - "Handing the result to an editor"
+Cohesion: 0.33
+Nodes (5): After Effects, Handing the result to an editor, MP4 only, Premiere Pro, The source was made in HyperFrames
+
+### Community 1415 - "Sound already in the project: synthesis, stems, a synthesizer script"
+Cohesion: 0.33
+Nodes (5): An event list without a list file, Rules, Sound already in the project: synthesis, stems, a synthesizer script, The loudness of the replaced layer and the author's chain, What the project has → what the script does
+
 ### Community 1416 - "Detailed director-level package"
 Cohesion: 0.40
 Nodes (4): Detailed director-level package, Full package layout, Storyboard format, Tool-specific video prompt
@@ -6042,29 +6197,125 @@ Nodes (4): Detailed director-level package, Full package layout, Storyboard form
 Cohesion: 0.40
 Nodes (4): Editor brief, Format, Rules, When to use
 
-### Community 1423 - "fish.audio — Expressive TTS + Voice Cloning"
+### Community 1418 - "Moving Map Render Stability"
+Cohesion: 0.33
+Nodes (5): Moving Map Render Stability, Plate sizing and sharpness, Required pattern: fixed map plate, Symptom and cause, Verification
+
+### Community 1423 - ".estimate_cost"
+Cohesion: 0.21
+Nodes (5): Backend models, fish.audio — Expressive TTS + Voice Cloning, Pricing, Setup, TestCost
+
+### Community 1424 - "Moving Map Render Stability"
+Cohesion: 0.33
+Nodes (5): Moving Map Render Stability, Plate sizing and sharpness, Required pattern: fixed map plate, Symptom and cause, Verification
+
+### Community 1425 - "Moving Map Render Stability"
+Cohesion: 0.33
+Nodes (5): Moving Map Render Stability, Plate sizing and sharpness, Required pattern: fixed map plate, Symptom and cause, Verification
+
+### Community 1426 - "Moving Map Render Stability"
+Cohesion: 0.33
+Nodes (5): Moving Map Render Stability, Plate sizing and sharpness, Required pattern: fixed map plate, Symptom and cause, Verification
+
+### Community 1428 - "youtube-clips: find the footage yourself"
+Cohesion: 0.33
+Nodes (5): 1. Search (works from the cloud container), 2. Choose, 3. Getting the clip into the project, 4. Rules, youtube-clips: find the footage yourself
+
+### Community 1429 - "Examples"
+Cohesion: 0.33
+Nodes (6): Custom Avatar, Custom Colors, Custom Text, Examples, Expanded Variant, Full Customization
+
+### Community 1431 - "Tencent Hunyuan Cloud — Video Generation"
+Cohesion: 0.33
+Nodes (6): API Notes, Fallback Tools, Pricing, Setup, Tencent Hunyuan Cloud — Video Generation, What It's Best For
+
+### Community 1432 - "freellmapi: many free AI tiers behind one local /v1 endpoint"
+Cohesion: 0.40
+Nodes (4): freellmapi: many free AI tiers behind one local /v1 endpoint, Rules, Start (each new session; first run installs in ~2 min), What works (checked 2026-10-26 in the cloud container)
+
+### Community 1434 - "init, capture, skills"
+Cohesion: 0.40
+Nodes (4): capture, init, init, capture, skills, skills
+
+### Community 1435 - "Cards over talking-head footage"
+Cohesion: 0.40
+Nodes (4): Cards over talking-head footage, Pitfalls, Timing, Where the video sits
+
+### Community 1437 - "Client Tools"
+Cohesion: 0.40
+Nodes (5): Client Tool Options, Client Tool Return Values, Client Tools, Defining Client Tools, Registering Client Tools with Agent
+
+### Community 1441 - "2. Technical Implementation"
+Cohesion: 0.40
+Nodes (5): 2. Technical Implementation, Basic Parametric Surface, Camera Setup and Movement, Sphere with Latitude/Longitude Lines, Torus Parameterization
+
+### Community 1442 - "Real-Time Streaming"
+Cohesion: 0.40
+Nodes (5): Commit Strategies, Event Types, JavaScript (Client-Side with React), Python (Server-Side), Real-Time Streaming
+
+### Community 1445 - "What earshot can and cannot judge"
+Cohesion: 0.40
+Nodes (5): Cannot judge, Hints only, Known engineering limits, Trustworthy, What earshot can and cannot judge
+
+### Community 1446 - "_with_bed"
+Cohesion: 0.40
+Nodes (3): _judge(), judge(), _with_bed()
+
+### Community 1447 - "Launch-motion style (the creator's references)"
 Cohesion: 0.50
-Nodes (5): Backend models, fish.audio — Expressive TTS + Voice Cloning, Pricing, Setup, s1()
+Nodes (3): Applying it to a narrated Arabic reel (our case), Launch-motion style (the creator's references), The rules this style lives by
+
+### Community 1448 - "What happens on screen → which sound"
+Cohesion: 0.50
+Nodes (3): Libraries: what to watch for, The map, What happens on screen → which sound
+
+### Community 1449 - "skills/remotion-markup/images.md"
+Cohesion: 0.50
+Nodes (3): Dynamic image paths, Getting image dimensions, Sizing and positioning
+
+### Community 1450 - "Framework Integration"
+Cohesion: 0.50
+Nodes (4): Framework Integration, Next.js, React, Vue
+
+### Community 1451 - "Volcengine Ark — Direct Seedance 2.0 and 2.5 Video Generation"
+Cohesion: 0.50
+Nodes (4): API and billing notes, Models and capabilities, Setup, Volcengine Ark — Direct Seedance 2.0 and 2.5 Video Generation
+
+### Community 1452 - "OpenAI — TTS + Image Generation"
+Cohesion: 0.50
+Nodes (4): Image Pricing, OpenAI — TTS + Image Generation, Setup, TTS Pricing
+
+### Community 1453 - "Kling Official — Direct API"
+Cohesion: 0.50
+Nodes (4): Kling Official — Direct API, Notes, Setup, What It Is Best For
+
+### Community 1454 - "xAI — Grok Image + Video"
+Cohesion: 0.50
+Nodes (4): Pricing, Setup, What it's best for, xAI — Grok Image + Video
+
+### Community 1455 - "Third-party notices — Ink Theater"
+Cohesion: 0.50
+Nodes (3): Motion-capture clips — CMU Graphics Lab Motion Capture Database, Patrick Hand (handwriting font) — SIL Open Font License 1.1, Third-party notices — Ink Theater
 
 ## Knowledge Gaps
-- **1 isolated node(s):** `earshot`
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 15140 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **2 isolated node(s):** `PATH`, `earshot`
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 15617 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **266 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `ToolResult` connect `ToolResult` to `ToolStatus`, `KlingTTS`, `DoubaoTTS`, `test_phase3_contracts.py`, `RunwayVideo`, `.execute`, `VideoAnalyzer`, `.execute`, `PixabayMusic`, `TTSSelector`, `AutoReframe`, `.execute`, `RealtimeAudioSession`, `ToolRegistry`, `test_phase0_contracts.py`, `GoogleMusic`, `GeminiOmniFalVideo`, `HunyuanImage`, `write_checkpoint`, `Any`, `ComfyUIError`, `KlingOfficialVideo`, `CogVideoVideo`, `AtlasImage`, `KlingOfficialImage`, `VeoVideo`, `KlingLipSync`, `KlingVideo`, `MiniMaxFalVideo`, `test_seedream_image.py`, `DashscopeAsr`, `WanVideo`, `VideoUnderstand`, `VideoStitch`, `.run_command`, `AudioEnhance`, `AzureSpeechToText`, `SeedanceVideo`, `test_mps_device.py`, `AzureTTS`, `ImageSelector`, `.execute`, `test_3d_asset_generation.py`, `pytest`, `VideoSelector`, `HunyuanCloudVideo`, `SilenceCutter`, `test_base_tool_cache.py`, `emit_event`, `test_hyperframes_compose.py`, `ScreenRecorder`, `test_character_animation_pipeline.py`, `HyperFramesCompose`, `AtlasVideo`, `MathAnimate`, `MiniMaxImage`, `ComfyUIMusic`, `SunoMusic`, `GrokVideo`, `._build_upsampler`, `DashscopeImage`, `SubtitleGen`, `VideoCompose`, `ThreeJSWorld`, `test_freesound_music.py`, `JimengVideo`, `ScreenCaptureSelector`, `._scaffold`, `.execute`, `GrokImage`, `SeedanceArkVideo`, `.execute`, `ComfyUIImage`, `test_export_bundle.py`, `MusicLibrary`, `.execute`, `Any`, `MiniMaxVideo`, `.execute`, `._generate`, `EyeEnhance`, `._generate`, `.execute`, `test_hyperframes_render_existing_preserves_authored_entry`, `TalkingHead`, `._safe_error`, `FishAudioTTS`, `Transcriber`, `_oom_aware_error`, `SoraVideo`, `_wan_engine.py`, `Corpus`, `Candidate`, `ComfyUIVideo`, `DashscopeTTS`, `json`, `.execute`, `KlingAvatar`, `.execute`, `VisualQA`, `test_openai_image_multi_output.py`, `RemotionCaptionBurn`, `CapRecorder`, `.execute`?**
-  _High betweenness centrality (0.056) - this node is a cross-community bridge._
+- **Why does `scale()` connect `re` to `remotion-markup/REFERENCE.md`, `remotion-markup/SKILL.md`, `Animation Standards Reference`, `onetake/scripts/look.py`, `openmontage/.claude/skills/remotion-best-practices/SKILL.md`, `Color correction`, `Color correction`?**
+  _High betweenness centrality (0.049) - this node is a cross-community bridge._
 - **Are the 159 inferred relationships involving `ToolResult` (e.g. with `Tool Class Naming Convention` and `BaseTool Contract`) actually correct?**
   _`ToolResult` has 159 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `earshot` to the rest of the system?**
-  _1 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **What connects `PATH`, `earshot` to the rest of the system?**
+  _2 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `ToolStatus` be split into smaller, more focused modules?**
-  _Cohesion score 0.02608250937606546 - nodes in this community are weakly interconnected._
-- **Why does `completed()` connect `AtlasImage` to `Video Status and Polling`, `Video Status and Polling`, `Protocol`, `Video Status and Polling`, `Face Swap (HeyGen API)`, `Execute Video Generation`, `Video Translation (HeyGen)`, `Avatar Video`, `AtlasVideo`, `write_checkpoint`, `OpenMontage - Agent Guide`?**
-  _High betweenness centrality (0.046) - this node is a cross-community bridge._
+  _Cohesion score 0.029191046356931583 - nodes in this community are weakly interconnected._
+- **Why does `ToolResult` connect `ToolResult` to `ToolStatus`, `GoogleTTS`, `VideoCompose`, `test_phase1_contracts.py`, `test_provider_refresh.py`, `AudioEnhance`, `AutoReframe`, `ToolRegistry`, `sys`, `HunyuanImage`, `write_checkpoint`, `test_asset_cache_output_references.py`, `ComfyUIError`, `KlingOfficialVideo`, `VeoVideo`, `test_seedream_image.py`, `DashscopeAsr`, `WanVideo`, `VideoUnderstand`, `VideoStitch`, `.run_command`, `test_phase2_contracts.py`, `AzureSpeechToText`, `test_mps_device.py`, `AzureTTS`, `ImageSelector`, `.execute`, `test_3d_asset_generation.py`, `pytest`, `VideoSelector`, `test_phase0_contracts.py`, `HunyuanCloudVideo`, `test_base_tool_cache.py`, `test_hyperframes_compose.py`, `HyperFramesCompose`, `AtlasVideo`, `MathAnimate`, `MiniMaxImage`, `ComfyUIMusic`, `DashscopeImage`, `SubtitleGen`, `ThreeJSWorld`, `JimengVideo`, `SeedanceArkVideo`, `ComfyUIImage`, `test_export_bundle.py`, `TestToolSpecific`, `test_comfyui_tools.py`, `.execute`, `MiniMaxVideo`, `._generate`, `EyeEnhance`, `FishAudioTTS`, `KlingClient`, `test_minimax_video.py`, `SoraVideo`, `_wan_engine.py`, `corpus_builder.py`, `ComfyUIVideo`, `DashscopeTTS`, `GreenScreenComposite`, `test_openai_image_multi_output.py`, `RemotionCaptionBurn`, `.execute`, `probe_output`, `DependencyError`, `DoubaoTTS`, `PixabayMusic`, `RealtimeAudioSession`, `CogVideoVideo`, `.execute`, `ScreenRecorder`, `MusicGen`, `SunoMusic`, `test_provider_oct23.py`, `GrokImage`, `probe_duration`, `._generate`, `.execute`, `.execute`, `_oom_aware_error`, `FreesoundMusic`, `AudioMixer`, `LipSync`, `.execute`, `.execute`?**
+  _High betweenness centrality (0.045) - this node is a cross-community bridge._
 - **Are the 141 inferred relationships involving `ToolStatus` (e.g. with `TestContract` and `_DegradedComfyImage`) actually correct?**
   _`ToolStatus` has 141 INFERRED edges - model-reasoned connections that need verification._
-- **Should `test_phase3_contracts.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.07439613526570048 - nodes in this community are weakly interconnected._
+- **Should `GoogleTTS` be split into smaller, more focused modules?**
+  _Cohesion score 0.04396266184884071 - nodes in this community are weakly interconnected._

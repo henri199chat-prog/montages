@@ -7,6 +7,7 @@ description: Entry point of «مونتاجي» (Ayman's montage kit). Use when h
 
 This repo is used from a phone through Claude Code in an **offline** cloud session:
 no `npm install`, no Google Fonts download, no sound downloads. Everything you need is already here.
+(Exception: `scripts/effectcraft` downloads its program from GitHub on first use.)
 
 ## Golden rules
 1. Reply to the user in Arabic (short, simple steps). He is a beginner on a phone.
@@ -37,6 +38,7 @@ no `npm install`, no Google Fonts download, no sound downloads. Everything you n
 | Make a sound effect in code (calm set in `assets/sfx/earshot_calm/`), measure/listen to audio | `earshot` (then `real-sound` for a full licensed soundtrack) |
 | Put every SFX on its exact frame and mix a new MP4 + SFX track | `real-sfx` |
 | A real recorded sound that is not in `assets/sfx/` (free, licence-checked) | `openverse-sfx` |
+| VFX shot Remotion lacks: sparks, particles, rain, shatter, light rays, lightning, film burn (transparent overlay) | `effectcraft` |
 | Remotion API basics | `remotion-best-practices` (official) |
 
 ## «مونتاجي»: pick the kit by the type of work
@@ -44,7 +46,7 @@ Name the chosen skills to the user in one short Arabic line, then load only thos
 
 | He asks for | Load first | Add when needed |
 |---|---|---|
-| أنمي / AMV | `anime-amv-edit`, `audio-analysis`, `audio-beat-sync` | `remotion-transitions-pro`, `youtube-clips` (find official clips), `real-sfx` |
+| أنمي / AMV | `anime-amv-edit`, `audio-analysis`, `audio-beat-sync` | `remotion-transitions-pro`, `youtube-clips` (find official clips), `real-sfx`, `effectcraft` (sparks, rain, shatter) |
 | ريل بصوته أو بوجهه | `pro-editing-style`, `talking-head-captions`, `arabic-text-remotion` | `video-ad-editor` (cut silences), `my-voice` (missing line in his voice), `audio-mixing-remotion` |
 | ريل ديني | `religious-reel` | `arabic-text-remotion`, `audio-analysis` |
 | إعلان أو عمل لعميل | `launch-motion-style`, `kinetic-typography-remotion`, `remotion-transitions-pro` | `hyperframes-registry` (ready blocks), `real-sound`; NOT `onetake` (noncommercial licence) |
@@ -74,6 +76,7 @@ list of tools). `free-image-gen` needs Claude in Chrome on a computer; he works 
 | github.com/Jakeschincariol/instagram-agent-skill | `ig-*` | MIT |
 | github.com/saoudphotos/sam-content-os | `sam-content-os` | no licence file: personal use only |
 | github.com/tashfeenahmed/freellmapi | `freellmapi` | MIT |
+| github.com/storytold/effectcraft | `effectcraft` (binary downloaded by `scripts/effectcraft`) | MIT OR Apache-2.0; alpha, check every shot |
 | github.com/calesthio/OpenMontage | `openmontage/` | AGPLv3 |
 
 ## Adding a new open-source tool (he sends a GitHub link)
