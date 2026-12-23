@@ -63,6 +63,12 @@
   After Effects-style effects (sparks, rain, shatter, light rays...) as transparent overlays for Remotion. The program
   (~100 MB) downloads to `~/.effectcraft` on first use and is never committed.
 
+## Higgsfield (added 2026-12-23)
+
+- Official CLI + `higgsfield-*` skills (https://github.com/higgsfield-ai/skills, MIT). Each new session: `npm i -g @higgsfield/cli`;
+  the sign-in lives in the container, so it is lost with it. The Higgsfield connector (`mcp__Higgsfield__*`) needs no sign-in: use it first.
+- Generations spend the user's credits: quote the price and wait for a yes. Unlimited generations do not work from Claude Code.
+
 ## graphify
 
 This project has a knowledge graph at graphify-out/ with god nodes, community structure, and cross-file relationships.
