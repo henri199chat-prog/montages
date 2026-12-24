@@ -63,6 +63,11 @@
   After Effects-style effects (sparks, rain, shatter, light rays...) as transparent overlays for Remotion. The program
   (~100 MB) downloads to `~/.effectcraft` on first use and is never committed.
 
+## Kling prompts (added 2026-12-24)
+
+- `kling-animation-prompts` skill (zip sent by the user): writes timed, copy-ready Kling 4.5 animation prompts in 8 blocks
+  (style, character and location locks, shots, camera, impact frames, smears, physics). Writing a prompt costs no credits.
+
 ## graphify
 
 This project has a knowledge graph at graphify-out/ with god nodes, community structure, and cross-file relationships.

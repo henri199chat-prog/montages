@@ -51,6 +51,7 @@ Name the chosen skills to the user in one short Arabic line, then load only thos
 | ريل ديني | `religious-reel` | `arabic-text-remotion`, `audio-analysis` |
 | إعلان أو عمل لعميل | `launch-motion-style`, `kinetic-typography-remotion`, `remotion-transitions-pro` | `hyperframes-registry` (ready blocks), `real-sound`; NOT `onetake` (noncommercial licence) |
 | موشن قرافيك تجريبي، غير تجاري | `onetake`, `launch-motion-style` | `earshot` |
+| أنمي أصلي متحرك بـ Kling 4.5 (كتابة البرومبت) | `kling-animation-prompts` | `real-sfx`, `audio-mixing-remotion` |
 | صورة ثابتة تتحرك | `image-to-video` | `offline-assets` (overlays) |
 | شخصية كرتون بالفرشاة | `clawd-animation` | `earshot` |
 | فكرة، هوك أو سكربت | `sam-content-os` or `ig-reel` | `ig-viral`, `ig-plan` |
