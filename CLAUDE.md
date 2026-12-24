@@ -63,6 +63,12 @@
   After Effects-style effects (sparks, rain, shatter, light rays...) as transparent overlays for Remotion. The program
   (~100 MB) downloads to `~/.effectcraft` on first use and is never committed.
 
+## Concat editor (added 2026-12-24)
+
+- `concat-editor` skill + `scripts/install-concat`, `scripts/concat-call` (https://github.com/jub0t/concat, AGPL-3.0, beta):
+  a real timeline editor driven headless (cuts, transitions, filters, effects, titles). The program (~340 MB) installs to
+  `~/.concat-app` each session and is never committed.
+
 ## graphify
 
 This project has a knowledge graph at graphify-out/ with god nodes, community structure, and cross-file relationships.

@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+"""Tiny client for `concat --mcp`: concat-call [--list] or a JSON list of [tool, args] on stdin."""
+import json,subprocess,sys,os,base64
+E=os.path.expanduser('~/.concat-app/opt/concat/concat')
+p=subprocess.Popen([E,'--mcp','headless'],stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=open(os.path.expanduser('~/.concat-app/mcp.log'),'w'),text=True,env={**os.environ,'CONCAT_MCP_ROOTS':os.environ.get('CONCAT_MCP_ROOTS',os.path.expanduser('~')+':/tmp')})
+n=0
+def rpc(m,a):
+    global n;n+=1
+    p.stdin.write(json.dumps(dict(jsonrpc='2.0',id=n,method=m,params=a))+'\n');p.stdin.flush()
+    for l in p.stdout:
+        d=json.loads(l)
+        if d.get('id')==n:return d
+    sys.exit('concat stopped; see ~/.concat-app/mcp.log')
+rpc('initialize',dict(protocolVersion='2025-06-18',capabilities={},clientInfo=dict(name='cli',version='1')))
+p.stdin.write('{"jsonrpc":"2.0","method":"notifications/initialized"}\n');p.stdin.flush()
+if '--list' in sys.argv:
+    want=sys.argv[sys.argv.index('--list')+1:]
+    for t in rpc('tools/list',{})['result']['tools']:
+        if not want:print(t['name'],'-',t.get('description','')[:110].replace('\n',' '))
+        elif t['name'] in want:print(json.dumps(t,ensure_ascii=False))
+else:
+    bad=0
+    job=None
+    for i,(t,a) in enumerate(json.load(sys.stdin)):
+        if a.get('job')=='LAST':a['job']=job
+        d=rpc('tools/call',dict(name=t,arguments=a));r=d.get('result',{})
+        if 'error' in d or r.get('isError'):bad=1
+        print('##',t,'ERROR' if bad else '',d.get('error',''))
+        for c in r.get('content',[]):
+            if c['type']=='image':
+                f=f"concat-{i}.png";open(f,'wb').write(base64.b64decode(c['data']));print('image ->',os.path.abspath(f))
+            else:
+                try:job=json.loads(c['text']).get('job',job)
+                except Exception:pass
+                print(c.get('text','')[:int(os.environ.get('MAXC','6000'))])
+        if bad:break
+    p.stdin.close();sys.exit(bad)
