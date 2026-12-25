@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>نص التعليق الصوتي</title>
+<meta name="claude:search" content="Arabic voiceover script for a 54-second video about the size of the Earth, the galaxy and the universe. Works as a teleprompter: a silent video plays and each sentence shows at its time, with the full timed list below. Dark teal page with a cream reading card.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0d2b3a;--deep:#081c27;--ink:#f6f1e4;--soft:#a9c3cd;--cream:#f3e7cf;--dark:#10242e;--red:#e8452c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+main,header{max-width:860px;margin:auto;padding-inline:max(16px,4vw)}
+header{padding-block:26px 16px}
+h1,h2,#now{font-family:Lalezar,"IBM Plex Sans Arabic",sans-serif;font-weight:400;line-height:1.2;margin:0}
+h1{font-size:clamp(32px,8vw,46px)}h2{font-size:28px;margin-bottom:10px}
+header p{margin:6px 0 0;color:var(--soft)}
+#read{display:grid;grid-template-columns:minmax(0,36fr) minmax(0,64fr);background:var(--cream);color:var(--dark);border-radius:18px;overflow:hidden}
+video{display:block;width:100%;aspect-ratio:9/16;background:#04060e;object-fit:cover}
+#txt{padding:16px;display:flex;flex-direction:column;gap:10px}
+#now{font-size:clamp(27px,7.4vw,52px);flex:1;display:flex;align-items:center}
+#now.wait{opacity:.45}
+#bar{height:8px;border-radius:4px;background:#d9c9a8;overflow:hidden}#bar i{display:block;height:100%;width:0;background:var(--red)}
+#next{font-size:15px;color:#55656b;min-height:3.2em}
+.row{display:flex;gap:10px;margin-block:14px 34px}
+button{font:600 17px "IBM Plex Sans Arabic",Tahoma,sans-serif;min-height:52px;border:0;border-radius:14px;padding:0 20px;cursor:pointer}
+#go{flex:1;background:var(--red);color:#fff;font-size:20px}#copy{background:#1d4557;color:var(--ink)}
+button:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+ol{list-style:none;margin:0 0 34px;padding:0}
+li button{display:grid;grid-template-columns:58px minmax(0,1fr);gap:4px 12px;width:100%;text-align:start;background:none;color:inherit;border-radius:0;border-top:1px solid #28495a;padding:12px 8px;font-weight:400}
+li time{color:var(--soft);font-size:15px;direction:ltr;text-align:start;padding-top:4px;font-variant-numeric:tabular-nums}
+li b{font-weight:600;font-size:19px;line-height:1.5}li small{grid-column:2;color:var(--soft);font-size:14px}
+li.on button{background:var(--cream);color:var(--dark)}li.on time,li.on small{color:#55656b}
+.tips{background:var(--deep);padding-block:28px 40px}.tips ul{margin:0;padding-inline-start:22px}.tips li{margin-block:8px}
+</style></head><body>
+<header><h1>نص التعليق الصوتي</h1><p>لو كان بحجم الأرض، 54 ثانية. الفيديو هنا صامت حتى لا يدخل صوته في تسجيلك.</p></header>
+<main>
+<section id="read" aria-label="شاشة القراءة"><video id="v" src="preview.mp4" muted playsinline preload="auto"></video>
+<div id="txt"><p id="now" style="margin:0"></p><div id="bar"><i></i></div><div id="next"></div></div></section>
+<div class="row"><button id="go">ابدأ القراءة</button><button id="copy">انسخ النص</button></div>
+<h2>كل الجمل بالوقت</h2><p style="margin:0 0 10px;color:var(--soft)">اضغط على أي جملة لتتدرب عليها وحدها.</p><ol id="list"></ol>
+</main>
+<section class="tips"><main><h2>طريقة التسجيل</h2><ul>
+<li>اجلس في غرفة هادئة، والهاتف على بعد شبر من فمك.</li>
+<li>شغّل مسجّل الصوت في هاتفك أولًا، ثم ارجع هنا واضغط «ابدأ القراءة».</li>
+<li>اقرأ بهدوء، كأنك تحكي سرًا لصديق. ارفع صوتك قليلًا في «بحجم فيروس!» و«بطول حافلة واحدة!».</li>
+<li>آخر جملتين بطيئتان جدًا، وبينهما صمت.</li>
+<li>أخطأت؟ اسكت ثانية وأعد الجملة. لا توقف التسجيل، فالخطأ يُحذف في المونتاج.</li>
+</ul></main></section>
+<script>
+{const L=[[0.3, 2.4, "تظنّ أن الأرض كبيرة؟", "الأرض تملأ الشاشة"], [3.4, 5.9, "هذه مجرّتنا. والأرض؟ لا تُرى.", "تظهر المجرة"], [6.1, 9.1, "عرضها أربعةٌ وسبعون تريليون أرض!", "العدّاد يصعد"], [9.4, 12.0, "لنصغّر مجرّتنا إلى حجم الأرض.", "المجرة والأرض بنفس العرض"], [12.2, 13.7, "فكم تصير أرضنا؟", "تفتح العدسة"], [13.8, 14.9, "بيت؟ لا.", "بيت وعلامة خطأ"], [15.0, 16.2, "حبّة رمل؟ لا.", "رمل وعلامة خطأ"], [16.8, 19.5, "بحجم فيروس! أصغر من أن تراها عينك.", "الفيروس بجانب الأرض"], [19.7, 21.7, "وهل مجرّتنا هي الأكبر؟", "نعود إلى المجرة"], [21.8, 24.2, "هذه أكبر مجرّة نعرفها.", "المجرة الذهبية"], [24.3, 26.9, "أعرض من مجرّتنا سبعَ عشرةَ مرة.", "17 مجرة في صف"], [27.2, 29.4, "كل نقطة هنا مجرّة.", "حقل المجرات"], [29.6, 31.9, "مئات المليارات من المجرّات.", "تتجمع في كرة"], [32.2, 34.9, "وهذا كل ما نراه: الكون المرئي.", "كرة الكون"], [35.1, 37.6, "لنصغّره هو أيضًا إلى حجم الأرض.", "الكون والأرض بنفس العرض"], [37.8, 39.7, "فكم تصير مجرّتنا؟", "تفتح العدسة"], [39.8, 42.3, "بطول حافلة واحدة!", "تقف الحافلة"], [42.4, 45.3, "وأرضنا داخلها؟ أصغر من ذرّة.", "تظهر الذرة"], [47.8, 50.0, "وما بعد الكون المرئي؟", "نقطة في الظلام"], [50.3, 53.0, "لا أحد من البشر يعلم.", "النهاية"]],$=i=>document.getElementById(i),v=$('v'),bar=document.querySelector('#bar i'),mm=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+let mode='idle',vid=true,t0=0,off=0,cd=0,stopAt=0,cur=-1;
+$('list').innerHTML=L.map((l,i)=>`<li id="l${i}"><button data-i="${i}"><time>${mm(l[0])}</time><b>${l[2]}</b><small>${l[3]}</small></button></li>`).join('');
+const now=()=>vid?v.currentTime:off+(performance.now()-t0)/1000;
+function show(text,wait,p,next){const n=$('now');if(n.textContent!==text)n.textContent=text;n.className=wait?'wait':'';bar.style.width=(p*100).toFixed(1)+'%';if($('next').textContent!==next)$('next').textContent=next}
+function mark(i){if(i===cur)return;if(cur>=0)$('l'+cur).className='';cur=i;if(i>=0)$('l'+i).className='on'}
+function idle(){mode='idle';v.pause();$('go').textContent='ابدأ القراءة';mark(-1);show(L[0][2],false,0,'بعدها: '+L[1][2])}
+function play(from,to){off=from;stopAt=to;t0=performance.now();mode='play';$('go').textContent='أوقف';
+ if(vid&&!v.error){try{v.currentTime=from}catch(e){}v.play().catch(e=>{if(e.name!=='AbortError'){vid=false;t0=performance.now()}})}else vid=false;requestAnimationFrame(tick)}
+function tick(){if(mode!=='play')return;const t=now();if(t>=stopAt||(vid&&v.ended))return idle();
+ let i=L.findIndex(l=>t<l[1]);if(i<0){mark(-1);show('انتهى. أوقف التسجيل.',true,1,'')}else{const l=L[i],on=t>=l[0];mark(on?i:-1);
+ show(on?l[2]:'اصمت… '+Math.ceil(l[0]-t),!on,on?(t-l[0])/(l[1]-l[0]):0,on?(L[i+1]?'بعدها: '+L[i+1][2]:''):'استعد: '+l[2])}
+ requestAnimationFrame(tick)}
+$('go').onclick=()=>{if(mode!=='idle'){clearInterval(cd);return idle()}mode='count';$('go').textContent='أوقف';let n=3;const step=()=>{if(n===0){clearInterval(cd);play(0,54)}else show('تبدأ بعد '+n--,true,0,'استعد: '+L[0][2])};step();cd=setInterval(step,1000)};
+$('list').onclick=e=>{const b=e.target.closest('button');if(!b)return;clearInterval(cd);const l=L[b.dataset.i];play(Math.max(0,l[0]-1),l[1]+.3);$('read').scrollIntoView({block:'start'})};
+$('copy').onclick=async()=>{const b=$('copy');try{await navigator.clipboard.writeText(L.map(l=>mm(l[0])+'  '+l[2]).join('\n'));b.textContent='تم النسخ'}catch(e){b.textContent='لم يُنسخ'}setTimeout(()=>b.textContent='انسخ النص',1800)};
+idle();
+// held in memory, so jumping to any sentence works on every host
+fetch('preview.mp4').then(r=>r.ok?r.blob():Promise.reject()).then(b=>{if(mode==='idle')v.src=URL.createObjectURL(new Blob([b],{type:'video/mp4'}))}).catch(()=>{})}
+</script></body></html>
