@@ -1,0 +1,11 @@
+{
+  "total": 54,
+  "pull1": 2.3, "galaxy": 3.6, "here": 4.3, "count": 5.9, "countEnd": 8.0,
+  "shrink1": 9.3, "match1": 10.6,
+  "ask1": 12.9, "house": 13.7, "houseX": 14.5, "sand": 15.0, "sandX": 15.8, "virus": 16.3, "virusOk": 16.8,
+  "big": 19.6, "row": 21.8, "rowEnd": 24.1, "seventeen": 24.3,
+  "pull2": 26.3, "field": 27.2, "ball": 31.4, "ballLabel": 32.2,
+  "shrink2": 35.0, "match2": 35.9,
+  "ask2": 37.9, "busIn": 38.5, "busStop": 39.7, "busLen": 40.0, "atom": 42.4, "atomLabel": 43.0,
+  "leave": 45.4, "dot": 47.6, "beyond": 47.8, "nobody": 50.2
+}

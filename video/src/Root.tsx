@@ -10,10 +10,20 @@ import { JumuahReel, JUMUAH_TOTAL } from "./religious/JumuahReel";
 import { LawReel, LAW_TOTAL } from "./religious/LawReel";
 import { DinarStory, DINAR_STORY_TOTAL } from "./tn-dinar/DinarStory";
 import { AdhkarReel, ADHKAR_TOTAL } from "./religious/AdhkarReel";
+import { CosmosReel, COSMOS_TOTAL } from "./cosmos/CosmosReel";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      {/* «لو كان بحجم الأرض» — scale of the universe, 100% code-drawn picture and sound */}
+      <Composition
+        id="CosmosReel"
+        component={CosmosReel}
+        durationInFrames={Math.round(COSMOS_TOTAL * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
       <Composition
         id="TasbihAd"
         component={TasbihAdV2}
