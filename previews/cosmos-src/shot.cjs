@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('console',m=>console.log(m.text()));p.on('pageerror',e=>console.log('ERR',e.message));
+await p.goto('file://'+__dirname+'/frames.html');for(const k of (process.argv[2]||'ABC')){const t=Date.now();await p.evaluate(k=>run(k),k);await p.screenshot({path:__dirname+'/../'+k+'.png'});console.log(k,Date.now()-t)}await b.close()})()
