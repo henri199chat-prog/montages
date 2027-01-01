@@ -85,3 +85,10 @@ Rules:
   the repo has no licence file, so keep it for personal use). It loads through the symlink
   `.claude/skills/sam-content-os`. Use it whenever the user sends a reel topic: hook, script, caption, edit guide, CTA,
   score. Keep its content log at `reels/content-log.md`. `reels/sam-content-os.skill` is the upload file for claude.ai.
+
+## Planner app (`apps/hayati-2027/`, added 2027-01-01)
+
+- «سبورة 2027»: the user's chalkboard planner for 2027 (day / month / year, chalk ticks, arrow that fills to 100%). It lives as a
+  private artifact: https://claude.ai/artifact/VPaSAerj6qVLLqiqge9efo (`index.html` + `app.js`; capabilities `db`, `user`, `ui`).
+  His tasks are stored in the artifact's private database, never in this repo. Keep the stored shape (top comment in `app.js`)
+  when changing it. Test first: `node apps/hayati-2027/test.cjs <out folder>`.
