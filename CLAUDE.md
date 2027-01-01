@@ -86,9 +86,14 @@ Rules:
   `.claude/skills/sam-content-os`. Use it whenever the user sends a reel topic: hook, script, caption, edit guide, CTA,
   score. Keep its content log at `reels/content-log.md`. `reels/sam-content-os.skill` is the upload file for claude.ai.
 
-## Planner app (`apps/hayati-2027/`, added 2027-01-01)
+## Planner app «أدومها» (`apps/adwamuha/`, added 2027-01-01)
 
-- «سبورة 2027»: the user's chalkboard planner for 2027 (day / month / year, chalk ticks, arrow that fills to 100%). It lives as a
-  private artifact: https://claude.ai/artifact/VPaSAerj6qVLLqiqge9efo (`index.html` + `app.js`; capabilities `db`, `user`, `ui`).
-  His tasks are stored in the artifact's private database, never in this repo. Keep the stored shape (top comment in `app.js`)
-  when changing it. Test first: `node apps/hayati-2027/test.cjs <out folder>`.
+- The user's chalkboard planner for 2027 (day / month / year, chalk ticks, arrow that fills to 100%). One page (`index.html` +
+  `app.js`) in two homes: the private artifact https://claude.ai/artifact/VPaSAerj6qVLLqiqge9efo (data in its private database;
+  capabilities `db`, `user`, `ui`) and the Android app in `android/` (data in a file on the phone, works offline, daily reminder).
+  The two do not sync; the year page has buttons that copy tasks from the first to the second.
+- His tasks never go in this repo. Keep the stored shape (top comment in `app.js`) when changing the page.
+- Test first: `node apps/adwamuha/test.cjs <out folder>`. Build: `apps/adwamuha/android/build.sh <key folder> <out.apk>`; raise
+  `versionCode` in `AndroidManifest.xml` for each update.
+- The signing key is never committed (public repo). The user keeps it as `adwamuha-key.zip`: ask him for it before an update. An APK
+  signed with another key cannot replace his app without deleting his tasks.

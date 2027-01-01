@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">أدومها</string>
+    <color name="board">#23463B</color>
+    <color name="rail">#A8713C</color>
+    <color name="ledge">#8D5A2E</color>
+    <style name="Board" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/board</item>
+        <item name="android:colorAccent">#FFDD6B</item>
+        <item name="android:statusBarColor">@color/rail</item>
+        <item name="android:navigationBarColor">@color/ledge</item>
+    </style>
+</resources>

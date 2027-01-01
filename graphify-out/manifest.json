@@ -9030,9 +9030,9 @@
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1798783942.2053988,
-    "seen": 1798783960.9718456,
-    "ast_hash": "8e1fe6a7e1c49096dac362c99ece97ad",
+    "mtime": 1798785920.03357,
+    "seen": 1798786004.904913,
+    "ast_hash": "469cf6d11be3cb94286f2dfe579e4ea1",
     "semantic_hash": ""
   },
   "README.md": {
@@ -15449,18 +15449,6 @@
     "ast_hash": "2b0131e9e0e9a30606092601ea4754f3",
     "semantic_hash": ""
   },
-  "apps/hayati-2027/app.js": {
-    "mtime": 1798783869.5709498,
-    "seen": 1798783960.9701712,
-    "ast_hash": "4c0cf00e5ebffcff7a0d7dec021d08ea",
-    "semantic_hash": ""
-  },
-  "apps/hayati-2027/test.cjs": {
-    "mtime": 1798783869.5714147,
-    "seen": 1798783960.9701738,
-    "ast_hash": "81570beccc460cfc5a1a15e533b90130",
-    "semantic_hash": ""
-  },
   "previews/cosmos-voiceover/build.py": {
     "mtime": 1798163338.3312457,
     "seen": 1798783960.9709804,
@@ -15471,12 +15459,6 @@
     "mtime": 1798163338.3284423,
     "seen": 1798783960.970982,
     "ast_hash": "b3fbf781aa08b4832e465002174b9c2a",
-    "semantic_hash": ""
-  },
-  "apps/hayati-2027/index.html": {
-    "mtime": 1798783869.5701342,
-    "seen": 1798783960.9718485,
-    "ast_hash": "aea3494f96d0134097f7ae637672cd16",
     "semantic_hash": ""
   },
   "previews/cosmos-voiceover/index.html": {
@@ -15495,6 +15477,84 @@
     "mtime": 1798163348.411531,
     "seen": 1798783960.9731576,
     "ast_hash": "b2d8521bf58d762c1a1817fcff8b0951",
+    "semantic_hash": ""
+  },
+  "apps/adwamuha/android/build.sh": {
+    "mtime": 1798785507.1367323,
+    "seen": 1798786004.9031203,
+    "ast_hash": "637047b9a382048704b0e0fd57a84ec5",
+    "semantic_hash": ""
+  },
+  "apps/adwamuha/android/icon.cjs": {
+    "mtime": 1798785674.1362855,
+    "seen": 1798786004.9031231,
+    "ast_hash": "514584d38fd3463597308dbd3893a6f4",
+    "semantic_hash": ""
+  },
+  "apps/adwamuha/android/src/app/adwamuha/planner/MainActivity.java": {
+    "mtime": 1798785476.8675165,
+    "seen": 1798786004.903125,
+    "ast_hash": "fece3c4cb6d6ae08cba5c50e867d940b",
+    "semantic_hash": ""
+  },
+  "apps/adwamuha/android/src/app/adwamuha/planner/Reminder.java": {
+    "mtime": 1798786942.7457821,
+    "seen": 1798787109.3629735,
+    "ast_hash": "3799cf6a96f443ff3798abf5320d18d8",
+    "semantic_hash": ""
+  },
+  "apps/adwamuha/app.js": {
+    "mtime": 1798786942.7461467,
+    "seen": 1798787109.3629782,
+    "ast_hash": "b6c2982e91352d965cd5d012659645f9",
+    "semantic_hash": ""
+  },
+  "apps/adwamuha/test.cjs": {
+    "mtime": 1798785605.466105,
+    "seen": 1798786004.9031296,
+    "ast_hash": "4245bde76ef107319dfbade0e5236e16",
+    "semantic_hash": ""
+  },
+  "apps/adwamuha/android/font/OFL.txt": {
+    "mtime": 1798785476.005074,
+    "seen": 1798786004.9049158,
+    "ast_hash": "c2759bf4ce8609383a7ce3ee892f6423",
+    "semantic_hash": ""
+  },
+  "apps/adwamuha/index.html": {
+    "mtime": 1798786594.8487134,
+    "seen": 1798787109.3648992,
+    "ast_hash": "9a66e6f71160058f31c43830a6099ebc",
+    "semantic_hash": ""
+  },
+  "apps/adwamuha/android/icon-512.png": {
+    "mtime": 1798785674.5025032,
+    "seen": 1798786004.9060824,
+    "ast_hash": "2e1fb32467ebcaa52007de3d68923533",
+    "semantic_hash": ""
+  },
+  "apps/adwamuha/android/res/drawable-nodpi/icon_back.png": {
+    "mtime": 1798785674.382503,
+    "seen": 1798786004.906084,
+    "ast_hash": "8d9f60d12592735123415187da5ce222",
+    "semantic_hash": ""
+  },
+  "apps/adwamuha/android/res/drawable-nodpi/icon_front.png": {
+    "mtime": 1798785674.414503,
+    "seen": 1798786004.9060857,
+    "ast_hash": "dae9907389b9490710bf36c4ad99078e",
+    "semantic_hash": ""
+  },
+  "apps/adwamuha/android/res/drawable-nodpi/icon_mono.png": {
+    "mtime": 1798785674.4225032,
+    "seen": 1798786004.906087,
+    "ast_hash": "f4abd0475012822e51a57c929ae975c7",
+    "semantic_hash": ""
+  },
+  "apps/adwamuha/android/res/mipmap-xxxhdpi/icon.png": {
+    "mtime": 1798785674.454503,
+    "seen": 1798786004.9060879,
+    "ast_hash": "078ddf515c5492fb7c82f79ad3ed82a5",
     "semantic_hash": ""
   },
   "openmontage/remotion-composer/package-lock.json": {

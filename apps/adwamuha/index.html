@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>سبورة 2027</title>
-<meta name="claude:search" content="Arabic daily planner for the year 2027 drawn as a school chalkboard. A person opens any day, writes tasks in chalk, ticks each one with a chalk check mark, and a long chalk arrow fills to 100%. Month and year pages show progress; tasks can repeat daily or weekly. Also called a to-do list, habit tracker or yearly planner.">
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>أدومها</title>
+<meta name="claude:search" content="Adwamuha (أدومها), an Arabic daily planner for the year 2027 drawn as a school chalkboard. A person opens any day, writes tasks in chalk, ticks each one with a chalk check mark, and a long chalk arrow fills to 100%. Month and year pages show progress; tasks can repeat daily or weekly. Also called a to-do list, habit tracker or yearly planner.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playpen+Sans+Arabic:wght@500;700;800&display=swap">
@@ -10,8 +10,8 @@
 [hidden]{display:none!important}
 html{scroll-padding-bottom:120px}
 body{margin:0;background:var(--board);color:var(--w);font:500 18px/1.55 "Playpen Sans Arabic","Segoe Print",Tahoma,sans-serif;overflow-x:clip;min-height:100vh;padding-bottom:calc(118px + env(safe-area-inset-bottom,0px))}
-#bg{position:fixed;inset:0;z-index:-1;background:radial-gradient(90% 50% at 25% 18%,#31594b,transparent 70%),radial-gradient(80% 45% at 85% 70%,#2d5346,transparent 70%),radial-gradient(120% 90% at 50% 50%,transparent 60%,#16302755 100%),var(--board)}
-#bg i{position:absolute;inset:0}
+#bg{position:fixed;top:0;right:0;bottom:0;left:0;z-index:-1;background:radial-gradient(90% 50% at 25% 18%,#31594b,transparent 70%),radial-gradient(80% 45% at 85% 70%,#2d5346,transparent 70%),radial-gradient(120% 90% at 50% 50%,transparent 60%,#16302755 100%),var(--board)}
+#bg i{position:absolute;top:0;right:0;bottom:0;left:0}
 .rail{height:calc(12px + env(safe-area-inset-top,0px));background:linear-gradient(#a8713c,#c08a51 60%,#7d4e25);box-shadow:0 3px 8px #0006}
 main{max-width:760px;margin:auto;padding:18px max(18px,env(safe-area-inset-right,0px)) 0 max(18px,env(safe-area-inset-left,0px))}
 main.wide{max-width:1040px}
@@ -22,7 +22,7 @@ button,input,textarea{font:inherit;color:inherit}
 button{background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 :focus-visible{outline:3px dashed var(--y);outline-offset:3px;border-radius:8px}
 /* chalk: the letters are cut out of a grainy chalk tile (only once the tile exists) */
-.ch{padding:.12em .1em .26em;margin:-.12em -.1em -.26em}
+.ch{padding:.12em .1em .26em;margin:-.12em -.1em -.26em}h2.ch{margin:36px -.1em 2px}
 .grain .ch{color:transparent;background:var(--gw) 0 0/128px;-webkit-background-clip:text;background-clip:text}
 .grain .ch.y{background-image:var(--gy)}.grain .ch.p{background-image:var(--gp)}.grain .ch.b{background-image:var(--gb)}
 .y{color:var(--y)}.p{color:var(--p)}.b{color:var(--b)}
@@ -31,8 +31,8 @@ button{background:none;border:0;padding:0;cursor:pointer;touch-action:manipulati
 .head svg{width:34px;height:34px}
 svg{overflow:visible}
 svg path{fill:none;stroke-linecap:round;stroke-linejoin:round}
-.sub{display:flex;justify-content:center;align-items:center;gap:14px;min-height:34px;color:var(--soft);font-size:16px}
-.sub button{min-height:34px;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.sub{display:flex;justify-content:center;align-items:center;min-height:34px;color:var(--soft);font-size:16px}
+.sub button{min-height:34px;margin-inline-start:14px;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
 .meter{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:center;margin-top:14px}
 .meter canvas{width:100%;height:78px;display:block}
 .meter b{font-size:clamp(36px,10vw,50px);font-weight:800;line-height:1.1;min-width:2.2em;text-align:center;direction:ltr}
@@ -44,7 +44,7 @@ svg path{fill:none;stroke-linecap:round;stroke-linejoin:round}
 .day:disabled{opacity:.25;cursor:default}
 .day u{display:block;width:70%;height:5px;border-radius:3px;background:#ffffff26;margin-top:4px;overflow:hidden;text-decoration:none}
 .day u i{display:block;height:100%;background:var(--y);border-radius:3px}
-.day svg.ring{position:absolute;inset:0 -1px auto;width:calc(100% + 2px);height:100%;pointer-events:none}
+.day svg.ring{position:absolute;top:0;left:-1px;width:calc(100% + 2px);height:100%;pointer-events:none}
 .day svg.ok{width:20px;height:16px;margin-top:-1px}
 .cal{margin-top:16px;gap:6px 4px}.cal .day{min-height:62px}.cal>small{text-align:center;font-size:14px;color:var(--soft)}
 ul{list-style:none;margin:16px 0 0;padding:0}
@@ -60,16 +60,16 @@ li{display:grid;grid-template-columns:50px minmax(0,1fr);gap:0 10px;border-botto
 textarea,#add input,#goal input{width:100%;background:#0000002e;border:2px solid #ffffff59;border-radius:14px 10px 15px 9px;padding:12px 14px;font-size:20px;font-weight:700;caret-color:var(--y);text-shadow:0 0 1px #fff8;resize:none}
 input::placeholder{color:#c3d3c8b0;font-weight:500}
 input:focus,textarea:focus{outline:0;border-color:var(--y)}
-.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.acts{display:flex;flex-wrap:wrap;margin:6px -4px 0}.acts button{margin:4px}
 .acts button,.seg button,.more{min-height:46px;padding:4px 16px;border:2px solid #ffffff59;border-radius:13px 9px 14px 10px;font-weight:700;font-size:17px}
 .acts .main,#add .main,#goal .main{background:var(--y);color:#25352c;border:0;border-radius:13px 9px 14px 10px;font-weight:800}
 form{margin-top:18px}
 form .line{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px}
 form .main{min-height:54px;padding:0 20px;font-size:19px}
-.seg{display:flex;gap:8px;margin-top:10px}.seg button{flex:1;padding:4px 6px;font-size:16px;color:var(--soft)}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}.seg button{padding:4px 6px;font-size:16px;color:var(--soft)}
 .seg [aria-checked=true]{border-color:var(--b);color:var(--b)}
 .empty{text-align:center;font-size:21px;color:var(--soft);padding:22px 0 4px}
-.win{display:flex;justify-content:center;align-items:center;gap:12px;font-size:25px;font-weight:800;text-align:center;padding-top:20px}.win svg{width:32px;height:32px;flex:none}
+.win{display:flex;justify-content:center;align-items:center;font-size:25px;font-weight:800;text-align:center;padding-top:20px}.win svg{width:32px;height:32px;flex:none;margin:0 12px}
 .more{display:block;margin:18px auto 0}
 .year{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 18px;margin-top:22px}
 .mon{text-align:start;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;min-height:84px}
@@ -77,15 +77,22 @@ form .main{min-height:54px;padding:0 20px;font-size:19px}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:20px;text-align:center}
 .stats b{display:block;font-size:36px;font-weight:800;line-height:1.2}.stats span{font-size:15px;color:var(--soft);line-height:1.35;display:block}
 #note{max-width:760px;margin:12px auto 0;padding:0 18px;text-align:center;color:var(--p);font-size:16px}#note button{text-decoration:underline;min-height:40px;padding:0 8px;font-weight:700}
-nav{position:fixed;inset:auto 0 0;z-index:3;padding-bottom:env(safe-area-inset-bottom,0px);background:repeating-linear-gradient(91deg,#0000 0 34px,#6b3f1a22 35px 36px,#0000 37px 61px),linear-gradient(#8a582b,#c8935a 9px,#b98149 55%,#8d5a2e);box-shadow:0 -5px 14px #0007}
+nav{position:fixed;right:0;bottom:0;left:0;z-index:3;padding-bottom:env(safe-area-inset-bottom,0px);background:repeating-linear-gradient(91deg,#0000 0 34px,#6b3f1a22 35px 36px,#0000 37px 61px),linear-gradient(#8a582b,#c8935a 9px,#b98149 55%,#8d5a2e);box-shadow:0 -5px 14px #0007}
 nav div{max-width:560px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr)}
 nav button{height:78px;display:grid;justify-items:center;align-content:end;padding-bottom:9px;gap:5px;color:#2a1607;font-weight:700;font-size:18px;line-height:1.3}
 nav button::before{content:"";width:62px;height:15px;border-radius:5px 8px 8px 5px;background:linear-gradient(#fff,var(--c) 35%,var(--c) 65%,#0003),var(--c);box-shadow:0 4px 4px #0005;transform:rotate(-2deg);transition:transform .2s}
 nav button:nth-child(2)::before{transform:rotate(1.5deg)}
 nav [aria-current=page]{font-weight:800;color:#170a01}nav button[aria-current=page]:nth-child(n)::before{transform:translateY(-9px) rotate(-7deg) scale(1.18)}
-#toast{position:fixed;inset:auto 16px calc(92px + env(safe-area-inset-bottom,0px));z-index:4;max-width:420px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--w);color:#22382f;border-radius:14px 10px 15px 9px;padding:6px 18px;box-shadow:0 8px 24px #0007;font-weight:700}
+#toast{position:fixed;right:16px;left:16px;bottom:calc(92px + env(safe-area-inset-bottom,0px));z-index:4;max-width:420px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--w);color:#22382f;border-radius:14px 10px 15px 9px;padding:6px 18px;box-shadow:0 8px 24px #0007;font-weight:700}
 #toast button{min-height:46px;font-weight:800;color:#8c2f1b;padding:0 6px}
 #dust i{position:fixed;z-index:5;border-radius:50%;background:#fffbe9;pointer-events:none}
+/* while the keyboard is up the ledge would cover what is being typed */
+.kb nav{display:none}.kb #toast{bottom:12px}
+.ask{text-align:center;border:2px dashed #ffffff40;border-radius:14px 10px 15px 9px;padding:12px 14px 14px;margin-top:18px;font-weight:700}.ask .acts{justify-content:center}
+.opt{display:grid;grid-template-columns:50px minmax(0,1fr) auto;align-items:center;gap:10px}.opt .tx{font-size:20px}
+.opt input{background:#0000002e;border:2px solid #ffffff59;border-radius:12px 9px 13px 10px;padding:8px 10px;font-weight:700;font-size:19px;min-height:48px;direction:ltr}
+.hint{color:var(--soft);font-size:16px}
+.sign{text-align:center;margin:46px 0 10px}.sign b{display:inline-block;font-size:44px;font-weight:800;line-height:1.3}.sign p{font-size:19px;font-weight:700;margin-top:6px}.sign small{font-size:14px;color:var(--soft)}
 @media(min-width:700px){.year{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 30px}.cal .day{min-height:74px;font-size:23px}.meter canvas{height:96px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
@@ -95,7 +102,7 @@ nav [aria-current=page]{font-weight:800;color:#170a01}nav button[aria-current=pa
 
 <main id="vday">
 <div class="head"><button id="dprev" aria-label="اليوم السابق"></button><h1 class="ch" id="dname"></h1><button id="dnext" aria-label="اليوم التالي"></button></div>
-<div class="sub"><span id="drel"></span><button id="dtoday">ارجع إلى اليوم</button></div>
+<div class="sub"><span id="drel"></span><button id="dtoday" hidden>ارجع إلى اليوم</button></div>
 <div class="week" id="week"></div>
 <div class="meter"><canvas id="aday" role="img" aria-label="سهم تقدم اليوم"></canvas><b class="ch y" id="dpc"></b><p id="dct"></p></div>
 <p class="win" id="dwin" hidden><span class="ch y">أحسنت! أكملت يومك</span></p>
@@ -104,6 +111,7 @@ nav [aria-current=page]{font-weight:800;color:#170a01}nav button[aria-current=pa
 <form id="add"><div class="line"><input id="addt" maxlength="200" autocomplete="off" enterkeyhint="done" placeholder="اكتب عملًا جديدًا" aria-label="عمل جديد"><button class="main">أضف</button></div>
 <div class="seg" role="radiogroup" aria-label="التكرار"><button type="button" role="radio" data-r="">مرة واحدة</button><button type="button" role="radio" data-r="d">كل يوم</button><button type="button" role="radio" data-r="w" id="rw"></button></div></form>
 <button class="more" id="carry" hidden>انقل الباقي إلى الغد</button>
+<div class="ask" id="ask" hidden>هل أذكّرك كل مساء بما بقي من أعمالك؟<div class="acts"><button class="main" id="askyes">نعم، ذكّرني</button><button id="askno">لا، شكرًا</button></div></div>
 </main>
 
 <main id="vmonth" hidden>
@@ -120,6 +128,19 @@ nav [aria-current=page]{font-weight:800;color:#170a01}nav button[aria-current=pa
 <div class="meter"><canvas id="ayear" role="img" aria-label="سهم تقدم السنة"></canvas><b class="ch y" id="ypc"></b><p id="yct"></p></div>
 <div class="stats"><div><b class="ch" id="s1"></b><span>أعمال منجزة</span></div><div><b class="ch" id="s2"></b><span>أيام مكتملة</span></div><div><b class="ch" id="s3"></b><span>أطول سلسلة أيام</span></div></div>
 <div class="year" id="year"></div>
+<section id="inapp" hidden>
+<h2 class="ch">التذكير اليومي</h2>
+<div class="opt" id="rem"><button class="box" role="checkbox" aria-label="ذكّرني كل يوم"></button><span class="tx">ذكّرني كل يوم</span><input type="time" id="remt" aria-label="وقت التذكير"></div>
+<h2 class="ch">احفظ أعمالك</h2>
+<p class="hint">أعمالك محفوظة على هذا الهاتف فقط. احفظ نسخة كل شهر حتى لا تضيع إذا تغيّر الهاتف.</p>
+<div class="acts"><button class="main" id="bsave">احفظ نسخة</button><button id="bopen">استرجع نسخة</button><button id="bpaste">ألصق أعمالي من الرابط</button></div>
+</section>
+<section id="inweb" hidden>
+<h2 class="ch">انقل أعمالك إلى التطبيق</h2>
+<p class="hint">اضغط «انسخ أعمالي»، ثم افتح تطبيق أدومها، صفحة السنة، واضغط «ألصق أعمالي من الرابط».</p>
+<div class="acts"><button class="main" id="bcopy">انسخ أعمالي</button></div>
+</section>
+<div class="sign"><b class="ch y">أدومها</b><p>«أحب الأعمال إلى الله تعالى أدومها وإن قل»</p><small>رواه مسلم (783)</small></div>
 </main>
 
 <nav aria-label="الصفحات"><div><button data-v="day" style="--c:#fbf8ec">اليوم</button><button data-v="month" style="--c:#ffd95e">الشهر</button><button data-v="year" style="--c:#9fd6f0">السنة</button></div></nav>

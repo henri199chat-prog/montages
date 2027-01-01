@@ -26,3 +26,8 @@ video/public/kidney/vo.wav
 videos/kidney-water-v1.mp4
 videos/kidney-journey-v1.mp4
 videos/kidney-journey-v2.mp4
+
+# signing key of the Android planner app: never public
+*.jks
+*.keystore
+adwamuha-key.zip
